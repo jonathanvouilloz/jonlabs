@@ -184,7 +184,7 @@ La configuration n'est pas no-code. Hermes Agent n'est pas un SaaS avec interfac
 
 La dépendance aux API LLM. Si tu utilises OpenAI ou Anthropic comme modèle de raisonnement, ton coût mensuel et ta disponibilité dépendent de leur infrastructure. Un changement de politique tarifaire peut impacter ton budget sans préavis. Prévoir un scénario de repli (modèle local via Ollama) si la continuité de service est critique.
 
-La confiance dans les actions autonomes. Un agent qui "décide seul" peut prendre des actions non souhaitées si l'objectif est mal défini. Pour toute action irréversible (envoi d'email, modification de données, commande externe), toujours garder une validation humaine dans la boucle. Ce n'est pas une mise en garde théorique, c'est une règle d'architecture à appliquer dès la configuration initiale.
+La confiance dans les actions autonomes. Un agent qui "décide seul" peut prendre des actions non souhaitées si l'objectif est mal défini. Pour toute action irréversible (envoi d'email, modification de données, commande externe), toujours garder une validation humaine dans la boucle. Ce n'est pas une mise en garde théorique, c'est une règle d'architecture à appliquer dès la configuration initiale. Pour un exemple de contrôle intégré par défaut, regarde comment [Nod, l'agent personnel de n8n](/blog/nod-n8n-agent-ia-personnel) fait vérifier chaque envoi par un second modèle.
 
 ---
 

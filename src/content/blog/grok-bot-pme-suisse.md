@@ -113,7 +113,7 @@ Si tu cherches une alternative à Grok Bot dont tu choisis le serveur, trois age
 
 Installer chez soi ne suffit pas à rendre un agent souverain. Si l'agent appelle un modèle de langage chez un fournisseur étranger, le texte que tu lui envoies quitte ton serveur, et c'est ce flux qu'il faut regarder. Et je n'ai comparé la qualité d'aucun de ces agents avec celle de Grok Bot.
 
-Mon retour d'usage, publié : pour **Wildcat Muay Thai**, j'ai installé un agent, en service depuis le 22.10.2026, qui prépare les réponses aux demandes de réservation. L'IA coûte environ 2 $ par mois pour 100 demandes, et rien ne part sans validation humaine. Le détail est dans l'article sur [l'agent qui répond aux mails](/blog/agent-ia-repondre-mails-clients). J'ai fait le même exercice de lecture pour [Claude Duet en Suisse](/blog/claude-duet-suisse), l'agent d'Anthropic.
+Mon retour d'usage, publié : pour **Wildcat Muay Thai**, j'ai installé un agent, en service depuis le 22.10.2026, qui prépare les réponses aux demandes de réservation. L'IA coûte environ 2 $ par mois pour 100 demandes, et rien ne part sans validation humaine. Le détail est dans l'article sur [l'agent qui répond aux mails](/blog/agent-ia-repondre-mails-clients). J'ai fait le même exercice de lecture pour [Claude Duet en Suisse](/blog/claude-duet-suisse), l'agent d'Anthropic. Et depuis, [Nod, l'agent personnel de n8n](/blog/nod-n8n-agent-ia-personnel) s'ajoute aux agents que tu installes chez toi.
 
 Pour le faire toi-même, la procédure pour [installer Hermes Agent](/blog/installer-hermes-agent) est en ligne. Si tu préfères me le confier, je propose l'[installation de Hermes Agent](/hermes), et on choisit ensemble le serveur et le modèle.
 

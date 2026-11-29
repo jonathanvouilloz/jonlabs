@@ -158,7 +158,7 @@ Les deux licences MIT sont celles qu'affiche GitHub pour les dépôts `NousResea
 
 Aucun des trois n'est « souverain à 100 % ». Hermes et OpenClaw t'envoient aussi vers un fournisseur de modèle, et vers Telegram ou WhatsApp pour t'écouter. La différence, c'est que **personne ne peut te couper la télécommande ni te demander une licence**.
 
-Mon avis, qui n'engage que moi : si la souveraineté compte, [Hermes](/blog/hermes-agent-ia-pme) ou OpenClaw comme moteur principal. OpenBot peut servir d'interface complémentaire, à condition d'accepter les contraintes d'accès et de licence. Et pour choisir entre un agent et un simple scénario, [workflow ou agent IA](/blog/workflows-vs-agents-ia-pme) pose les bonnes questions.
+Mon avis, qui n'engage que moi : si la souveraineté compte, [Hermes](/blog/hermes-agent-ia-pme) ou OpenClaw comme moteur principal. OpenBot peut servir d'interface complémentaire, à condition d'accepter les contraintes d'accès et de licence. Et pour choisir entre un agent et un simple scénario, [workflow ou agent IA](/blog/workflows-vs-agents-ia-pme) pose les bonnes questions. Depuis, j'ai aussi testé [Nod, l'agent personnel de n8n](/blog/nod-n8n-agent-ia-personnel), qui fait le choix inverse d'OpenBot : une seule conversation, et un contrôle avant chaque action.
 
 ## Le cas d'Isabelle : ce que j'ai fait tourner, et ce qui reste à prouver
 

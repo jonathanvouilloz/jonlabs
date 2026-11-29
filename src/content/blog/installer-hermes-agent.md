@@ -208,7 +208,7 @@ Hermes sort une version par semaine. La version stable la plus récente au 19.11
 
 ## Conclusion : installer Hermes Agent et le garder à jour
 
-Installer Hermes Agent prend une commande. Le rendre fiable prend une configuration d'accès, un service qui redémarre seul, des sauvegardes testées et une mise à jour régulière. En Suisse, ajoute la question du modèle de langage, qui est le vrai point de passage de tes données.
+Installer Hermes Agent prend une commande. Le rendre fiable prend une configuration d'accès, un service qui redémarre seul, des sauvegardes testées et une mise à jour régulière. En Suisse, ajoute la question du modèle de langage, qui est le vrai point de passage de tes données. Si tu hésites encore sur l'agent, [Nod, l'agent personnel de n8n](/blog/nod-n8n-agent-ia-personnel) se compare bien à Hermes : plus lourd et plus fermé, mais avec un contrôle avant chaque action.
 
 Si tu veux faire installer et maintenir l'agent sur ton cas, on cadre le périmètre, l'hébergeur et les validations avant de toucher au serveur.
 
