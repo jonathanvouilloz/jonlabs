@@ -8,6 +8,7 @@ export const nav: { label: string; href: string; mega?: string; iso?: string }[]
   { label: 'Systèmes IA', href: '/services', mega: 'IA & Automatisation', iso: 'terminal' },
   { label: 'Réalisations', href: '/portfolio' },
   { label: 'Blog', href: '/blog' },
+  { label: 'Vidéos', href: '/videos-youtube' },
   { label: 'À propos', href: '/about' },
 ];
 

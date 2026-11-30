@@ -43,7 +43,7 @@ const shots = await Promise.all((await getCollection('portfolio', (p) => stripCa
   const { width, height } = await sharp(`public${p.data.heroImage.url}`).metadata();
   return { src: p.data.heroImage.url, width, height };
 }));
-const strip = videos.flatMap((v, i) => [
+const strip = videos.slice(0, 5).flatMap((v, i) => [
   { src: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, width: 480, height: 360 },
   ...(shots[i] ? [shots[i]] : []),
 ]);
