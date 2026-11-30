@@ -1,8 +1,9 @@
-# HANDOFF — 2026-11-19 (main = rebrand-v2, en production)
+# HANDOFF — 2026-11-30 (main = rebrand-v2, en production)
 
 ## Features actives
 | Feature | Fichier | Statut |
 |---------|---------|--------|
+| Page vidéos YouTube | `src/pages/videos-youtube.astro` + liste `src/data/hub.ts` | **EN LIGNE 30.11** (`70fc2c9`) — vérifié par `curl` : `https://www.jonlabs.ch/videos-youtube` répond 200 avec 15 `VideoObject`, l'accueil met le Nod en avant. Reste : contrôler le dock mobile à 5 liens sur écran étroit ; descriptions des vidéos = titre (récupérer celles de YouTube si on veut mieux). Nouvelle vidéo = une ligne en tête de `videos` |
 | Plan éditorial fin 2026 (systèmes et agents IA) | docs/features/plan-editorial-fin-2026.md | **EN COURS 19.11** — 15 articles sur 20 écrits (22.11 → 24.12), dont 13 commités et poussés ; `agence-ia-suisse-romande` en brouillon ; `prestataire-ia-suisse-ou-francais`, n8n et les trois OpenClaw attendent Jonathan |
 | Tri contenu « focus IA » | docs/features/tri-contenu-focus-ia.md | **EN COURS** — en ligne 09.11, bilan 23.11 → 09.12 |
 | Cas client Swiss Dental Care | docs/features/cas-client-swiss-dental-care.md | VALIDÉ — publication production autorisée le 14.10.2026 |
