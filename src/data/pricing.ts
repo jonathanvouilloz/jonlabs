@@ -46,6 +46,30 @@ export const pricing = {
   },
 } as const;
 
+// Logiciel de gestion de box (/logiciel-gestion-box) : mise en place unique, puis une base mensuelle
+// et un prix par box dégressif par tranche (`upTo` = dernière box de la tranche).
+export const gestionBox = {
+  setupFrom: 850,
+  base: 19,
+  tiers: [
+    { upTo: 100, perUnit: 0.7 },
+    { upTo: 200, perUnit: 0.6 },
+    { upTo: Infinity, perUnit: 0.4 },
+  ],
+};
+
+/** Abonnement mensuel en francs pour `units` box et places. */
+export function boxMonthlyPrice(units: number): number {
+  const n = Math.max(0, Math.floor(units));
+  let from = 0;
+  let total = gestionBox.base;
+  for (const t of gestionBox.tiers) {
+    total += t.perUnit * Math.max(0, Math.min(n, t.upTo) - from);
+    from = t.upTo;
+  }
+  return total;
+}
+
 // Conditions communes
 export const terms = {
   payment: "20 % à la commande, 80 % à la livraison",
