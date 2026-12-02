@@ -2,6 +2,7 @@
 // Footer v2 (direction C) : colonnes + barre d'état (heure de Genève, date du dernier build, haut de page).
 import { author } from '../../sample';
 import { nav, HOME } from '../../data/v2';
+import logo from '../../assets/brand/jonlabs-wordmark.png';
 // Colonne services : ancres mot-clé vers les pages piliers.
 const services = [
   { label: 'Agent IA sur mesure', href: '/hermes' },
@@ -18,7 +19,7 @@ const built = new Date().toLocaleDateString('fr-CH', { day: '2-digit', month: '2
   <div class="w">
     <div class="v2-foot">
       <div>
-        <a href={HOME} class="v2-logo">jonlabs<span>.</span></a>
+        <a href={HOME} class="v2-logo" aria-label="Jon Labs, accueil"><img src={logo.src} width={logo.width} height={logo.height} alt="Jon Labs" loading="lazy" /></a>
         <p class="v2-mut">Systèmes IA sur mesure · Genève, Suisse romande</p>
       </div>
       <nav>{[...nav, { label: 'Tarifs', href: '/tarifs' }, { label: 'Contact', href: '/contact' }].map((n) => <a href={n.href}><span class="v2-a">{n.label}</span></a>)}</nav>
