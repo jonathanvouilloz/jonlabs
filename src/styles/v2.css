@@ -59,6 +59,7 @@
 .v2-logo { font-size: 1.4rem; font-weight: 600; }
 .v2-logo span { color: var(--accent); }
 .v2-logo img { display: block; height: 28px; width: auto; }
+.v2-top .v2-logo img { height: 22px; }
 .v2-top-links { display: flex; gap: 28px; font-size: .95rem; }
 .v2-top-links a:hover { color: var(--accent-strong); }
 
