@@ -4,6 +4,8 @@
 // Dernière colonne de la section → barre du bas ; les autres → grille 2 colonnes ; spotlight → encart avec figure iso.
 import { nav, HOME } from '../../data/v2';
 import { mainNav } from '../../data/navigation';
+// Logo canon : noyau/brand/logo/jonlabs-wordmark.png (copie, à resynchroniser si le canon change).
+import logo from '../../assets/brand/jonlabs-wordmark.png';
 interface Props { current?: string; sticky?: boolean }
 const { current, sticky = true } = Astro.props;
 const section = (label?: string) => mainNav.find((s) => s.label === label && s.columns?.length);
@@ -11,7 +13,7 @@ const ext = (external?: boolean) => (external ? { target: '_blank', rel: 'noopen
 ---
 <header class:list={['v2-top r', { 'v2-top-static': !sticky }]} data-top={sticky ? '' : undefined}>
   <div class="w v2-top-in">
-    <a href={HOME} class="v2-logo">jonlabs<span>.</span></a>
+    <a href={HOME} class="v2-logo" aria-label="Jon Labs, accueil"><img src={logo.src} width={logo.width} height={logo.height} alt="Jon Labs" /></a>
     <nav class="v2-pill" data-pill aria-label="Navigation principale">
       {nav.map((n) => {
         const aria = n.href === current ? 'page' : undefined;
