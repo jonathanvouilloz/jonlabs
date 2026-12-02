@@ -17,8 +17,11 @@ import comptabilite from "../assets/logiciel-box/comptabilite.png";
 const pageUrl = `${SITE_URL}/logiciel-gestion-box`;
 const pageTitle = "Logiciel de gestion de box et de garde-meubles";
 const cents = (n: number) => n.toFixed(2).replace(".", ",");
-const [t1, t2, t3] = gestionBox.tiers;
-const tierNote = `+ CHF ${cents(t1.perUnit)} par box et par mois jusqu'à ${t1.upTo} box, CHF ${cents(t2.perUnit)} jusqu'à ${t2.upTo}, puis CHF ${cents(t3.perUnit)}`;
+// Tranches lisibles : « 1 à 100 box », « 101 à 200 box », « dès 201 box ».
+const tierRows = gestionBox.tiers.map((t, i, all) => {
+  const from = i === 0 ? 1 : all[i - 1].upTo + 1;
+  return { label: t.upTo === Infinity ? `Dès ${from} box` : `${from} à ${t.upTo} box`, price: `CHF ${cents(t.perUnit)}` };
+});
 const metaDescription = `Un programme qui envoie vos factures, pointe les paiements et prépare les rappels de vos box. Mise en place dès CHF ${chf(gestionBox.setupFrom)}, abonnement dès CHF ${gestionBox.base} par mois.`;
 const cta = { href: "/contact", label: "Demander une démonstration" };
 
@@ -70,7 +73,7 @@ const plans = [
     points: ["Plan de votre site", "Reprise de vos locataires et de vos baux", "Vos modèles de bail, de facture et de lettre", "Je vous montre tout, chez vous"],
   },
   {
-    name: "Abonnement", prefix: "", price: `CHF ${gestionBox.base}`, unit: "par mois", note: tierNote, featured: true,
+    name: "Abonnement", prefix: "", price: `CHF ${gestionBox.base}`, unit: "par mois", note: "plus un prix par box et par mois :", featured: true,
     points: ["Vos données gardées en sécurité et sauvegardées", "Envoi automatique des factures et des rappels", "Votre site internet, avec la demande de box et la liste d'attente", "Une page où chaque locataire retrouve ses factures", "Mon aide par téléphone ou par e-mail"],
   },
   {
@@ -124,7 +127,8 @@ const rent0 = 180;
 
   <section class="r" aria-label="Aperçu du programme"><div class="w">
     <figure class="gb-shot">
-      <Image src={accueil} alt="Page d'accueil : loyers reçus cette année, loyers en retard et box libres" widths={[640, 960, 1440]} sizes="(max-width: 1180px) 100vw, 1084px" loading="eager" />
+      <video id="gb-demo" src="/videos/logiciel-box-demo.mp4" poster={accueil.src} width="1280" height="800" autoplay muted loop playsinline preload="metadata"
+        aria-label="Le programme en action : la page d'accueil, les tâches du jour, les paiements, la liste d'attente, le plan et les comptes"></video>
     </figure>
   </div></section>
 
@@ -173,6 +177,11 @@ const rent0 = 180;
             <h3 class="v2-meta">{p.name}</h3>
             <p class="v2-price-amount">{p.prefix && <small>{p.prefix}</small>}<b>{p.price}</b>{p.unit && <small>{p.unit}</small>}</p>
             <p class="v2-price-sub">{p.note}</p>
+            {p.featured && (
+              <dl class="gb-tiers">
+                {tierRows.map((t) => <div><dt>{t.label}</dt><dd>{t.price}</dd></div>)}
+              </dl>
+            )}
           </div>
           <ul class="v2-price-list">{p.points.map((x) => <li>{x}</li>)}</ul>
         </article>
@@ -181,7 +190,8 @@ const rent0 = 180;
 
     <div class="gb-calc">
       <div class="gb-calc-in">
-        <p class="v2-meta">Calculez votre abonnement</p>
+        <h3>Calculez votre abonnement</h3>
+        <p class="v2-mut">Déplacez les deux curseurs : le prix se met à jour.</p>
         <label>
           <span>Nombre de box et de places <output id="gb-units-out">{units0}</output></span>
           <input id="gb-units" type="range" min="20" max="600" step="10" value={units0} />
@@ -192,8 +202,8 @@ const rent0 = 180;
         </label>
       </div>
       <dl class="gb-calc-out" aria-live="polite">
-        <div><dt>Votre abonnement</dt><dd><b id="gb-price">CHF {chf(Math.round(boxMonthlyPrice(units0)))}</b> <small>par mois</small></dd></div>
-        <div><dt>Part de vos loyers</dt><dd><b id="gb-share">{((boxMonthlyPrice(units0) / (units0 * rent0)) * 100).toFixed(1).replace(".", ",")} %</b></dd></div>
+        <div class="gb-calc-main"><dt>Votre abonnement</dt><dd><b id="gb-price">CHF {chf(Math.round(boxMonthlyPrice(units0)))}</b> <small>par mois</small></dd></div>
+        <div><dt>Part de vos loyers</dt><dd><b id="gb-share">{((boxMonthlyPrice(units0) / (units0 * rent0)) * 100).toFixed(1).replace(".", ",")} %</b> <small>de vos loyers du mois</small></dd></div>
         <div><dt>Un seul box loué un mois plus tôt paie</dt><dd><b id="gb-payback">{(rent0 / boxMonthlyPrice(units0)).toFixed(1).replace(".", ",")} mois</b> <small>d'abonnement</small></dd></div>
       </dl>
     </div>
@@ -246,13 +256,17 @@ const rent0 = 180;
     el("gb-share").textContent = `${fr((price / (u * r)) * 100)} %`;
     el("gb-payback").textContent = r >= price ? `${fr(r / price)} mois` : `${Math.round((r / price) * 30)} jours`;
   }
+  // Mouvement réduit demandé : la vidéo ne tourne pas seule, elle montre ses commandes.
+  const demo = el("gb-demo") as HTMLVideoElement;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { demo.pause(); demo.controls = true; }
+
   units.addEventListener("input", update);
   rent.addEventListener("input", update);
 </script>
 
 <style>
   .gb-shot { margin: 0; padding: var(--pad); display: grid; align-items: center; background: var(--soft); min-width: 0; }
-  .gb-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r); }
+  .gb-shot img, .gb-shot video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r); }
   .v2-h2.gb-h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.02; }
 
   .gb-compare { width: 100%; border-collapse: collapse; border-top: 1px solid var(--line); }
@@ -269,7 +283,7 @@ const rent0 = 180;
   .gb-plans .v2-price-amount b { font-size: clamp(2.2rem, 3.6vw, 3rem); }
 
   .gb-calc { display: grid; grid-template-columns: 1fr 1.7fr; border-top: 1px solid var(--line); }
-  .gb-calc-in { display: grid; gap: 24px; align-content: start; padding: 36px var(--pad); border-right: 1px solid var(--line); }
+  .gb-calc-in { display: grid; gap: 20px; align-content: start; padding: 36px var(--pad); border-right: 1px solid var(--line); }
   .gb-calc-in label { display: grid; gap: 10px; }
   .gb-calc-in label span { display: flex; justify-content: space-between; gap: 16px; }
   .gb-calc-in output { font-family: var(--display); font-weight: 500; font-size: 1.25rem; letter-spacing: -0.03em; }
@@ -278,9 +292,16 @@ const rent0 = 180;
   .gb-calc-out > div { display: grid; gap: 12px; align-content: space-between; padding: 36px var(--pad); }
   .gb-calc-out > div + div { border-left: 1px solid var(--line); }
   .gb-calc-out dt { color: var(--mut); font-size: .95rem; }
+  .gb-calc-out .gb-calc-main { background: var(--ink); color: #fff; }
+  .gb-calc-out .gb-calc-main dt, .gb-calc-out .gb-calc-main small { color: #C9CBC8; }
+  .gb-calc-out .gb-calc-main b { color: var(--accent); font-size: clamp(2.2rem, 3.6vw, 3rem); }
+  .gb-calc-in h3 { margin: 0; }
+  .gb-tiers { display: grid; margin: 12px 0 0; border-top: 1px solid var(--line); }
+  .gb-tiers > div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .gb-tiers dd { margin: 0; font-weight: 500; font-variant-numeric: tabular-nums; }
   .gb-calc-out dd { margin: 0; }
   .gb-calc-out b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(1.7rem, 2.6vw, 2.2rem); letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .gb-calc-out small { color: var(--mut); font-size: .9rem; }
+  .gb-calc-out small { display: block; margin-top: 6px; color: var(--mut); font-size: .9rem; }
   .gb-fine { padding: 16px var(--pad); border-top: 1px solid var(--line); font-size: .85rem; }
 
   @media (min-width: 901px) { .svc-grid.gb-steps { grid-template-columns: repeat(3, 1fr); } }
