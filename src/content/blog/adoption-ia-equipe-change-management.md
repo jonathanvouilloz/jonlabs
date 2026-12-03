@@ -86,6 +86,8 @@ Trois formats tiennent sans budget lourd :
 
 Le référent ou champion interne n'a pas besoin d'y consacrer un temps plein : **10 à 20% de son temps** suffit généralement dans une petite structure, en complément de son poste habituel.
 
+Avant la première session, pose les règles d'usage par écrit : les outils autorisés, les données qui n'y entrent jamais, qui valide quoi. Mon [modèle de charte IA d'entreprise](/blog/charte-ia-entreprise-modele) donne sept rubriques à copier et à faire relire par un juriste.
+
 ## Mesurer si l'adoption progresse vraiment
 
 L'adoption de l'IA par une équipe se mesure à l'usage réel de l'outil au fil des semaines, pas au nombre de personnes présentes lors d'une session de formation. **Comment mesurer l'adoption de l'IA** dans une petite structure tient en trois indicateurs simples, sans tableau de bord compliqué.

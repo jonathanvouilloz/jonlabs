@@ -205,7 +205,7 @@ Hermes Agent tourne sur ton VPS, mais pour raisonner il appelle un **modèle de 
 
 Un **VPS pour un agent IA** en Suisse protège l'endroit où sont stockés ta base, tes fichiers et la mémoire de l'agent, pas l'endroit où le texte est traité. Pour la partie légale, lis [IA et nLPD en Suisse](/blog/ia-nlpd-conformite-suisse).
 
-Une piste existe si tu veux garder le traitement en Suisse : **Infomaniak AI Services**. Selon Infomaniak, le traitement a lieu en Suisse, les requêtes ne sont ni stockées ni utilisées pour l'entraînement, les modèles sont open source, et 1 million de crédits sont offerts avant le passage au pay-as-you-go. Mais je n'ai pas vérifié si ce service fonctionne avec Hermes Agent, ni s'il est compatible avec l'API OpenAI. Je ne l'affirme donc pas : teste-le avant de bâtir un projet dessus.
+Une piste existe si tu veux garder le traitement en Suisse : **Infomaniak AI Services**. Selon Infomaniak, le traitement a lieu en Suisse, les requêtes ne sont ni stockées ni utilisées pour l'entraînement, les modèles sont open source, et 1 million de crédits sont offerts avant le passage au pay-as-you-go. Mais je n'ai pas vérifié si ce service fonctionne avec Hermes Agent, ni s'il est compatible avec l'API OpenAI. Je ne l'affirme donc pas : teste-le avant de bâtir un projet dessus. L'autre voie, un modèle qui tourne sur ta machine ou ton serveur, est comparée dans [IA locale en entreprise](/blog/ia-locale-entreprise).
 
 Enfin, quel que soit l'hébergeur, garde un humain dans la boucle pour les actions sensibles : mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit) expliquent comment, et [l'intégration d'un agent à tes outils existants](/blog/integrer-agent-ia-outils-existants) montre où brancher ce serveur.
 

@@ -103,7 +103,7 @@ Mon verdict par profil :
 - PME avec une base documentaire : un assistant relié aux documents, dès 149 CHF hors TVA par mois ;
 - PME avec une tâche répétitive branchée sur ses outils : un agent, dès CHF 1'500 de mise en place.
 
-La différence détaillée entre un chatbot scripté et un agent, avec les canaux et le passage à un humain, est dans mon guide pour [automatiser le support client](/blog/automatiser-support-client-ia). Si tu hésites entre deux paliers, on peut en parler en appel découverte : c'est mon travail de [consultant IA à Genève](/consultant-ia).
+La différence détaillée entre un chatbot scripté et un agent, avec les canaux et le passage à un humain, est dans mon guide pour [automatiser le support client](/blog/automatiser-support-client-ia). Au téléphone, la facture se compte à la minute : les prix relevés sont dans l'article sur l'[agent vocal IA](/blog/agent-vocal-ia-entreprise). Si tu hésites entre deux paliers, on peut en parler en appel découverte : c'est mon travail de [consultant IA à Genève](/consultant-ia).
 
 ## Les coûts cachés d'un chatbot IA : ce que le prix affiché ne couvre pas
 

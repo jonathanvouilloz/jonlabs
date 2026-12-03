@@ -220,6 +220,8 @@ Liste toutes les tâches répétitives de la semaine passée. Une feuille, Notio
 
 Calcule un score brut = fréquence × durée × stabilité. Les trois scores les plus élevés sont tes **candidats à l'automatisation prioritaire**.
 
+Si tes tâches s'enchaînent d'un service à l'autre, commence par [cartographier tes processus](/blog/cartographier-processus-avant-automatiser) : la liste des flux, leur volume et leur risque.
+
 ### Étape 2 : Choisir le premier processus (1h)
 
 Prends le score le plus haut. Applique la méthode des 3 critères (fréquence, durée, stabilité, chacun OUI ou NON). Si les trois sont OUI : tu tiens ton premier projet. Sinon, passe au score suivant.

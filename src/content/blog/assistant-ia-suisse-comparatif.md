@@ -54,7 +54,7 @@ Aucun **assistant IA suisse** ou étranger ne règle les trois critères à la f
 
 Chaque prix reste dans la devise de l'éditeur : sans taux de change daté, je n'ai rien converti.
 
-Une **IA hébergée en Suisse**, au sens de ces pages, veut dire que l'éditeur déclare traiter tes requêtes en Suisse. Cette déclaration ne remplace ni le contrat de sous-traitance ni ton propre usage des données. Pour le cadre légal, lis [IA et nLPD en Suisse](/blog/ia-nlpd-conformite-suisse) ; une qualification juridique reste l'affaire d'un juriste.
+Une **IA hébergée en Suisse**, au sens de ces pages, veut dire que l'éditeur déclare traiter tes requêtes en Suisse. Cette déclaration ne remplace ni le contrat de sous-traitance ni ton propre usage des données. Pour le cadre légal, lis [IA et nLPD en Suisse](/blog/ia-nlpd-conformite-suisse) ; une qualification juridique reste l'affaire d'un juriste. Si tu veux que le texte ne quitte pas ta machine ou ton serveur, compare les options dans [IA locale en entreprise : machine, serveur suisse ou API](/blog/ia-locale-entreprise).
 
 ## Euria d'Infomaniak, l'IA suisse gratuite pour écrire et résumer
 

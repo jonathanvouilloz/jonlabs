@@ -99,7 +99,7 @@ Deux points souvent oubliés, que personne ne t'explique avant de signer.
 - **App Store Apple** : un compte développeur coûte **99 USD par an** ([Apple Developer Program](https://developer.apple.com/programs/)). Le délai de validation de l'app par Apple est de **1 à 7 jours** (Apple peut refuser et demander des corrections). Prévoir ce délai dans ton planning.
 - **Google Play** : un compte développeur coûte **25 USD une seule fois** ([Google Play Console](https://play.google.com/console/about/)). Le délai de validation est de **2 à 3 jours**.
 
-La publication est suivie d'un suivi post-lancement de 2 à 4 semaines : corrections des bugs remontés par les premiers utilisateurs, ajustements de performance.
+La publication est suivie d'un suivi post-lancement de 2 à 4 semaines : corrections des bugs remontés par les premiers utilisateurs, ajustements de performance. Je raconte une publication complète dans [sortir une app mobile de zéro à l'App Store](/blog/sortir-application-mobile-app-store).
 
 ---
 

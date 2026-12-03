@@ -74,7 +74,7 @@ Avec un coût horaire chargé de **CHF 70**, le calcul se pose ainsi :
 - ROI sur 12 mois : (9'100 − 3'000) / 3'000 = **203%**
 - Retour sur investissement (payback) : CHF 3'000 / (CHF 175 de gain hebdomadaire) ≈ **17 semaines**, soit un peu plus de 4 mois
 
-Ce type de calcul se retrouve dans les [cas d'usage d'agent IA déjà documentés](/blog/agent-ia-entreprise-cas-usage) pour d'autres processus métier (facturation, support client, prospection), avec des ordres de grandeur comparables une fois le coût horaire suisse appliqué correctement.
+Ce type de calcul se retrouve dans les [cas d'usage d'agent IA déjà documentés](/blog/agent-ia-entreprise-cas-usage) pour d'autres processus métier (facturation, support client, [prospection](/blog/automatiser-prospection-crm-ia)), avec des ordres de grandeur comparables une fois le coût horaire suisse appliqué correctement. Pour un cas raconté de bout en bout, lis [ce qu'une PME romande récupère avec l'IA](/blog/avant-apres-automatisation-pme-romande).
 
 <!-- TODO:image infographic, avant/après du temps passé sur une tâche automatisée, brief: src/content/blog/.briefs/calculer-gain-temps-automatisation.md#image-2 -->
 

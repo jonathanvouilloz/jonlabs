@@ -1,11 +1,11 @@
 ---
-title: "Agence IA en Suisse : agence, freelance ou intégrateur ?"
-h1: "Agence IA en Suisse romande : agence, freelance ou intégrateur, 8 critères pour choisir"
-description: "8 critères vérifiables pour choisir une agence IA en Suisse, et 12 acteurs romands relevés le 19.11.2026. Écrit par un freelance. Demande un cadrage."
+title: "Agence IA en Suisse : 12 acteurs et l'option freelance"
+h1: "Agence IA en Suisse romande : 12 acteurs, ce qu'une agence te fait payer et quand un freelance suffit"
+description: "12 agences IA romandes relevées le 19.11.2026, ce qu'une agence te fait payer en plus et quand un freelance suffit. Écrit par un freelance genevois."
 pubDate: 2026-12-10
 author: "Jon"
 category: "automatisation"
-draft: true
+draft: false
 featured: false
 image:
   url: "/images/blog/agence-ia-suisse-romande.webp"
@@ -20,36 +20,27 @@ tags:
   - "choisir-prestataire-ia"
 faqs:
   - question: "Agence IA ou freelance pour une PME de cinq personnes ?"
-    answer: "Les deux peuvent convenir : une agence quand plusieurs projets tournent en parallèle ou quand le volume dépasse une mission, et, à mon avis, quand il faut une équipe de remplacement, un intégrateur qui exploite déjà ton ERP ou ton CRM, ou plusieurs références. Sinon, applique la même grille de huit critères aux deux."
+    answer: "Un freelance, dans la plupart des cas : tu parles à la personne qui code, la mise en place coûte moins cher et rien ne t'engage dans la durée. Une agence se justifie si personne ne peut attendre le retour du freelance pendant une absence, si un appel d'offres exige une équipe, ou pour une grosse application qui demande un suivi formel et un support client organisé."
   - question: "Combien coûte une agence IA en Suisse ?"
     answer: "Sur les pages lues le 19.11.2026, cinq des douze acteurs relevés publient un prix lié à l'IA, et les sept autres n'en indiquent pas sur la page lue. Les périmètres diffèrent, donc ces montants ne se comparent pas. Mes tarifs sont publiés sur /tarifs : agent IA dès CHF 1'500, sur devis."
   - question: "Comment vérifier la référence d'un prestataire IA ?"
     answer: "Demande un client nommé, la date du projet et un chiffre attribué à ce client, puis appelle-le. Sans nom, sans date ou sans contact, une référence ne se vérifie pas."
 ---
-Pour choisir une **agence IA en Suisse**, vérifie toi-même huit points avant de signer, du nom de la personne qui code au lieu où tourne le modèle d'IA. Tu trouveras ici cette grille, les trois types de prestataires, et douze acteurs romands relevés sur google.ch le 19.11.2026, avec la règle qui les a fait entrer dans la liste.
+Une **agence IA en Suisse** te vend le travail d'une équipe, et tu paies aussi l'équipe autour : commerciaux, chef de projet, locaux. Pour une PME de 1 à 15 personnes, un freelance fait le même travail plus directement et pour un ticket d'entrée plus bas. Tu trouveras ici douze acteurs romands relevés sur google.ch le 19.11.2026, ce qu'une agence te fait payer en plus, les cas où elle vaut quand même mieux, et une grille de huit critères pour comparer.
 
-Je suis freelance à Genève : Jon Labs fait partie des options que cet article compare. Je le dis avant le reste, et je me place à part des douze acteurs relevés. Mon travail de [consultant IA à Genève](/consultant-ia) est une des réponses possibles à ta recherche. Je dis aussi dans quels cas une agence ou un intégrateur convient mieux qu'un freelance. Je n'ai ni testé ni appelé les acteurs cités : je rapporte ce que leur site affichait le 19.11.2026.
+Je suis freelance à Genève : mon avis n'est pas neutre, et je le dis avant le reste. Les douze acteurs sont présentés tels que leurs pages se décrivent, sans note ni classement. Je n'en ai testé ni appelé aucun.
 
 > **L'essentiel en bref**
 >
-> - Trois types de prestataires : l'agence (une équipe), le freelance (une personne qui vend et réalise) et l'intégrateur (lié à un logiciel de gestion ou à un CRM).
+> - Une agence fait payer sa structure : la personne qui vend, celle qui gère le projet, celle qui code. Un freelance est les trois à la fois.
 > - Douze acteurs romands relevés le 19.11.2026 selon une règle écrite, en ordre alphabétique, sans note ni classement.
 > - Sur les pages lues ce jour-là, cinq des douze publient un prix lié à l'IA, sept n'en indiquent pas.
+> - Une agence vaut mieux dans trois cas : des absences que personne ne peut attendre, un appel d'offres qui exige une équipe, une grosse application qui demande un suivi formel et un support organisé.
 > - Huit critères vérifiables sans connaissance technique, à appliquer à tout prestataire, moi compris.
-
-## Agence IA, freelance ou intégrateur : quand une agence convient mieux qu'un freelance
-
-Pour une PME, ce qui les sépare se résume à qui fait le travail, combien de personnes peuvent s'y mettre, et qui reprend le dossier si quelqu'un s'en va. Une agence IA pour PME est une structure à plusieurs personnes, où celle qui vend le projet ne le construit pas toujours. Un consultant IA freelance vend, conçoit et livre lui-même : tu parles à celui qui code, et sa capacité s'arrête à son agenda. Un intégrateur est un prestataire lié à un logiciel de gestion ou à un CRM, qui ajoute l'IA à l'outil qu'il installe déjà chez toi.
-
-Une agence convient mieux quand plusieurs projets tournent en parallèle ou quand le volume dépasse une mission. Le métier lui-même est décrit dans mon article sur [ce que fait un consultant IA](/blog/consultant-ia-c-est-quoi).
-
-À mon avis, trois autres cas penchent vers une agence ou un intégrateur : il te faut une équipe qui remplace quelqu'un pendant ses absences ; ton projet touche un ERP ou un CRM qu'un intégrateur exploite déjà chez toi ; un appel d'offres exige plusieurs références ou une assurance. Dans ces cas-là, un freelance seul, moi compris, n'est pas le bon format.
-
-La grille plus bas s'applique à un freelance IA en Suisse romande comme à une agence. Si tu cherches un produit prêt à l'emploi plutôt qu'un prestataire, mon [comparatif des assistants IA suisses](/blog/assistant-ia-suisse-comparatif) part de l'autre bout.
 
 ## Agence IA en Suisse romande : 12 acteurs relevés sur google.ch le 19.11.2026 et la règle qui les a fait entrer
 
-J'ai retenu les acteurs qui remplissent trois conditions le 19.11.2026 : ils figurent dans les dix premiers résultats organiques de google.ch pour au moins une des requêtes « agence ia suisse », « agence ia genève » ou « agence automatisation ia » ; leur site indique un siège ou un établissement en Suisse romande ; leur site décrit une offre d'IA pour des entreprises. J'ai écarté les annuaires, les médias, les écoles, les institutions, les offres d'emploi, et neuf sites dont le siège n'est pas en Suisse romande ou dont la page lue ne permet pas de le vérifier : ils sont listés un par un, avec leur motif, sous le tableau. « Agence ia lausanne » n'a pas été relevée. Ce relevé ne dit rien des acteurs qui n'apparaissent pas dans ces résultats. Le tableau est en ordre alphabétique : ce n'est pas un classement. Jon Labs n'apparaît pas dans ces résultats aujourd'hui, il est présenté à part.
+J'ai retenu les acteurs qui remplissent trois conditions le 19.11.2026 : ils figurent dans les dix premiers résultats organiques de google.ch pour au moins une des requêtes « agence ia suisse », « agence ia genève » ou « agence automatisation ia » ; leur site indique un siège ou un établissement en Suisse romande ; leur site décrit une offre d'IA pour des entreprises. J'ai écarté les annuaires, les médias, les écoles, les institutions, les offres d'emploi, et neuf sites dont le siège n'est pas en Suisse romande ou dont la page lue ne permet pas de le vérifier : ils sont listés un par un, avec leur motif, sous le tableau. « Agence ia lausanne » n'a pas été relevée. Ce relevé ne dit rien des acteurs qui n'apparaissent pas dans ces résultats. Le tableau est en ordre alphabétique : ce n'est pas un classement.
 
 Des prestataires romands absents de ces résultats, agence d'automatisation IA ou autre, ne figurent donc pas ici, et leur absence ne dit rien d'eux. Chaque case reprend la page de l'acteur au 19.11.2026, entre guillemets quand c'est sa formulation. « Non indiqué sur la page lue » veut dire que la page ne le mentionnait pas, rien de plus.
 
@@ -82,13 +73,51 @@ Les neuf sites écartés, avec le motif constaté le 19.11.2026 sur leur propre 
 
 Limites : titres et domaines des résultats seulement, une page par acteur, aucun acteur testé ni appelé.
 
-Jon Labs, à part : je ne figure pas dans ces résultats le 19.11.2026. Je suis freelance à Genève, et ma page d'offre l'écrit ainsi : « vous parlez directement à la personne qui conçoit et code ». Mes prix sont dans la partie prix. Deux installations tournent chez des clients : chez Wildcat Muay Thai, environ 2 $ d'IA par mois pour 100 demandes, mesuré sur [l'agent qui répond aux mails clients](/blog/agent-ia-repondre-mails-clients) ; chez Barber Concept, 500+ mails traités, chiffre déclaré, avec des agents en production depuis le 24.09.2026. Ce sont mes chiffres, présentés par moi : lis-les avec la même prudence que les déclarations des autres acteurs.
+Jon Labs n'apparaît pas dans ces résultats le 19.11.2026 : je me présente plus bas, à part.
 
 ### Agence IA à Genève et agence IA à Lausanne : ce que la proximité change et ce qu'elle ne prouve pas
 
 Une agence IA à Genève ou une agence IA à Lausanne te permet surtout un rendez-vous sur place. Son adresse se lit dans les mentions légales, et tu peux vérifier une forme juridique sur Zefix. Une adresse ne dit ni où tourne le serveur, ni où tourne le modèle d'IA : c'est le critère 4 de la grille.
 
 Dans le relevé, huit acteurs indiquent Genève, Carouge ou Petit-Lancy (voir le tableau). Côté Lausanne, Djtal indique une adresse à Lausanne et une à Fribourg, et ILYGO le canton de Vaud. Communicactiv a son adresse légale à Corcelles-Cormondrèche (NE) : Lancy figure seulement dans la liste des communes où l'entreprise dit intervenir. Pour ma part, j'ai aussi une page de [consultant IA à Lausanne](/consultant-ia/lausanne).
+
+## Ce qu'une agence IA te fait payer en plus
+
+Une agence IA pour PME est une structure à plusieurs personnes. Celle qui te vend le projet n'est souvent pas celle qui le construit : entre toi et la personne qui code, il y a un commercial, puis un chef de projet. Chaque étage a un salaire, et ton devis le finance.
+
+Ce que ça change pour toi, concrètement :
+
+- **Le ticket d'entrée.** La structure se paie dès le premier projet. Sur les pages lues le 19.11.2026, AAA-ai annonce « à partir de 3'000 CHF » pour un agent IA, et Djtal un agent IA à CHF 12'800 « en production ». Ma mise en place démarre à CHF 1'500. Les périmètres diffèrent : compare des devis sur le même besoin, pas des prix d'appel.
+- **L'information qui se perd.** Ce que tu expliques au commercial arrive au développeur résumé par le chef de projet. Une règle métier mal transmise se découvre à la livraison.
+- **L'interlocuteur qui change.** La personne qui a compris ton métier peut passer sur un autre client ou quitter l'agence. Tu réexpliques.
+- **La souplesse.** Un changement en cours de route repasse par le devis et le planning de l'équipe.
+
+Un point à l'honnêteté : au mois, certaines offres sont moins chères que la mienne. Swiss Agent Network publie des abonnements dès CHF 99 par mois sans frais de mise en place. Compare le total sur douze mois, et ce que l'agent sait faire avec tes outils à toi.
+
+## Quand une agence IA vaut mieux qu'un freelance
+
+Je le dis aussi franchement : dans trois cas, un freelance seul, moi compris, n'est pas le bon format.
+
+1. **Les absences.** Un freelance est une personne. S'il est malade ou en vacances, ton projet attend. Si ton activité ne peut pas attendre son retour, il te faut une équipe qui se remplace.
+2. **L'appel d'offres.** Un marché public ou un grand compte demande parfois plusieurs références, une assurance ou une équipe nommée. Un freelance n'y entre pas toujours.
+3. **La grosse application d'entreprise.** Plusieurs équipes, des dizaines d'utilisateurs, un suivi de projet formel avec rapports et comités, un support client avec des horaires et des délais de réponse garantis par contrat. C'est le terrain d'une agence : sa structure, qui coûte cher sur un petit projet, devient alors utile.
+
+Hors de ces cas, la taille d'une agence ne t'apporte rien que tu ne paies pas.
+
+## Quand un freelance suffit, et comment je travaille
+
+Pour une PME de 1 à 15 personnes, un agent IA, une automatisation ou une application métier tiennent dans une mission. Un freelance suffit, et il a trois avantages que la structure d'une agence ne peut pas offrir : tu parles à la personne qui code, la décision se prend dans la conversation, et le prix ne finance que le travail.
+
+Jon Labs, c'est moi, à Genève. Ma page d'offre l'écrit ainsi : « vous parlez directement à la personne qui conçoit et code ». Mes conditions sont publiques :
+
+- agent IA dès CHF 1'500 de mise en place, sur devis ;
+- fonctionnement dès CHF 15 par mois, payé directement par toi à l'hébergeur, sans marge de ma part ;
+- 20 % à la commande, 80 % à la livraison ;
+- aucun contrat de durée minimale.
+
+Deux installations tournent chez des clients. Chez Wildcat Muay Thai, l'agent prépare les réponses aux demandes des clients pour environ 2 $ d'IA par mois pour 100 demandes, mesuré et raconté dans [l'agent qui répond aux mails clients](/blog/agent-ia-repondre-mails-clients). Chez Barber Concept, 500+ mails traités, chiffre déclaré, avec des agents en production depuis le 24.09.2026. Ce sont mes chiffres, présentés par moi : vérifie-les comme ceux des autres, avec la grille plus bas.
+
+Le métier lui-même est décrit dans [ce que fait un consultant IA](/blog/consultant-ia-c-est-quoi). Si tu cherches un produit prêt à l'emploi plutôt qu'un prestataire, mon [comparatif des assistants IA suisses](/blog/assistant-ia-suisse-comparatif) part de l'autre bout.
 
 ## Agence IA en Suisse : la grille de 8 critères qu'un dirigeant peut vérifier lui-même
 
@@ -127,7 +156,7 @@ Sur les pages que j'ai lues le 19.11.2026, cinq des douze acteurs publient un pr
 
 Chez IAtelier, les 89 CHF par mois sont le prix d'un service de rappel des appels manqués par SMS. Le tarif de son assistant n'est pas publié : la page parle d'un forfait mensuel sans engagement dont le montant « est annoncé avant de commencer ».
 
-Mes [tarifs publics en CHF](/tarifs) : agent IA dès CHF 1'500, sur devis ; coût de fonctionnement dès CHF 15 par mois, payé directement par toi, sans marge de ma part ; 20 % à la commande et 80 % à la livraison ; aucun contrat de durée minimale ; prix en CHF, hors TVA (exonéré). Mise en place et mois suivant : deux montants à demander, chez moi comme ailleurs.
+Mes [tarifs publics en CHF](/tarifs) sont résumés plus haut, dans la partie sur le freelance. Mise en place et mois suivant : deux montants à demander, chez moi comme ailleurs. Mes prix sont hors TVA (exonéré).
 
 ## FAQ : questions à poser avant de signer avec une agence IA
 
@@ -147,7 +176,7 @@ Pour la question 5, voir les [garde-fous d'un agent IA](/blog/garde-fous-ia-vali
 
 ### Agence IA ou freelance pour une PME de cinq personnes ?
 
-Les deux peuvent convenir : une agence quand plusieurs projets tournent en parallèle, quand le volume dépasse une mission ou dans les cas de la première partie. Sinon, applique la même grille de huit critères aux deux.
+Un freelance, dans la plupart des cas : tu parles à la personne qui code, la mise en place coûte moins cher et rien ne t'engage dans la durée. Une agence se justifie si personne ne peut attendre le retour du freelance pendant une absence, si un appel d'offres exige une équipe, ou pour une grosse application qui demande un suivi formel et un support client organisé.
 
 ### Combien coûte une agence IA en Suisse ?
 
@@ -161,15 +190,14 @@ Trois questions courtes en plus :
 
 - Où vérifier la forme juridique d'un prestataire ? Sur Zefix, en cherchant son nom.
 - Un prestataire à Genève traite-t-il mes données en Suisse ? Pas forcément : son adresse ne dit rien du serveur ni du modèle, demande-le par écrit.
-- Qu'est-ce qu'un intégrateur ? Un prestataire lié à un logiciel de gestion ou à un CRM, qui ajoute l'IA à l'outil qu'il installe.
 
 ---
 
 ## Conclusion : choisir un prestataire IA en Suisse romande
 
-Ce relevé suit une règle écrite : trois requêtes sur google.ch le 19.11.2026, un siège ou un établissement en Suisse romande, une offre d'IA pour des entreprises. Il ne couvre ni « agence ia lausanne » ni les prestataires absents de ces résultats, et il ne juge aucun des douze acteurs. Je reste une des options. Une agence ou un intégrateur convient mieux quand plusieurs projets tournent en parallèle ou quand le volume dépasse une mission, et, à mon avis, quand il te faut une équipe de remplacement, un ERP ou un CRM déjà exploité par un intégrateur, ou plusieurs références. Dans tous les cas, fais répondre par écrit aux huit critères avant de signer.
+Pour une PME romande, la question n'est pas tant « quelle agence IA » que « ai-je besoin d'une agence ». Si ton projet tient dans une mission, un freelance fait le même travail, te parle directement et coûte moins cher à l'entrée. Garde l'agence pour les absences que personne ne peut attendre, les appels d'offres et les grosses applications qui demandent un suivi formel. Dans tous les cas, fais répondre par écrit aux huit critères avant de signer, moi compris.
 
-Si ton projet tient dans une mission, mon offre de [consultant IA à Genève](/consultant-ia) explique comment je travaille.
+Le relevé suit une règle écrite (trois requêtes sur google.ch le 19.11.2026, un siège en Suisse romande, une offre d'IA pour des entreprises) et ne juge aucun des douze acteurs. Mon offre de [consultant IA à Genève](/consultant-ia) explique comment je travaille.
 
 [**Discuter de ton projet IA →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=agence-ia-suisse-romande)
 

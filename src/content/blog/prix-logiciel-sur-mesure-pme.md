@@ -66,7 +66,7 @@ Avant de budgéter, pose-toi aussi la question de savoir si [un logiciel sur mes
 
 Voici les fourchettes observées en Suisse romande, aux tarifs d'un freelance senior (130–180 CHF/h). Une agence ajoute 20 à 40 % sur ces fourchettes.
 
-Jette un œil aux [5 cas concrets d'applications métier livrées](/blog/application-metier-pme-sur-mesure) pour voir comment ces chiffres se traduisent dans des projets réels.
+Jette un œil aux [5 cas concrets d'applications métier livrées](/blog/application-metier-pme-sur-mesure) pour voir comment ces chiffres se traduisent dans des projets réels. Quand le logiciel existe déjà pour ton métier, le ticket baisse : mon [logiciel de gestion de box et garde-meubles](/logiciel-gestion-box) démarre à CHF 850 de mise en place.
 
 ### Profil 1 : outil interne simple (15 000–40 000 CHF)
 

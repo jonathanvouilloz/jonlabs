@@ -69,7 +69,7 @@ Le freelance a trois avantages concrets pour une petite structure : la personne 
 
 L'**agence IA** absorbe davantage de volume si tu as plusieurs chantiers en parallèle ou une envergure qui dépasse une seule mission ponctuelle. Le revers : plus de couches d'intermédiaires entre toi et la personne qui code réellement, et un ticket d'entrée généralement plus élevé pour financer cette structure.
 
-Avis tranché : pour un premier projet, le freelance spécialisé en IA est presque toujours le bon calibre. Tu valides le principe sur un cas maîtrisé, avec un interlocuteur unique du début à la fin, avant d'envisager une structure plus lourde si le besoin grandit.
+Avis tranché : pour un premier projet, le freelance spécialisé en IA est presque toujours le bon calibre. Tu valides le principe sur un cas maîtrisé, avec un interlocuteur unique du début à la fin, avant d'envisager une structure plus lourde si le besoin grandit. Les huit critères pour comparer une agence, un freelance ou un intégrateur sont dans mon article sur les [agences IA en Suisse romande](/blog/agence-ia-suisse-romande).
 
 ## Quand engager un consultant IA (et quand ce n'est pas encore le moment)
 

@@ -44,7 +44,7 @@ Si tu n'as pas encore posé les bases de ta stratégie IA globale, commence par 
 
 ## Semaine 1-2 : cadrer le cas d'usage de ton agent IA avant de choisir un outil
 
-Les deux premières semaines servent à choisir un seul cas d'usage, pas dix. C'est l'étape que la majorité des projets sautent, et c'est celle qui explique le plus d'échecs plus loin dans le processus.
+Les deux premières semaines servent à choisir un seul cas d'usage, pas dix. C'est l'étape que la majorité des projets sautent, et c'est celle qui explique le plus d'échecs plus loin dans le processus. Pour choisir ce cas d'usage, [cartographie d'abord tes processus](/blog/cartographier-processus-avant-automatiser) : chaque flux avec son volume et son risque.
 
 Trois critères permettent de sélectionner le bon cas d'usage à ce stade : le volume (combien de fois la tâche revient par semaine), la répétitivité (est-ce que la tâche suit toujours le même schéma) et le risque (que se passe-t-il si l'agent se trompe). Un bon premier cas d'usage combine un volume élevé, une répétitivité forte et un risque faible, comme le tri d'emails entrants ou la relance de documents manquants.
 
@@ -56,7 +56,7 @@ Ce cadrage initial correspond exactement à la logique d'un projet pilote pensé
 
 ## Semaine 3-4 : construire et tester ton agent IA en conditions réelles
 
-Les semaines 3 et 4 servent à construire l'agent sur des données réelles, jamais sur des exemples fictifs. C'est la différence entre un prototype qui fonctionne en démo et un agent qui tient en production.
+Les semaines 3 et 4 servent à construire l'agent sur des données réelles, jamais sur des exemples fictifs. C'est la différence entre un prototype qui fonctionne en démo et un agent qui tient en production. Les critères de succès à fixer avant de commencer sont dans [projet pilote IA : prouver le ROI en 30 jours](/blog/projet-pilote-ia-30-jours).
 
 Sur le terrain, cette phase se déroule en trois temps : configuration de l'agent sur le cas d'usage retenu, connexion aux outils existants (boîte mail, CRM, tableur), puis tests avec un petit **groupe pilote** de 2 à 4 personnes maximum. Ce groupe pilote traite les vrais dossiers de la semaine, pas des cas inventés pour l'occasion. C'est la seule façon de repérer les angles morts avant d'ouvrir l'agent à tout le monde.
 

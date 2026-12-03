@@ -97,7 +97,7 @@ Pour aller plus loin, il me faudrait un temps chronométré, un taux de validati
 
 ## Faire créer un agent IA : la grille d'un freelance et ce que les prestataires romands publient
 
-Pour **faire créer un agent IA**, trois familles existent, que je ne classe pas : le freelance, l'intégrateur ou l'agence, l'assistant en abonnement.
+Pour **faire créer un agent IA**, trois familles existent, que je ne classe pas : le freelance, l'intégrateur ou l'agence, l'assistant en abonnement. Pour comparer des prestataires précis, j'ai relevé douze acteurs romands et une grille de huit critères dans [agence IA en Suisse : agence, freelance ou intégrateur](/blog/agence-ia-suisse-romande).
 
 | Qui | Ce qui est publié | Ce qui ne l'est pas |
 |---|---|---|

@@ -96,6 +96,7 @@ export const mainNav: NavSection[] = [
         items: [
           { label: 'IA pour fiduciaires', href: '/metiers/ia-fiduciaire', icon: 'ri-calculator-line' },
           { label: 'IA pour agences immobilières', href: '/metiers/ia-agence-immobiliere', icon: 'ri-building-line' },
+          { label: 'Logiciel pour loueurs de box', href: '/logiciel-gestion-box', icon: 'ri-archive-drawer-line' },
         ],
       },
     ],

@@ -59,7 +59,7 @@ Cette distinction rejoint un débat plus large sur l'automatisation en entrepris
 
 ## Quels canaux automatiser en premier
 
-Email et formulaire web s'automatisent en premier parce qu'ils sont asynchrones et faciles à cadrer, le téléphone reste humain plus longtemps. Cette priorité n'a rien d'arbitraire : elle suit la difficulté réelle à contrôler la conversation.
+Email et formulaire web s'automatisent en premier parce qu'ils sont asynchrones et faciles à cadrer, le téléphone reste humain plus longtemps. Cette priorité n'a rien d'arbitraire : elle suit la difficulté réelle à contrôler la conversation. Si tu veux quand même tester la voix, j'ai relevé les prix à la minute et les limites dans [agent vocal IA : prix par minute et limites](/blog/agent-vocal-ia-entreprise).
 
 Un email ou un formulaire laisse le temps de qualifier la demande avant de répondre : l'agent lit le message en entier, identifie l'intention, consulte le système concerné, puis répond ou escalade. Rien ne presse, aucune voix à interpréter en direct. C'est le terrain idéal pour démarrer une **automatisation du support client avec l'IA**, avec un risque limité si l'agent hésite sur un cas ambigu.
 

@@ -122,7 +122,7 @@ Un SaaS conçu pour 10 000 clients couvre les cas génériques, pas les tiens. S
 
 Une donnée saisie deux fois, c'est un risque d'erreur et un coût caché. Comme dans le Profil B : 2h/semaine de saisie manuelle représentent 15 600 CHF sur 3 ans à 50 CHF/h. Ce coût ne figure dans aucune facture SaaS.
 
-Pour les cas concrets d'entreprises qui ont franchi le pas, je détaille [5 cas concrets d'applications métier pour PME romandes](/blog/application-metier-pme-sur-mesure) avec les chiffres réels de chaque projet (entre 7 500 et 22 000 CHF).
+Pour les cas concrets d'entreprises qui ont franchi le pas, je détaille [5 cas concrets d'applications métier pour PME romandes](/blog/application-metier-pme-sur-mesure) avec les chiffres réels de chaque projet (entre 7 500 et 22 000 CHF). Entre les deux existe le logiciel déjà construit pour un métier précis : c'est ce que je propose aux loueurs avec mon [logiciel de gestion de box et garde-meubles](/logiciel-gestion-box).
 
 **3. Tu adaptes tes process au logiciel plutôt que l'inverse**
 

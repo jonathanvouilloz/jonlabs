@@ -55,7 +55,7 @@ A CHF 60 à 90/h pour un collaborateur chargé en Suisse romande, on parle de CH
 
 Le McKinsey Global Institute estimait en 2017 que 45% des tâches effectuées par les employés sont techniquement automatisables avec les technologies disponibles. En 2026, ce chiffre est largement dépassé. Les agents IA autonomes ouvrent des cas d'usage qui n'existaient pas il y a 18 mois.
 
-Une fiduciaire lausannoise cliente : 4h/semaine consacrées à envoyer des rappels de paiement manuels. Avec n8n, ce processus tourne seul depuis 8 mois. Gain réel mesuré : CHF 1 280/mois net après amortissement de la configuration.
+Une fiduciaire lausannoise cliente : 4h/semaine consacrées à envoyer des rappels de paiement manuels. Avec n8n, ce processus tourne seul depuis 8 mois. Gain réel mesuré : CHF 1 280/mois net après amortissement de la configuration. D'autres cas chiffrés avant et après sont dans [ce qu'une PME romande récupère avec l'IA](/blog/avant-apres-automatisation-pme-romande).
 
 Ce n'est pas de la magie, c'est de l'arithmétique. Et le **ROI de l'automatisation** se calcule en moins de 10 minutes avec les données que tu as déjà.
 
@@ -71,6 +71,7 @@ Exemples concrets pour une PME romande :
 - Nouvelle facture créée dans ton outil de compta → email de confirmation envoyé au client + ligne ajoutée dans Google Sheets
 - Formulaire de contact reçu → notification Slack + création de tâche dans Notion + réponse automatique au prospect
 - Fin de mois → rapport extrait du CRM, mis en forme et envoyé à toute l'équipe
+- Nouveau collaborateur enregistré → contrat et attestation préparés depuis un modèle ([automatiser RH et onboarding](/blog/automatiser-rh-onboarding-ia))
 
 Fiable, auditable, reproductible à 100%, peu coûteux.
 
