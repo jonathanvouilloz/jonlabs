@@ -8,7 +8,7 @@ image:
   url: "/images/blog/euria-infomaniak-avis.webp"
   alt: "Illustration éditoriale : statue antique avec un petit bouclier à croix suisse devant une fenêtre de discussion, accent vert"
 category: "automatisation"
-tags: ["euria", "infomaniak", "assistant-ia", "nlpd", "suisse", "prix"]
+tags: ["euria", "assistant-ia", "nlpd", "suisse", "prix"]
 featured: false
 draft: false
 readingTime: 10

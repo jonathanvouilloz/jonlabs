@@ -9,7 +9,7 @@ image:
   alt: "Illustration éditoriale : statue antique devant trois marches de hauteur croissante, accent vert"
 category: "automatisation"
 tags:
-  - "chatbot"
+  - "support-client"
   - "prix"
   - "agent-ia"
   - "pme"

@@ -31,11 +31,6 @@ export const organizationData = {
     "postalCode": "1224",
     "addressCountry": "CH"
   },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 46.1932,
-    "longitude": 6.1904
-  },
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+41789447707",

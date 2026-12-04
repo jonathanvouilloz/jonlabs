@@ -9,8 +9,6 @@ image:
   alt: "Illustration éditoriale : statue antique devant une rangée de postes de travail reliés à un coffre entrouvert, accent vert"
 category: "automatisation"
 tags:
-  - "claude"
-  - "anthropic"
   - "claude-team"
   - "claude-enterprise"
   - "nlpd"

@@ -8,7 +8,7 @@ image:
   url: "/images/blog/claude-duet-suisse.webp"
   alt: "Statue antique devant un téléphone allumé, face à une porte entrouverte barrée par un cordon de file d'attente"
 category: "automatisation"
-tags: ["claude-duet", "anthropic", "agent-ia", "nlpd", "suisse", "assistant-ia"]
+tags: ["claude-duet", "agent-ia", "nlpd", "suisse", "assistant-ia"]
 featured: false
 draft: false
 readingTime: 9

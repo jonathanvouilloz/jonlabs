@@ -8,7 +8,7 @@ image:
   url: "/images/blog/nod-n8n-agent-ia-personnel.webp"
   alt: "Illustration : une main de statue tient un cadenas sur le fil qui relie une fenêtre de chat à un agenda, une enveloppe et une fiche"
 category: "automatisation"
-tags: ["nod", "n8n", "agent-ia", "assistant-ia", "auto-hebergement", "outils-ia"]
+tags: ["nod", "no-code", "agent-ia", "assistant-ia", "auto-hebergement", "outils-ia"]
 featured: false
 draft: false
 readingTime: 15

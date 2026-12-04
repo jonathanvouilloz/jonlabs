@@ -8,7 +8,7 @@ image:
   url: "/images/blog/installer-hermes-agent.webp"
   alt: "Statue antique en noir et blanc devant un ordinateur portable relié par des câbles verts à un petit serveur ouvert"
 category: "automatisation"
-tags: ["hermes-agent", "installation", "vps", "docker", "agent-ia", "nlpd"]
+tags: ["hermes-agent", "installation", "docker", "agent-ia", "nlpd"]
 featured: false
 draft: false
 readingTime: 11
