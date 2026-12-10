@@ -45,6 +45,7 @@ Propres au site : « premium », « clé en main », « révolutionner », « no
 ## Travers IA à surveiller
 
 - Tirets cadratins en série, triades systématiques, « non seulement… mais aussi ».
+- Le contraste en bouts de phrase « X, pas Y » (« sur des vrais mails, pas en théorie », « il ne s'installe pas, il se forme ») : dire la chose positive en une phrase entière.
 - Conclusion qui résume l'article.
 - Liste à puces là où une phrase suffit.
 - Hedging : « il convient de », « il est possible que », « dans certains cas ».

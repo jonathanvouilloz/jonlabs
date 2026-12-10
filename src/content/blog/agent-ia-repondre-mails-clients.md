@@ -81,7 +81,7 @@ Deux règles tiennent tout le reste :
 
 ## Comment l'agent IA écrit des réponses qui ne sonnent pas robot
 
-Le ton juste est venu des vraies réponses de Meaw, pas des consignes de style. J'ai d'abord écrit des instructions du genre « sois chaleureux, tutoie, reste bref ». Le résultat sonnait comme un service client. Quand j'ai donné à l'**assistant mail** une série de mails réellement envoyés par Meaw, le ton robot a disparu.
+Le ton juste est venu des vraies réponses de Meaw, pas des consignes de style. J'ai d'abord écrit des instructions du genre « sois chaleureux, tutoie, reste bref ». Le résultat sonnait comme un service client. Quand j'ai donné à l'**assistant mail** une série de mails réellement envoyés par Meaw, le ton robot a disparu. Pourquoi les exemples marchent mieux, et comment l'agent progresse ensuite : je le détaille dans [la méthode pour former un agent IA](/blog/former-agent-ia-voir-faire-corriger).
 
 Le brouillon part aussi dans la langue du client : français, anglais ou espagnol, l'agent suit. Et l'accusé de réception reprend le contenu de la demande. « Nous avons bien reçu votre message » se repère tout de suite comme un mail automatique. « On a bien pris en compte ta demande de logement et de scooter » donne l'impression que quelqu'un a lu, et c'est le cas, juste pas un humain.
 
