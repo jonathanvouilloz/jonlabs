@@ -26,15 +26,15 @@ faqs:
     answer: "57% des utilisateurs Claude utilisent l'outil en mode augmentation : ils vérifient les sources et lisent en profondeur. C'est une audience à haute intention, plus qualifiée que la plupart des autres plateformes IA."
 ---
 
-## L'essentiel en bref
+## L’essentiel en bref
 
-- Quand Claude effectue une recherche web, il interroge **Brave Search**, pas Google, pas Bing : corrélation de **86,7%** entre citations Claude et résultats Brave
-- Brave est **moins concurrentiel que Google** : le seuil d'autorité pour apparaître est plus accessible pour un indépendant ou une PME
-- Claude **ne cherche pas sur le web pour toutes les questions**, seulement pour celles avec un signal de fraîcheur, de localité ou de complexité (ex: "meilleur consultant à Genève actuellement")
-- Le **Constitutional AI d'Anthropic** rend Claude résistant aux tactiques d'optimisation agressives : l'authenticité et la précision factuelle sont des avantages réels
-- **ClaudeBot** (le crawler d'Anthropic) respecte le robots.txt, et vérifier qu'il n'est pas bloqué involontairement est la première étape
-- 57% des utilisateurs Claude utilisent l'outil en **mode augmentation** (haute intention, vérifient les sources), une audience plus qualifiée que la plupart des autres plateformes IA
-- Soumettre son sitemap via **Brave Search Webmaster** (search.brave.com/webmaster) est l'action la plus directe pour améliorer sa visibilité dans Claude
+- Quand Claude effectue une recherche web, il interroge **Brave Search**, pas Google, pas Bing : corrélation de **86,7%** entre citations Claude et résultats Brave
+- Brave est **moins concurrentiel que Google** : le seuil d’autorité pour apparaître est plus accessible pour un indépendant ou une PME
+- Claude **ne cherche pas sur le web pour toutes les questions**, seulement pour celles avec un signal de fraîcheur, de localité ou de complexité (ex : « meilleur consultant à Genève actuellement »)
+- Le **Constitutional AI d’Anthropic** rend Claude résistant aux tactiques d’optimisation agressives : l’authenticité et la précision factuelle sont des avantages réels
+- **ClaudeBot** (le crawler d’Anthropic) respecte le robots.txt, et vérifier qu’il n’est pas bloqué involontairement est la première étape
+- 57% des utilisateurs Claude utilisent l’outil en **mode augmentation** (haute intention, vérifient les sources), une audience plus qualifiée que la plupart des autres plateformes IA
+- Soumettre son sitemap via **Brave Search Webmaster** (search.brave.com/webmaster) est l’action la plus directe pour améliorer sa visibilité dans Claude
 
 ---
 
@@ -56,13 +56,13 @@ Mais il y a des subtilités à comprendre avant de définir sa stratégie.
 
 ## Comment Claude décide de chercher, ou pas
 
-La première chose à comprendre : Claude ne lance pas une recherche web pour toutes les questions. Il dispose d'une base de connaissance de formation massive, et il l'utilise par défaut pour répondre aux questions stables et factuelles.
+La première chose à comprendre : Claude ne lance pas une recherche web pour toutes les questions. Il dispose d’une base de connaissance de formation massive, et il l’utilise par défaut pour répondre aux questions stables et factuelles.
 
-Claude déclenche une recherche web quand la question contient des signaux de complexité, de fraîcheur, ou d'ambiguïté qu'il ne peut pas résoudre depuis son entraînement. Des questions du type "qui sont les meilleurs consultants automation en Suisse romande actuellement ?", "quel freelance web à Genève recommande-t-on en 2026 ?", ou des requêtes locales avec "près de moi" ou "à Genève" vont typiquement déclencher une recherche.
+Claude déclenche une recherche web quand la question contient des signaux de complexité, de fraîcheur, ou d’ambiguïté qu’il ne peut pas résoudre depuis son entraînement. Des questions du type « qui sont les meilleurs consultants automation en Suisse romande actuellement ? », « quel freelance web à Genève recommande-t-on en 2026 ? », ou des requêtes locales avec « près de moi » ou « à Genève » vont typiquement déclencher une recherche.
 
-Ce que ça implique : si tu veux apparaître dans les citations Claude, ton contenu doit répondre aux types de questions pour lesquels Claude cherche activement : des questions à forte dimension temporelle (actualité), locale (géographie), ou comparative (quel prestataire choisir). Les définitions générales et les explications conceptuelles stables, Claude les gère seul depuis son entraînement.
+Ce que ça implique : si tu veux apparaître dans les citations Claude, ton contenu doit répondre aux types de questions pour lesquels Claude cherche activement : des questions à forte dimension temporelle (actualité), locale (géographie), ou comparative (quel prestataire choisir). Les définitions générales et les explications conceptuelles stables, Claude les gère seul depuis son entraînement.
 
-Quand la recherche est déclenchée, Claude reformule la requête de l'utilisateur en une query de recherche Brave plus précise. Si quelqu'un tape "j'ai besoin d'aide pour automatiser mes processus commerciaux, je suis une PME à Genève", Claude va chercher quelque chose comme "consultant automation PME Genève 2026". Ton contenu doit correspondre à ces formulations reformulées : des titres clairs, des H2 précis, des termes qui correspondent aux requêtes professionnelles réelles.
+Quand la recherche est déclenchée, Claude reformule la requête de l’utilisateur en une query de recherche Brave plus précise. Si quelqu’un tape « j’ai besoin d’aide pour automatiser mes processus commerciaux, je suis une PME à Genève », Claude va chercher quelque chose comme « consultant automation PME Genève 2026 ». Ton contenu doit correspondre à ces formulations reformulées : des titres clairs, des H2 précis, des termes qui correspondent aux requêtes professionnelles réelles.
 
 ---
 
@@ -80,30 +80,30 @@ Brave Search valorise des signaux différents de Google. Moins de dépendance au
 
 ---
 
-## Ce que le Constitutional AI d'Anthropic change pour les créateurs de contenu
+## Ce que le Constitutional AI d’Anthropic change pour les créateurs de contenu
 
-Claude est entraîné selon un principe qu'Anthropic appelle "Constitutional AI". En simplifié : Claude a des règles internes qui le poussent à privilégier les sources utiles, précises, et non manipulatrices.
+Claude est entraîné selon un principe qu’Anthropic appelle « Constitutional AI ». En simplifié : Claude a des règles internes qui le poussent à privilégier les sources utiles, précises, et non manipulatrices.
 
-Pour toi, ça veut dire que les techniques d'optimisation agressives qui peuvent parfois fonctionner sur Google (suroptimisation des mots-clés, contenu mince mais bien linké, pages créées uniquement pour le référencement) ont peu de chance de fonctionner pour Claude. L'IA d'Anthropic est plus difficile à "jouer", et c'est une bonne nouvelle pour les créateurs de contenu authentique.
+Pour toi, ça veut dire que les techniques d’optimisation agressives qui peuvent parfois fonctionner sur Google (suroptimisation des mots-clés, contenu mince mais bien linké, pages créées uniquement pour le référencement) ont peu de chance de fonctionner pour Claude. L’IA d’Anthropic est plus difficile à « jouer », et c’est une bonne nouvelle pour les créateurs de contenu authentique.
 
-Ce que Claude valorise par design : les contenus qui aident vraiment la personne qui pose la question. Un article de blog qui explique honnêtement les limites de l'automatisation pour une petite structure, avec des exemples concrets et des mises en garde réelles, sera plus facilement cité par Claude qu'une page de service qui promet uniquement des résultats miraculeux.
+Ce que Claude valorise par design : les contenus qui aident vraiment la personne qui pose la question. Un article de blog qui explique honnêtement les limites de l’automatisation pour une petite structure, avec des exemples concrets et des mises en garde réelles, sera plus facilement cité par Claude qu’une page de service qui promet uniquement des résultats miraculeux.
 
-Pour rendre ça concret, voici comment se distingue un contenu que Claude va citer d'un contenu qu'il va ignorer, selon les principes du Constitutional AI et les patterns de citations observés.
+Pour rendre ça concret, voici comment se distingue un contenu que Claude va citer d’un contenu qu’il va ignorer, selon les principes du Constitutional AI et les patterns de citations observés.
 
 | Élément | Ce que Claude ignore | Ce que Claude préfère citer |
 |---|---|---|
-| **Formulation des résultats** | "Des solutions adaptées à vos besoins" | "12 PME romandes, 6h/semaine économisées en moyenne" |
+| **Formulation des résultats** | « Des solutions adaptées à vos besoins » | « 12 PME romandes, 6h/semaine économisées en moyenne » |
 | **Ton et authenticité** | Jargon marketing, promesses vagues | Langue naturelle, limites reconnues, exemples réels |
 | **Structure** | Blocs de texte denses, intro longue | H2 sous forme de questions, réponse en première phrase |
 | **Données** | Affirmations non sourcées | Chiffres précis avec source ou expérience directe |
 | **Optimisation** | Mots-clés répétés artificiellement | Contenu fluide, densité factuelle naturelle |
-| **Page de service** | "Expert en transformation digitale" | "Consultant automation Make.com, délai 3-6 semaines, Genève" |
-| **Fraîcheur** | Page sans date ou date ancienne | Date visible, mention de l'année dans le titre |
+| **Page de service** | « Expert en transformation digitale » | « Consultant automation Make.com, délai 3-6 semaines, Genève » |
+| **Fraîcheur** | Page sans date ou date ancienne | Date visible, mention de l’année dans le titre |
 | **Validation externe** | Aucune mention ailleurs sur le web | Mentionné dans annuaires, articles tiers, profil LinkedIn complet |
 
-La logique est simple : Claude est entraîné pour ne pas se tromper. Il préfère donc les sources qui lui facilitent la vérification : celles qui sont précises, datées, et confirmées par d'autres.
+La logique est simple : Claude est entraîné pour ne pas se tromper. Il préfère donc les sources qui lui facilitent la vérification : celles qui sont précises, datées, et confirmées par d’autres.
 
-L'authenticité n'est pas juste un argument de marque, c'est une stratégie GEO pour Claude spécifiquement.
+L’authenticité n’est pas juste un argument de marque, c’est une stratégie GEO pour Claude spécifiquement.
 
 ---
 
@@ -121,28 +121,28 @@ Assure-toi aussi que tes pages importantes sont accessibles sans JavaScript côt
 
 ---
 
-## Nouveauté février 2026 : le dynamic filtering change les règles du jeu
+## Nouveauté février 2026 : le dynamic filtering change les règles du jeu
 
-Le 17 février 2026, Anthropic a déployé une mise à jour majeure de la façon dont Claude effectue ses recherches web : le **dynamic filtering**.
+Le 17 février 2026, Anthropic a déployé une mise à jour majeure de la façon dont Claude effectue ses recherches web : le **dynamic filtering**.
 
-Concrètement, voici ce qui change. Jusqu'ici, quand Claude cherchait une information sur le web, il récupérait les résultats Brave, chargeait les pages HTML complètes dans son contexte, et raisonnait sur tout ça. Le problème : beaucoup de ce contenu était du bruit : menus, footers, publicités, blocs JavaScript vides.
+Concrètement, voici ce qui change. Jusqu’ici, quand Claude cherchait une information sur le web, il récupérait les résultats Brave, chargeait les pages HTML complètes dans son contexte, et raisonnait sur tout ça. Le problème : beaucoup de ce contenu était du bruit : menus, footers, publicités, blocs JavaScript vides.
 
-Avec le dynamic filtering, Claude écrit et exécute du code pendant la recherche pour **filtrer les résultats avant qu'ils entrent dans son contexte**. Il ne garde que ce qui est pertinent à la requête. Le reste est écarté avant même d'être lu.
+Avec le dynamic filtering, Claude écrit et exécute du code pendant la recherche pour **filtrer les résultats avant qu’ils entrent dans son contexte**. Il ne garde que ce qui est pertinent à la requête. Le reste est écarté avant même d’être lu.
 
-Les gains mesurés par Anthropic sur deux benchmarks indépendants :
+Les gains mesurés par Anthropic sur deux benchmarks indépendants :
 
 - **+11% de précision** en moyenne sur BrowseComp et DeepsearchQA
-- **-24% de tokens consommés** : Claude lit moins, mais mieux
+- **-24% de tokens consommés** : Claude lit moins, mais mieux
 
-Pour la stratégie GEO, ça change quelque chose d'important : si ton contenu est mal structuré, noyé dans du HTML inutile, ou nécessite JavaScript pour s'afficher, Claude va maintenant activement l'écarter. Ce n'est plus juste "ClaudeBot ne voit pas le contenu JS", c'est "Claude filtre en temps réel ce qui vaut la peine d'être lu".
+Pour la stratégie GEO, ça change quelque chose d’important : si ton contenu est mal structuré, noyé dans du HTML inutile, ou nécessite JavaScript pour s’afficher, Claude va maintenant activement l’écarter. Ce n’est plus juste « ClaudeBot ne voit pas le contenu JS », c’est « Claude filtre en temps réel ce qui vaut la peine d’être lu ».
 
-Ce qui devient encore plus critique avec cette mise à jour :
+Ce qui devient encore plus critique avec cette mise à jour :
 
-**HTML propre et contenu visible sans JavaScript.** Les pages qui nécessitent du rendu côté client pour afficher leur contenu principal sont doublement pénalisées : ClaudeBot ne les crawle pas correctement, ET le dynamic filtering les écartera si la réponse HTML brute est pauvre.
+**HTML propre et contenu visible sans JavaScript.** Les pages qui nécessitent du rendu côté client pour afficher leur contenu principal sont doublement pénalisées : ClaudeBot ne les crawle pas correctement, ET le dynamic filtering les écartera si la réponse HTML brute est pauvre.
 
-**Réponse directe dès le premier paragraphe.** Le filtre de code cherche ce qui correspond à la requête. Un paragraphe d'intro vague qui "pose le contexte" sans répondre peut être écarté au profit de la partie de la page qui répond directement. Structure pyramide inversée : réponse immédiate, détails ensuite.
+**Réponse directe dès le premier paragraphe.** Le filtre de code cherche ce qui correspond à la requête. Un paragraphe d’intro vague qui « pose le contexte » sans répondre peut être écarté au profit de la partie de la page qui répond directement. Structure pyramide inversée : réponse immédiate, détails ensuite.
 
-**Contenu structuré et extractible.** Listes, tableaux, FAQ avec questions et réponses en HTML direct, ces formats sont plus facilement identifiables par le filtre comme "réponse à la requête". Un texte continu dense sur 500 mots est plus difficile à filtrer qu'une FAQ de 5 questions bien nommées.
+**Contenu structuré et extractible.** Listes, tableaux, FAQ avec questions et réponses en HTML direct, ces formats sont plus facilement identifiables par le filtre comme « réponse à la requête ». Un texte continu dense sur 500 mots est plus difficile à filtrer qu’une FAQ de 5 questions bien nommées.
 
 ---
 
@@ -160,15 +160,15 @@ Pour toi, ça signifie que le contenu dense, les explications approfondies, les 
 
 ## Actions concrètes pour apparaître dans Claude
 
-**Vérifier ta présence dans l'index Brave.** Tape `site:tondomaine.com` dans Brave Search et vois combien de pages sont indexées. Si tu n'es pas dans Brave, tu n'es pas dans Claude. Si peu de pages sont indexées, soumets ton sitemap directement via Brave Search Webmaster (disponible sur search.brave.com/webmaster).
+**Vérifier ta présence dans l’index Brave.** Tape `site:tondomaine.com` dans Brave Search et vois combien de pages sont indexées. Si tu n’es pas dans Brave, tu n’es pas dans Claude. Si peu de pages sont indexées, soumets ton sitemap directement via Brave Search Webmaster (disponible sur search.brave.com/webmaster).
 
-**Reformuler tes titres et H2 pour les requêtes professionnelles.** Claude reformule les questions en requêtes Brave précises. Tes titres doivent correspondre à ces formulations. "Services" devient "Développement web pour PME à Genève". "À propos" devient "Consultant automatisation, Jonathan Vouilloz, Genève". Ce n'est pas du keyword stuffing, c'est de la précision qui aide l'IA à comprendre qui tu es.
+**Reformuler tes titres et H2 pour les requêtes professionnelles.** Claude reformule les questions en requêtes Brave précises. Tes titres doivent correspondre à ces formulations. « Services » devient « Développement web pour PME à Genève ». « À propos » devient « Consultant automatisation, Jonathan Vouilloz, Genève ». Ce n’est pas du keyword stuffing, c’est de la précision qui aide l’IA à comprendre qui tu es.
 
-**Ajouter de la densité factuelle.** Sur chaque page de service, intègre au moins : un résultat concret que tu as obtenu pour un client (avec chiffres), la durée typique d'une prestation, et une comparaison ou mise en contexte qui aide à comprendre la valeur. Ces éléments sont exactement ce que Claude cherche à extraire pour construire une réponse informative.
+**Ajouter de la densité factuelle.** Sur chaque page de service, intègre au moins : un résultat concret que tu as obtenu pour un client (avec chiffres), la durée typique d’une prestation, et une comparaison ou mise en contexte qui aide à comprendre la valeur. Ces éléments sont exactement ce que Claude cherche à extraire pour construire une réponse informative.
 
-**Créer du contenu frais avec des signaux temporels.** Pour les requêtes locales et sectorielles que Claude va chercher sur le web, la date compte. Un article sur "comment choisir son consultant automation en Suisse en 2026" avec la date visible et des données récentes sera privilégié par rapport au même article sans date ou avec une date ancienne.
+**Créer du contenu frais avec des signaux temporels.** Pour les requêtes locales et sectorielles que Claude va chercher sur le web, la date compte. Un article sur « comment choisir son consultant automation en Suisse en 2026 » avec la date visible et des données récentes sera privilégié par rapport au même article sans date ou avec une date ancienne.
 
-**Construire des mentions sur des sources externes.** Claude valide ton autorité en croisant plusieurs sources. Un profil LinkedIn complet avec tes spécialités claires, une mention dans un article de blog d'un partenaire, une fiche dans un annuaire professionnel reconnu en Suisse, chaque mention externe sur une source que Brave indexe renforce ton autorité aux yeux de Claude.
+**Construire des mentions sur des sources externes.** Claude valide ton autorité en croisant plusieurs sources. Un profil LinkedIn complet avec tes spécialités claires, une mention dans un article de blog d’un partenaire, une fiche dans un annuaire professionnel reconnu en Suisse, chaque mention externe sur une source que Brave indexe renforce ton autorité aux yeux de Claude.
 
 ---
 
@@ -185,12 +185,12 @@ Ou si tu préfères discuter de ta stratégie GEO directement :
 
 ## Sources
 
-- **Étude de corrélation Brave/Claude (2025)** : Analyse du chevauchement entre citations Claude et résultats Brave Search : corrélation r = 0,867, statistiquement significatif
-- **Anthropic, Constitutional AI** : Principes fondateurs de l'entraînement de Claude et priorité aux sources vérifiables : [anthropic.com/research](https://www.anthropic.com/research)
-- **Anthropic, Dynamic filtering (février 2026)** : Annonce officielle du dynamic filtering pour web search et web fetch, benchmarks BrowseComp et DeepsearchQA : [claude.com/blog/improved-web-search-with-dynamic-filtering](https://claude.com/blog/improved-web-search-with-dynamic-filtering)
-- **ClaudeBot** : Documentation sur le robot d'indexation d'Anthropic et règles robots.txt : [anthropic.com/claude-bot](https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-claudebot-web-crawler)
-- **Brave Search Webmaster** : Outil de soumission de sitemap et suivi d'indexation : [search.brave.com/webmaster](https://search.brave.com/webmaster)
-- **Brave Search** : Architecture indépendante de l'index Brave, différences avec Google et Bing : [brave.com/search](https://brave.com/search)
-- **Données sur le comportement utilisateur Claude (2025)** : 57% d'utilisation en mode augmentation (vérification active des sources) : recherche comportementale sur les plateformes IA
+- **Étude de corrélation Brave/Claude (2025)** : Analyse du chevauchement entre citations Claude et résultats Brave Search : corrélation r = 0,867, statistiquement significatif
+- **Anthropic, Constitutional AI** : Principes fondateurs de l’entraînement de Claude et priorité aux sources vérifiables : [anthropic.com/research](https://www.anthropic.com/research)
+- **Anthropic, Dynamic filtering (février 2026)** : Annonce officielle du dynamic filtering pour web search et web fetch, benchmarks BrowseComp et DeepsearchQA : [claude.com/blog/improved-web-search-with-dynamic-filtering](https://claude.com/blog/improved-web-search-with-dynamic-filtering)
+- **ClaudeBot** : Documentation sur le robot d’indexation d’Anthropic et règles robots.txt : [anthropic.com/claude-bot](https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-claudebot-web-crawler)
+- **Brave Search Webmaster** : Outil de soumission de sitemap et suivi d’indexation : [search.brave.com/webmaster](https://search.brave.com/webmaster)
+- **Brave Search** : Architecture indépendante de l’index Brave, différences avec Google et Bing : [brave.com/search](https://brave.com/search)
+- **Données sur le comportement utilisateur Claude (2025)** : 57% d’utilisation en mode augmentation (vérification active des sources) : recherche comportementale sur les plateformes IA
 
 *Cet article fait partie du [cluster GEO de Jon Labs](/blog/geo-seo-ia).*

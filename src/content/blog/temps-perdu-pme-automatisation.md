@@ -13,26 +13,26 @@ draft: false
 readingTime: 8
 ---
 
-Je bosse à 20% dans une ludothèque. Rien de très tech, on est d'accord.
+Je bosse à 20% dans une ludothèque. Rien de très tech, on est d’accord.
 
-L'autre jour, je regarde une collègue recopier à la main les informations d'une fiche d'inscription papier dans un fichier Excel. Ensuite, elle reprend ces mêmes infos pour créer une étiquette. Puis elle les ressaisit une troisième fois dans le système de prêt.
+L’autre jour, je regarde une collègue recopier à la main les informations d’une fiche d’inscription papier dans un fichier Excel. Ensuite, elle reprend ces mêmes infos pour créer une étiquette. Puis elle les ressaisit une troisième fois dans le système de prêt.
 
 **Trois fois les mêmes données. À la main. En 2025.**
 
-Et le truc, c'est que personne ne trouve ça anormal. "On a toujours fait comme ça."
+Et le truc, c’est que personne ne trouve ça anormal. « On a toujours fait comme ça. »
 
-Je me suis dit : si c'est comme ça dans une petite structure associative, j'imagine même pas ce qui se passe dans une PME de 15 ou 30 personnes.
+Je me suis dit : si c’est comme ça dans une petite structure associative, j’imagine même pas ce qui se passe dans une PME de 15 ou 30 personnes.
 
-Alors j'ai creusé. Et les chiffres m'ont scotché.
+Alors j’ai creusé. Et les chiffres m’ont scotché.
 
 En 1985, une PME suisse passait en moyenne **369 heures par an** sur des tâches administratives.
-En 2024 ? **654 heures.**
+En 2024 ? **654 heures.**
 
-On a des ordinateurs partout, des logiciels pour tout, le cloud, l'IA... et on passe presque **deux fois plus de temps en paperasse** qu'il y a 40 ans.
+On a des ordinateurs partout, des logiciels pour tout, le cloud, l’IA… et on passe presque **deux fois plus de temps en paperasse** qu’il y a 40 ans.
 
-C'est le paradoxe de la digitalisation : on a multiplié les outils, mais on n'a pas automatisé les ponts entre eux. Résultat ? On ressaisit, on copie-colle, on vérifie manuellement. On perd un temps fou sur des tâches qu'une machine pourrait faire en 3 secondes.
+C’est le paradoxe de la digitalisation : on a multiplié les outils, mais on n’a pas automatisé les ponts entre eux. Résultat ? On ressaisit, on copie-colle, on vérifie manuellement. On perd un temps fou sur des tâches qu’une machine pourrait faire en 3 secondes.
 
-Cet article, c'est pour toi si tu diriges une PME en Suisse romande et que tu sens que ton équipe (ou toi-même) passe trop de temps sur des trucs qui devraient "juste marcher". Je vais te montrer où part vraiment ce temps, et surtout comment en récupérer une bonne partie, sans projet IT à 50'000 francs.
+Cet article, c’est pour toi si tu diriges une PME en Suisse romande et que tu sens que ton équipe (ou toi-même) passe trop de temps sur des trucs qui devraient « juste marcher ». Je vais te montrer où part vraiment ce temps, et surtout comment en récupérer une bonne partie, sans projet IT à 50'000 francs.
 
 ---
 
@@ -80,11 +80,11 @@ Combien de fois par semaine tu tapes (ou copies-colles) le même message avec ju
 
 ## Les chiffres qui font mal
 
-Une étude de l'Office fédéral du développement économique estime le coût administratif moyen à **26'000 CHF par an** pour une PME suisse. Pour les micro-entreprises, ça représente entre **5'300 et 7'000 CHF par employé et par an**.
+Une étude de l’Office fédéral du développement économique estime le coût administratif moyen à **26'000 CHF par an** pour une PME suisse. Pour les micro-entreprises, ça représente entre **5'300 et 7'000 CHF par employé et par an**.
 
-Et le plus frustrant ? **Seulement 9% des PME suisses utilisent l'automatisation de manière systématique.**
+Et le plus frustrant ? **Seulement 9% des PME suisses utilisent l’automatisation de manière systématique.**
 
-91% laissent de l'argent sur la table. Ou plutôt, du temps. Et le temps, dans une PME, c'est de l'argent. Ce n'est pas un problème réservé aux entreprises : même les clubs sportifs et associations vivent exactement cette situation.
+91% laissent de l’argent sur la table. Ou plutôt, du temps. Et le temps, dans une PME, c’est de l’argent. Ce n’est pas un problème réservé aux entreprises : même les clubs sportifs et associations vivent exactement cette situation.
 
 ---
 
@@ -136,7 +136,7 @@ Et si ton équipe travaille sur le terrain (interventions, livraisons, chantiers
 
 ## Un point important sur la conformité
 
-Tous ces outils sont soit suisses (Bexio, Crésus, Winbiz), soit conformes aux exigences de la LPD. **Pas besoin d'envoyer tes données sensibles sur des serveurs américains pour automatiser.**
+Tous ces outils sont soit suisses (Bexio, Crésus, Winbiz), soit conformes aux exigences de la LPD. **Pas besoin d’envoyer tes données sensibles sur des serveurs américains pour automatiser.**
 
 ---
 
@@ -173,13 +173,13 @@ C'est largement suffisant pour un premier test. Tu automatises ta tâche, tu voi
 
 ## Une stat pour te motiver
 
-Les études montrent que les petites PME gagnent **PLUS** que les grandes avec l'automatisation. **+20% de productivité** pour les micro-entreprises, contre +10% pour les grandes structures.
+Les études montrent que les petites PME gagnent **PLUS** que les grandes avec l’automatisation. **+20% de productivité** pour les micro-entreprises, contre +10% pour les grandes structures.
 
-Pourquoi ? Parce que les petites partent de plus loin. Chaque heure récupérée compte trois fois plus quand tu es une équipe de 5 que quand tu es 500.
+Pourquoi ? Parce que les petites partent de plus loin. Chaque heure récupérée compte trois fois plus quand tu es une équipe de 5 que quand tu es 500.
 
-**L'automatisation, c'est pas un truc de grands groupes avec des budgets IT. C'est justement l'inverse : c'est l'outil qui permet aux petits de jouer dans la même cour.**
+**L’automatisation, c’est pas un truc de grands groupes avec des budgets IT. C’est justement l’inverse : c’est l’outil qui permet aux petits de jouer dans la même cour.**
 
-Et si tu veux aller plus loin, l'IA peut démultiplier ces gains, pas juste pour automatiser, mais pour des tâches de réflexion et de structuration que tu fais chaque semaine. J'ai listé [5 usages concrets de l'IA pour les PME romandes](/blog/ia-pragmatique-pme-suisse) avec un calcul de ROI réaliste.
+Et si tu veux aller plus loin, l’IA peut démultiplier ces gains, pas juste pour automatiser, mais pour des tâches de réflexion et de structuration que tu fais chaque semaine. J’ai listé [5 usages concrets de l’IA pour les PME romandes](/blog/ia-pragmatique-pme-suisse) avec un calcul de ROI réaliste.
 
 ---
 
@@ -193,14 +193,14 @@ Et si tu veux aller plus loin, l'IA peut démultiplier ces gains, pas juste pour
 
 ---
 
-**Tu veux savoir où ta PME perd vraiment du temps ?**
+**Tu veux savoir où ta PME perd vraiment du temps ?**
 
-Je propose un audit gratuit de 30 minutes. On passe en revue tes outils actuels, on identifie ensemble les 2-3 quick wins les plus rentables pour ta situation, et je te dis honnêtement ce qui vaut le coup d'automatiser maintenant, et ce qui peut attendre.
+Je propose un audit gratuit de 30 minutes. On passe en revue tes outils actuels, on identifie ensemble les 2-3 quick wins les plus rentables pour ta situation, et je te dis honnêtement ce qui vaut le coup d’automatiser maintenant, et ce qui peut attendre.
 
 Sans engagement, sans bullshit commercial. Juste une discussion pour voir si ça fait sens pour toi.
 
 [Réserver mon audit gratuit →](https://cal.com/jonathan-vouilloz/appel-de-bienvenue)
 
-Ou découvrir les services :
+Ou découvrir les services :
 
 [Voir les services →](/services)

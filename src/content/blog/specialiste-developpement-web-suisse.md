@@ -29,11 +29,11 @@ faqs:
     answer: "Oui, si tu collectes des données via formulaire, newsletter ou tracking analytics. La nLPD impose une politique de confidentialité spécifique, des bases légales claires pour le traitement, et des obligations de transparence qui ne sont pas identiques au RGPD. Un prestataire qui ignore cette différence te met juridiquement à risque."
 ---
 
-Tu tapes ta requête sur Google et tu te retrouves face à des pages d'agences génériques, des annuaires, et des prestataires parisiens qui ont ajouté "Suisse" dans leur title pour capter tes clics.
+Tu tapes ta requête sur Google et tu te retrouves face à des pages d’agences génériques, des annuaires, et des prestataires parisiens qui ont ajouté « Suisse » dans leur title pour capter tes clics.
 
-Le marché du **développement web en Suisse romande** est opaque. Les prix ne sont jamais affichés. Les références sont souvent des screenshots de sites lambdas. La différence entre un dev quelconque et un vrai **spécialiste du développement web en Suisse** (quelqu'un qui connaît ce marché de l'intérieur) se paie cher si tu te trompes.
+Le marché du **développement web en Suisse romande** est opaque. Les prix ne sont jamais affichés. Les références sont souvent des screenshots de sites lambdas. La différence entre un dev quelconque et un vrai **spécialiste du développement web en Suisse** (quelqu’un qui connaît ce marché de l’intérieur) se paie cher si tu te trompes.
 
-Je travaille sur ce marché depuis 8 ans. J'ai audité 50 sites d'indépendants romands en avril 2026. Voilà ce que j'observe, et ce que tu dois vérifier avant de signer avec quelqu'un.
+Je travaille sur ce marché depuis 8 ans. J’ai audité 50 sites d’indépendants romands en avril 2026. Voilà ce que j’observe, et ce que tu dois vérifier avant de signer avec quelqu’un.
 
 ---
 
@@ -47,24 +47,24 @@ Je travaille sur ce marché depuis 8 ans. J'ai audité 50 sites d'indépendants 
 
 ---
 
-## Qu'est-ce qu'un "spécialiste" en développement web en Suisse, concrètement ?
+## Qu’est-ce qu’un « spécialiste » en développement web en Suisse, concrètement ?
 
-La plupart des développeurs web te diront "je fais du sur-mesure, du WordPress, du SEO". C'est du généralisme. Un **spécialiste en développement web** maîtrise une stack en profondeur. Et il sait exactement ce qu'elle ne résout pas.
+La plupart des développeurs web te diront « je fais du sur-mesure, du WordPress, du SEO ». C’est du généralisme. Un **spécialiste en développement web** maîtrise une stack en profondeur. Et il sait exactement ce qu’elle ne résout pas.
 
-### Généraliste vs spécialiste : la vraie différence
+### Généraliste vs spécialiste : la vraie différence
 
-Un généraliste met en ligne n'importe quel type de site. Un spécialiste peut te dire pourquoi **Astro + Supabase** convient mieux à ton cas qu'un WordPress avec 47 plugins, et t'expliquer en quoi ça change tes coûts de maintenance sur 3 ans. C'est une question de profondeur, pas de prétention. Le même raisonnement vaut par plateforme : un [développeur Webflow](/services/creation-site-web) qui connaît les limites de l'outil, ou un [freelance WordPress](/services/creation-site-web) qui sait quand refondre et quand migrer, te rendra toujours un meilleur service qu'un touche-à-tout.
+Un généraliste met en ligne n’importe quel type de site. Un spécialiste peut te dire pourquoi **Astro + Supabase** convient mieux à ton cas qu’un WordPress avec 47 plugins, et t’expliquer en quoi ça change tes coûts de maintenance sur 3 ans. C’est une question de profondeur, pas de prétention. Le même raisonnement vaut par plateforme : un [développeur Webflow](/services/creation-site-web) qui connaît les limites de l’outil, ou un [freelance WordPress](/services/creation-site-web) qui sait quand refondre et quand migrer, te rendra toujours un meilleur service qu’un touche-à-tout.
 
-Quand tu confies ton projet à quelqu'un qui maîtrise vraiment sa stack, tu obtiens un produit qui ne casse pas six mois après le lancement.
+Quand tu confies ton projet à quelqu’un qui maîtrise vraiment sa stack, tu obtiens un produit qui ne casse pas six mois après le lancement.
 
 ### Les spécificités du marché suisse que peu de prestataires connaissent
 
-Le marché suisse a des contraintes réelles que les agences parisiennes ou les plateformes low-cost ne gèrent pas correctement :
+Le marché suisse a des contraintes réelles que les agences parisiennes ou les plateformes low-cost ne gèrent pas correctement :
 
-- **nLPD** (nouvelle Loi fédérale sur la Protection des Données, en vigueur depuis septembre 2023) : les obligations de conformité divergent du RGPD européen, même quand les deux s'appliquent simultanément
-- **Multilinguisme** : un site ciblant Genève, Lausanne et Berne peut nécessiter deux ou trois langues d'interface, avec des implications techniques non triviales
-- **Hébergement local** : certains clients institutionnels ou dans le secteur médical exigent un hébergement sur sol suisse
-- **Confiance relationnelle** : le marché romand fonctionne beaucoup sur le réseau personnel. Ton prestataire doit pouvoir te rencontrer **à Genève** ou à Lausanne sans que ça devienne un projet en soi
+- **nLPD** (nouvelle Loi fédérale sur la Protection des Données, en vigueur depuis septembre 2023) : les obligations de conformité divergent du RGPD européen, même quand les deux s’appliquent simultanément
+- **Multilinguisme** : un site ciblant Genève, Lausanne et Berne peut nécessiter deux ou trois langues d’interface, avec des implications techniques non triviales
+- **Hébergement local** : certains clients institutionnels ou dans le secteur médical exigent un hébergement sur sol suisse
+- **Confiance relationnelle** : le marché romand fonctionne beaucoup sur le réseau personnel. Ton prestataire doit pouvoir te rencontrer **à Genève** ou à Lausanne sans que ça devienne un projet en soi
 
 ---
 
@@ -102,22 +102,22 @@ Pour comprendre ce que couvrent réellement ces fourchettes (et ce qui justifie 
 
 ---
 
-## Freelance spécialiste vs agence web en Suisse : qui choisir selon ton projet ?
+## Freelance spécialiste vs agence web en Suisse : qui choisir selon ton projet ?
 
-La réponse honnête : ça dépend de la taille et de la nature de ton projet. Pas du prestige affiché sur le site.
+La réponse honnête : ça dépend de la taille et de la nature de ton projet. Pas du prestige affiché sur le site.
 
-Un freelance spécialisé a du sens quand :
+Un freelance spécialisé a du sens quand :
 
-- Ton budget est entre 3'000 et 40'000 CHF
-- Tu veux un interlocuteur unique qui comprend l'ensemble du projet
-- Tu as besoin d'agilité : modifier le scope en cours de route sans passer par trois niveaux de validation
-- La responsabilité directe compte pour toi. Le dev qui code, c'est la même personne qui te répond.
+- Ton budget est entre 3'000 et 40'000 CHF
+- Tu veux un interlocuteur unique qui comprend l’ensemble du projet
+- Tu as besoin d’agilité : modifier le scope en cours de route sans passer par trois niveaux de validation
+- La responsabilité directe compte pour toi. Le dev qui code, c’est la même personne qui te répond.
 
-Une agence a du sens quand :
+Une agence a du sens quand :
 
-- Le projet implique simultanément plusieurs disciplines lourdes (identité visuelle complète + dev + campagne ads + SEO) et tu n'as pas le temps de coordonner plusieurs prestataires indépendants
-- Le budget dépasse 80'000 CHF et nécessite une SLA formelle
-- Tu as besoin d'une structure juridique plus solide pour un contrat corporate
+- Le projet implique simultanément plusieurs disciplines lourdes (identité visuelle complète + dev + campagne ads + SEO) et tu n’as pas le temps de coordonner plusieurs prestataires indépendants
+- Le budget dépasse 80'000 CHF et nécessite une SLA formelle
+- Tu as besoin d’une structure juridique plus solide pour un contrat corporate
 
 ---
 
@@ -135,13 +135,13 @@ Stack : **Astro, React, Tailwind CSS, Node.js, TypeScript, Supabase, PostgreSQL*
 
 ## Pour aller plus loin
 
-Si tu cherches plus spécifiquement un **développeur web freelance basé à Genève**, j'ai détaillé mon offre, ma méthode et mes tarifs sur la page [développeur web freelance Genève](/developpeur-web-freelance-geneve). Si ton besoin est plus large — un site complet pensé pour Google dès le départ — la page [création de site web](/services/creation-site-web) détaille la méthode, les délais et les formules. Pour comprendre les fourchettes de prix réelles du marché suisse, l'article [prix site web suisse 2026](/blog/prix-site-web-suisse-2026) compare les budgets typiques par type de projet. Et si tu veux d'abord vérifier l'état de ton site actuel avant d'engager un nouveau prestataire, 15 signes que ton site web dort te donne une checklist en 5 minutes.
+Si tu cherches plus spécifiquement un **développeur web freelance basé à Genève**, j’ai détaillé mon offre, ma méthode et mes tarifs sur la page [développeur web freelance Genève](/developpeur-web-freelance-geneve). Si ton besoin est plus large — un site complet pensé pour Google dès le départ — la page [création de site web](/services/creation-site-web) détaille la méthode, les délais et les formules. Pour comprendre les fourchettes de prix réelles du marché suisse, l’article [prix site web suisse 2026](/blog/prix-site-web-suisse-2026) compare les budgets typiques par type de projet. Et si tu veux d’abord vérifier l’état de ton site actuel avant d’engager un nouveau prestataire, 15 signes que ton site web dort te donne une checklist en 5 minutes.
 
 ---
 
 ## Sources et références
 
-- Audit terrain jonlabs.ch : 50 sites d'indépendants romands, avril 2026
-- Barber Concept : 19'000 utilisateurs actifs, 6 salons Genève/Lausanne/Sion
-- Cabinet juridique Genève : ~10 leads qualifiés, 4-5 mois d'engagement
-- nLPD : nouvelle Loi fédérale sur la Protection des Données, Confédération suisse, en vigueur depuis le 1er septembre 2023
+- Audit terrain jonlabs.ch : 50 sites d’indépendants romands, avril 2026
+- Barber Concept : 19'000 utilisateurs actifs, 6 salons Genève/Lausanne/Sion
+- Cabinet juridique Genève : ~10 leads qualifiés, 4-5 mois d’engagement
+- nLPD : nouvelle Loi fédérale sur la Protection des Données, Confédération suisse, en vigueur depuis le 1er septembre 2023

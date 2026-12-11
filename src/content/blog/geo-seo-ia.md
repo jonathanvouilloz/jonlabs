@@ -33,13 +33,13 @@ faqs:
     answer: "Trois options. Gratuit : pose tes 10-20 requêtes-clés chaque mois dans chaque moteur et note si tu es cité (1-2h/mois). Outils dédiés : Otterly.ai (dès ~30 CHF/mois), Peec AI, Scrunch ou Profound automatisent le suivi des citations par moteur. Et Google Search Console remonte déjà les clics venant des AI Overviews. Pour un indépendant, la méthode manuelle ou Otterly suffisent largement."
 ---
 
-Ton client ouvre son téléphone. Il ne va pas sur Google. Il tape sa question dans ChatGPT, Perplexity, ou Gemini. Il obtient une réponse avec deux ou trois noms. Il choisit l'un d'eux.
+Ton client ouvre son téléphone. Il ne va pas sur Google. Il tape sa question dans ChatGPT, Perplexity, ou Gemini. Il obtient une réponse avec deux ou trois noms. Il choisit l’un d’eux.
 
-Ton nom n'est pas dedans.
+Ton nom n’est pas dedans.
 
-Ce scénario n'est plus hypothétique. En 2026, les moteurs IA traitent des centaines de millions de requêtes par jour, dont une part croissante porte sur des recommandations de prestataires, de services, de professionnels locaux. Et la plupart des indépendants et PME romandes ne savent pas encore que leurs clients cherchent différemment.
+Ce scénario n’est plus hypothétique. En 2026, les moteurs IA traitent des centaines de millions de requêtes par jour, dont une part croissante porte sur des recommandations de prestataires, de services, de professionnels locaux. Et la plupart des indépendants et PME romandes ne savent pas encore que leurs clients cherchent différemment.
 
-Cet article est le **pillar hub** du cluster GEO de Jon Labs. Il chapeaute 6 guides spécialisés (un par moteur IA) et te donne la vue d'ensemble : tableau comparatif, leviers transversaux, plan d'action 30 jours, et coût réaliste.
+Cet article est le **pillar hub** du cluster GEO de Jon Labs. Il chapeaute 6 guides spécialisés (un par moteur IA) et te donne la vue d’ensemble : tableau comparatif, leviers transversaux, plan d’action 30 jours, et coût réaliste.
 
 ---
 
@@ -55,13 +55,13 @@ Cet article est le **pillar hub** du cluster GEO de Jon Labs. Il chapeaute 6 gui
 
 ## Pourquoi le SEO ne suffit plus en 2026
 
-Le SEO classique optimise pour apparaître dans une liste de 10 liens bleus. Le GEO optimise pour que **l'IA te cite directement dans sa réponse** — sans que l'utilisateur ait à cliquer sur une liste.
+Le SEO classique optimise pour apparaître dans une liste de 10 liens bleus. Le GEO optimise pour que **l’IA te cite directement dans sa réponse** — sans que l’utilisateur ait à cliquer sur une liste.
 
-Concrètement, quand quelqu'un tape "meilleur consultant automation à Genève" dans ChatGPT, il n'obtient pas une liste de sites. Il obtient une réponse directe avec deux ou trois noms cités. Si ton nom n'y est pas, tu n'existes pas pour cet utilisateur, même si tu es premier sur Google. Et si tu n'as pas encore de site qui travaille pour ta visibilité, le problème est encore plus profond.
+Concrètement, quand quelqu’un tape « meilleur consultant automation à Genève » dans ChatGPT, il n’obtient pas une liste de sites. Il obtient une réponse directe avec deux ou trois noms cités. Si ton nom n’y est pas, tu n’existes pas pour cet utilisateur, même si tu es premier sur Google. Et si tu n’as pas encore de site qui travaille pour ta visibilité, le problème est encore plus profond.
 
-Deux chiffres pour cadrer l'enjeu. Les **AI Overviews** de Google (réponses générées par Gemini directement dans les résultats) apparaissent sur 30% des recherches services en 2026. Le taux de clic sur les résultats organiques sous un AI Overview a chuté de 34,5%. Pendant ce temps, **93% des sessions de recherche IA se terminent sans clic** vers un site web. La visibilité sans trafic — être mentionné dans une réponse sans être cliqué — devient un objectif en soi, parce que c'est là que les décisions se prennent.
+Deux chiffres pour cadrer l’enjeu. Les **AI Overviews** de Google (réponses générées par Gemini directement dans les résultats) apparaissent sur 30% des recherches services en 2026. Le taux de clic sur les résultats organiques sous un AI Overview a chuté de 34,5%. Pendant ce temps, **93% des sessions de recherche IA se terminent sans clic** vers un site web. La visibilité sans trafic — être mentionné dans une réponse sans être cliqué — devient un objectif en soi, parce que c’est là que les décisions se prennent.
 
-C'est ça, le GEO. Pas une révolution. Une extension logique du référencement, calibrée pour des moteurs qui répondent au lieu de lister.
+C’est ça, le GEO. Pas une révolution. Une extension logique du référencement, calibrée pour des moteurs qui répondent au lieu de lister.
 
 ---
 
@@ -86,17 +86,17 @@ Source du benchmark : étude **Superlines** (janvier-février 2026) sur 34 234 r
 
 ## Les 5 leviers transversaux qui marchent sur tous les moteurs
 
-Avant d'aller dans les spécificités de chaque plateforme, il y a 5 leviers qui paient partout. Si tu ne dois faire que cinq choses cette année, ce sont celles-là.
+Avant d’aller dans les spécificités de chaque plateforme, il y a 5 leviers qui paient partout. Si tu ne dois faire que cinq choses cette année, ce sont celles-là.
 
-**1. Schema.org structuré.** LocalBusiness pour ta page d'accueil et tes pages services, FAQPage sur tes pages de service avec 5 questions minimum, Article sur tes posts de blog. Les pages avec schema FAQPage sont citées 28% plus souvent dans les AI Overviews. Une heure de travail technique pour un impact direct sur Gemini, Copilot et Perplexity.
+**1. Schema.org structuré.** LocalBusiness pour ta page d’accueil et tes pages services, FAQPage sur tes pages de service avec 5 questions minimum, Article sur tes posts de blog. Les pages avec schema FAQPage sont citées 28% plus souvent dans les AI Overviews. Une heure de travail technique pour un impact direct sur Gemini, Copilot et Perplexity.
 
-**2. Données chiffrées et factuelles dans le contenu.** Les IA détectent le contenu marketing vide. Une page avec **3 données chiffrées par 500 mots** est citée 4,1× plus qu'un texte d'opinion (étude Perplexity). Chiffres précis, dates, durées, coûts, résultats : tout ce qui est vérifiable nourrit le scoring de pertinence.
+**2. Données chiffrées et factuelles dans le contenu.** Les IA détectent le contenu marketing vide. Une page avec **3 données chiffrées par 500 mots** est citée 4,1× plus qu’un texte d’opinion (étude Perplexity). Chiffres précis, dates, durées, coûts, résultats : tout ce qui est vérifiable nourrit le scoring de pertinence.
 
-**3. E-E-A-T : expertise visible.** Experience, Expertise, Authoritativeness, Trustworthiness. Auteur identifié, références concrètes, mentions externes (presse, annuaires, partenaires). Sans ces signaux, ton contenu reste interchangeable. ChatGPT et Gemini sont les plus sensibles à l'E-E-A-T, mais tous les moteurs en tiennent compte.
+**3. E-E-A-T : expertise visible.** Experience, Expertise, Authoritativeness, Trustworthiness. Auteur identifié, références concrètes, mentions externes (presse, annuaires, partenaires). Sans ces signaux, ton contenu reste interchangeable. ChatGPT et Gemini sont les plus sensibles à l’E-E-A-T, mais tous les moteurs en tiennent compte.
 
-**4. Présence multi-source cohérente.** Google Business Profile complet, fiche Bing Places, profil X actif, annuaires locaux (Chambre de commerce, associations professionnelles), citations dans des blogs partenaires. Chaque moteur IA croise ses sources : si ton nom apparaît à 3-4 endroits différents avec des infos cohérentes (NAP : Name, Address, Phone), tu deviens une entité fiable.
+**4. Présence multi-source cohérente.** Google Business Profile complet, fiche Bing Places, profil X actif, annuaires locaux (Chambre de commerce, associations professionnelles), citations dans des blogs partenaires. Chaque moteur IA croise ses sources : si ton nom apparaît à 3-4 endroits différents avec des infos cohérentes (NAP : Name, Address, Phone), tu deviens une entité fiable.
 
-**5. Contenu structuré H2/H3 + listes + tableaux.** Le contenu structuré est cité **2,6× plus** que le texte en blocs continus. Format question-réponse direct : H2 sous forme de question, première phrase qui donne la réponse, paragraphe qui développe. Listes à puces, tableaux comparatifs, données encadrées. Les IA extraient en chunks — donne-leur des chunks lisibles.
+**5. Contenu structuré H2/H3 + listes + tableaux.** Le contenu structuré est cité **2,6× plus** que le texte en blocs continus. Format question-réponse direct : H2 sous forme de question, première phrase qui donne la réponse, paragraphe qui développe. Listes à puces, tableaux comparatifs, données encadrées. Les IA extraient en chunks — donne-leur des chunks lisibles.
 
 Ces 5 leviers sont les fondations. Sans elles, les optimisations spécifiques par moteur ne servent à rien.
 
@@ -139,27 +139,27 @@ Grok cite **27% des sources testées** contre 0,59% pour ChatGPT — soit 46× p
 
 ---
 
-## Comment suivre sa visibilité dans les moteurs IA ?
+## Comment suivre sa visibilité dans les moteurs IA ?
 
-Suivre sa visibilité dans les IA, c'est mesurer à quelle fréquence ton nom est **cité** en réponse à des requêtes-cibles, moteur par moteur. Différence clé avec le SEO classique : tu ne suis pas des positions dans une liste, tu suis des citations — apparais-tu dans la réponse, à quel moment, avec quel lien ? Trois approches, du gratuit à l'outil dédié.
+Suivre sa visibilité dans les IA, c’est mesurer à quelle fréquence ton nom est **cité** en réponse à des requêtes-cibles, moteur par moteur. Différence clé avec le SEO classique : tu ne suis pas des positions dans une liste, tu suis des citations — apparais-tu dans la réponse, à quel moment, avec quel lien ? Trois approches, du gratuit à l’outil dédié.
 
-**1. La méthode manuelle (gratuite).** Liste 10 à 20 requêtes que tes clients taperaient vraiment ("meilleur [métier] à [ville]", "qui peut m'aider à [problème]"). Pose-les chaque mois dans ChatGPT, Perplexity, Gemini et Claude, et note si tu es cité. C'est rudimentaire, mais ça suffit pour démarrer et ça te montre exactement ce que voit ton client. Compte 1 à 2 heures par mois.
+**1. La méthode manuelle (gratuite).** Liste 10 à 20 requêtes que tes clients taperaient vraiment (« meilleur [métier] à [ville] », « qui peut m’aider à [problème] »). Pose-les chaque mois dans ChatGPT, Perplexity, Gemini et Claude, et note si tu es cité. C’est rudimentaire, mais ça suffit pour démarrer et ça te montre exactement ce que voit ton client. Compte 1 à 2 heures par mois.
 
-**2. Les plateformes de suivi GEO/AEO.** Plusieurs outils sont apparus en 2026 pour automatiser ce travail : ils interrogent les moteurs à ta place sur des centaines de requêtes et te sortent un score de visibilité par moteur, son évolution dans le temps, et les sources que l'IA cite à ta place (donc tes concurrents). Les principaux :
+**2. Les plateformes de suivi GEO/AEO.** Plusieurs outils sont apparus en 2026 pour automatiser ce travail : ils interrogent les moteurs à ta place sur des centaines de requêtes et te sortent un score de visibilité par moteur, son évolution dans le temps, et les sources que l’IA cite à ta place (donc tes concurrents). Les principaux :
 
-| Outil | Ce qu'il mesure | Moteurs couverts | Prix indicatif | Pour qui |
+| Outil | Ce qu’il mesure | Moteurs couverts | Prix indicatif | Pour qui |
 |---|---|---|---|---|
-| **[Meeeters](https://www.meeeters.com/)** | Suivi Search Console + autorité, articles SEO/GEO rédigés, backlinks vérifiés | Google, AI Overviews, ChatGPT | dès ~80 CHF/mois (100 USD, essai 3 jours) | Indépendant / PME / agence |
-| **Otterly.ai** | Citations de marque + sources concurrentes | ChatGPT, Perplexity, AI Overviews Google | dès ~30 CHF/mois | Indépendant / PME |
-| **Peec AI** | Score de visibilité + part de voix | ChatGPT, Perplexity, Gemini | dès ~90 CHF/mois | PME / agence |
+| **[Meeeters](https://www.meeeters.com/)** | Suivi Search Console + autorité, articles SEO/GEO rédigés, backlinks vérifiés | Google, AI Overviews, ChatGPT | dès ~80 CHF/mois (100 USD, essai 3 jours) | Indépendant / PME / agence |
+| **Otterly.ai** | Citations de marque + sources concurrentes | ChatGPT, Perplexity, AI Overviews Google | dès ~30 CHF/mois | Indépendant / PME |
+| **Peec AI** | Score de visibilité + part de voix | ChatGPT, Perplexity, Gemini | dès ~90 CHF/mois | PME / agence |
 | **Scrunch AI** | Présence de marque + sentiment | ChatGPT, Perplexity, Copilot | sur devis | PME / marque |
 | **Profound** | Analytics avancés multi-moteurs | ChatGPT, Perplexity, Copilot, Gemini | entreprise (élevé) | Grand compte |
 
-Les prix bougent vite et la plupart offrent un essai gratuit : teste avant de t'engager. Pour un indépendant romand, **Otterly** ou la méthode manuelle couvrent largement le besoin. Si tu veux aussi qu'un outil produise le contenu et les liens qui font bouger ces scores, [Meeeters, l'outil SEO et GEO tout-en-un](https://www.meeeters.com/), combine suivi, rédaction d'articles optimisés pour les IA et netlinking vérifié dans un seul abonnement. Une plateforme à plusieurs centaines de francs par mois ne se justifie qu'avec un vrai budget marketing.
+Les prix bougent vite et la plupart offrent un essai gratuit : teste avant de t’engager. Pour un indépendant romand, **Otterly** ou la méthode manuelle couvrent largement le besoin. Si tu veux aussi qu’un outil produise le contenu et les liens qui font bouger ces scores, [Meeeters, l’outil SEO et GEO tout-en-un](https://www.meeeters.com/), combine suivi, rédaction d’articles optimisés pour les IA et netlinking vérifié dans un seul abonnement. Une plateforme à plusieurs centaines de francs par mois ne se justifie qu’avec un vrai budget marketing.
 
 **3. Les outils que tu as déjà.** Google Search Console remonte les clics venant des AI Overviews (filtre *search appearance*), et les outils SEO classiques (Ahrefs, Semrush) ajoutent progressivement des modules de suivi IA. Avant de payer un abonnement de plus, regarde ce que tes outils actuels couvrent déjà.
 
-Le suivi n'est pas une fin en soi : il sert à voir quelles actions de fond — schema, contenu, présence locale — font bouger l'aiguille.
+Le suivi n’est pas une fin en soi : il sert à voir quelles actions de fond — schema, contenu, présence locale — font bouger l’aiguille.
 
 ---
 
@@ -198,17 +198,17 @@ Ce plan part du principe que tu as déjà un site et une activité visible.
 
 ## Ce que ça coûte (transparence)
 
-Les agences qui te vendent du "GEO premium à CHF 5'000 par mois" sans avoir d'abord les bases SEO en ordre vendent du vent. Voici les ordres de grandeur honnêtes.
+Les agences qui te vendent du « GEO premium à CHF 5'000 par mois » sans avoir d’abord les bases SEO en ordre vendent du vent. Voici les ordres de grandeur honnêtes.
 
-**Option DIY (faire soi-même).** 4 à 8 heures par semaine pendant 3 mois pour mettre en place les bases : audit, Google Business, schema, FAQ, contenu enrichi. Coût : 0 CHF cash, mais 50 à 100 heures de ton temps. Adapté si tu es technique et que tu lis l'anglais (la plupart des outils de validation schema, IndexNow, Brave Webmaster sont en anglais).
+**Option DIY (faire soi-même).** 4 à 8 heures par semaine pendant 3 mois pour mettre en place les bases : audit, Google Business, schema, FAQ, contenu enrichi. Coût : 0 CHF cash, mais 50 à 100 heures de ton temps. Adapté si tu es technique et que tu lis l’anglais (la plupart des outils de validation schema, IndexNow, Brave Webmaster sont en anglais).
 
-**Option freelance accompagné.** Setup initial : CHF 1'500 à 4'000 selon le périmètre (audit + corrections techniques + 1-2 articles piliers + structure schema). Suivi mensuel : CHF 400 à 1'200 selon le rythme de contenu et la profondeur d'optimisation. Adapté pour les indépendants et PME qui veulent des résultats sans devenir experts SEO.
+**Option freelance accompagné.** Setup initial : CHF 1'500 à 4'000 selon le périmètre (audit + corrections techniques + 1-2 articles piliers + structure schema). Suivi mensuel : CHF 400 à 1'200 selon le rythme de contenu et la profondeur d’optimisation. Adapté pour les indépendants et PME qui veulent des résultats sans devenir experts SEO.
 
 **Option agence full-service.** CHF 3'000 à 8'000+ par mois. Souvent surdimensionné pour une PME romande ou un freelance. À envisager seulement si tu as un budget marketing structuré et un secteur très concurrentiel.
 
 Pour les prix de nos prestations, voir [la page tarifs Jon Labs](/tarifs).
 
-Le ROI dépend de ton secteur, mais une seule citation IA récurrente sur une requête à intention forte ("meilleur consultant X à Y") peut générer plusieurs leads qualifiés par mois. Le calcul devient vite favorable.
+Le ROI dépend de ton secteur, mais une seule citation IA récurrente sur une requête à intention forte (« meilleur consultant X à Y ») peut générer plusieurs leads qualifiés par mois. Le calcul devient vite favorable.
 
 ---
 
@@ -248,15 +248,15 @@ DIY : 4-8h/semaine pendant 3 mois pour les bases (audit, GBP, schema, FAQ, conte
 
 ---
 
-## Conclusion : par où commencer maintenant
+## Conclusion : par où commencer maintenant
 
-Tu as la vue d'ensemble. Le GEO en 2026 se joue sur 6 moteurs, avec des sources d'index différentes, mais avec 5 leviers transversaux qui paient partout : schema, données chiffrées, E-E-A-T, multi-source, structure.
+Tu as la vue d’ensemble. Le GEO en 2026 se joue sur 6 moteurs, avec des sources d’index différentes, mais avec 5 leviers transversaux qui paient partout : schema, données chiffrées, E-E-A-T, multi-source, structure.
 
-La fenêtre est ouverte. Une étude Ahrefs montre que 80% des URLs citées par les IA n'apparaissent pas dans le top 100 Google. Ça veut dire que la précision de ta réponse compte plus que ton autorité de domaine. Pour un indépendant ou une PME romande, c'est un terrain où la spécialisation bat la taille.
+La fenêtre est ouverte. Une étude Ahrefs montre que 80% des URLs citées par les IA n’apparaissent pas dans le top 100 Google. Ça veut dire que la précision de ta réponse compte plus que ton autorité de domaine. Pour un indépendant ou une PME romande, c’est un terrain où la spécialisation bat la taille.
 
-Cette fenêtre ne restera pas ouverte indéfiniment. Les grandes structures vont s'adapter. Mais aujourd'hui, un freelance qui couche par écrit sa réponse précise à une question précise a des chances réelles d'être cité — sur Claude, Perplexity, Gemini, Copilot, Grok, et même ChatGPT. C'est exactement comme ça qu'un [consultant IA basé à Genève](/consultant-ia) se rend visible là où ses clients cherchent désormais.
+Cette fenêtre ne restera pas ouverte indéfiniment. Les grandes structures vont s’adapter. Mais aujourd’hui, un freelance qui couche par écrit sa réponse précise à une question précise a des chances réelles d’être cité — sur Claude, Perplexity, Gemini, Copilot, Grok, et même ChatGPT. C’est exactement comme ça qu’un [consultant IA basé à Genève](/consultant-ia) se rend visible là où ses clients cherchent désormais.
 
-Tu veux savoir où tu en es concrètement ? On analyse ta présence sur les critères utilisés par les 6 moteurs IA et on te donne des recommandations par priorité.
+Tu veux savoir où tu en es concrètement ? On analyse ta présence sur les critères utilisés par les 6 moteurs IA et on te donne des recommandations par priorité.
 
 [Voir nos services GEO →](/services)
 
@@ -279,11 +279,11 @@ Tu veux savoir où tu en es concrètement ? On analyse ta présence sur les crit
 
 ## Sources
 
-- **Superlines (janvier-février 2026)** — Analyse de 34 234 réponses IA sur 10 plateformes : taux de citation par moteur, écart de 46× entre Grok et ChatGPT : [superlines.io/articles/ai-search-statistics](https://www.superlines.io/articles/ai-search-statistics)
+- **Superlines (janvier-février 2026)** — Analyse de 34 234 réponses IA sur 10 plateformes : taux de citation par moteur, écart de 46× entre Grok et ChatGPT : [superlines.io/articles/ai-search-statistics](https://www.superlines.io/articles/ai-search-statistics)
 - **Conductor (2026)** — Benchmarks sur la prévalence des AI Overviews Google et part de ChatGPT dans le trafic IA référencé
-- **Ahrefs (août 2025)** — Étude sur 17 millions de citations IA : 80% des URLs citées hors top 100 Google
+- **Ahrefs (août 2025)** — Étude sur 17 millions de citations IA : 80% des URLs citées hors top 100 Google
 - **BrightEdge (2025)** — Impact des AI Overviews sur le CTR organique (-34,5% sous un AI Overview)
-- **SE Ranking (2025)** — Étude sur 2,3 millions de pages : facteurs prédicteurs des citations IA
-- **Gartner (2025)** — Prévision de baisse de 25% du volume de recherche traditionnel d'ici 2026
+- **SE Ranking (2025)** — Étude sur 2,3 millions de pages : facteurs prédicteurs des citations IA
+- **Gartner (2025)** — Prévision de baisse de 25% du volume de recherche traditionnel d’ici 2026
 - **Google** — Documentation AI Overviews et Search Quality Evaluator Guidelines (E-E-A-T)
 - **Microsoft** — Rapport AI Performance Bing Webmaster Tools (lancé février 2026)

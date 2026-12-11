@@ -45,9 +45,9 @@ Je l’applique depuis octobre sur Jerry, l’agent Hermes qui prépare les rép
 
 Dans un article de 2022, [See-Do-Feedback](https://www.scotthyoung.com/blog/2022/04/21/see-do-feedback/), il ramène la pratique à trois temps :
 
-1. **Voir**: regarder un exemple de quelqu’un qui sait résoudre le problème.
-2. **Faire**: résoudre soi-même un vrai problème.
-3. **Corriger**: vérifier si on a juste, et ce qu’on a raté.
+1. **Voir** : regarder un exemple de quelqu’un qui sait résoudre le problème.
+2. **Faire** : résoudre soi-même un vrai problème.
+3. **Corriger** : vérifier si on a juste, et ce qu’on a raté.
 
 Puis on recommence. Pour lui, apprendre efficacement, c’est surtout régler les détails de cette boucle. Il s’appuie sur deux études qui, à première vue, se contredisent.
 
@@ -116,9 +116,9 @@ Il y a eu une boucle plus courte avant celle-ci, pour choisir le modèle d’IA.
 
 Chaque carte porte trois boutons :
 
-- **Send**: le brouillon est bon, il part tel quel ;
-- **Fix**: Meaw écrit ce qui ne va pas, Jerry refait le brouillon ;
-- **Already answered**: elle a déjà répondu ailleurs, par WhatsApp par exemple.
+- **Send** : le brouillon est bon, il part tel quel ;
+- **Fix** : Meaw écrit ce qui ne va pas, Jerry refait le brouillon ;
+- **Already answered** : elle a déjà répondu ailleurs, par WhatsApp par exemple.
 
 Et surtout, on peut parler à Jerry dans le groupe. Par exemple : « Jerry, retiens que les cours du dimanche sont annulés en décembre. » Il le note dans sa mémoire, et les brouillons de la semaine suivante l’appliquent. Un nouveau tarif ? Il l’ajoute au wiki.
 

@@ -28,13 +28,13 @@ faqs:
     answer: "Un package SEO local en Suisse romande tourne entre CHF 500 et 1'500 par mois. Le package basique couvre l'optimisation Google Business Profile, les citations locales, les avis clients et le SEO on-page. Les packages plus avancés ajoutent du contenu mensuel, du netlinking local et un suivi de positionnement. Pour un setup ponctuel sans suivi mensuel, compte CHF 800 à 2'500."
 ---
 
-Si tu me poses la question "Combien coûte un site web ?", c'est un peu comme si tu me demandais "Combien coûte une voiture ?"
+Si tu me poses la question « Combien coûte un site web ? », c’est un peu comme si tu me demandais « Combien coûte une voiture ? »
 
-Ben... ça dépend. Une Fiat 500 d'occasion ou une Tesla Model S neuve ?
+Ben… ça dépend. Une Fiat 500 d’occasion ou une Tesla Model S neuve ?
 
-Sauf que contrairement aux voitures, dans le web, il n'y a pas de prix affiché sur le pare-brise. Et ça, c'est un vrai problème.
+Sauf que contrairement aux voitures, dans le web, il n’y a pas de prix affiché sur le pare-brise. Et ça, c’est un vrai problème.
 
-Alors aujourd'hui, je vais être 100% transparent avec toi sur les tarifs dans le web en Suisse en 2026. Les vrais chiffres. Pas de bullshit marketing.
+Alors aujourd’hui, je vais être 100% transparent avec toi sur les tarifs dans le web en Suisse en 2026. Les vrais chiffres. Pas de bullshit marketing.
 
 ---
 
@@ -57,23 +57,23 @@ Avant d'aller plus loin, il faut clarifier un truc.
 
 ---
 
-## La vraie question : c'est quoi un "site web" pour toi ?
+## La vraie question : c’est quoi un « site web » pour toi ?
 
-**Un site web en 2026, c'est devenu la base absolue du strict minimum.**
+**Un site web en 2026, c’est devenu la base absolue du strict minimum.**
 
-Personnellement, si un business n'a pas de site web aujourd'hui, je n'irai pas chez lui. Et je ne suis pas le seul.
+Personnellement, si un business n’a pas de site web aujourd’hui, je n’irai pas chez lui. Et je ne suis pas le seul.
 
-Pense-y deux secondes. Tu cherches un coiffeur, un plombier, un restaurant. Tu tapes sur Google. Première page : 5 résultats avec un site propre. Sixième résultat : juste une page Facebook morte depuis 2019.
+Pense-y deux secondes. Tu cherches un coiffeur, un plombier, un restaurant. Tu tapes sur Google. Première page : 5 résultats avec un site propre. Sixième résultat : juste une page Facebook morte depuis 2019.
 
-Tu vas où ? Exactement.
+Tu vas où ? Exactement.
 
-**Avoir un site web en 2026, ce n'est plus un avantage concurrentiel. C'est juste... exister.**
+**Avoir un site web en 2026, ce n’est plus un avantage concurrentiel. C’est juste… exister.**
 
-La bonne nouvelle ? C'est aussi beaucoup plus simple à faire qu'avant.
+La bonne nouvelle ? C’est aussi beaucoup plus simple à faire qu’avant.
 
-Fini le temps où il fallait 6 mois et CHF 15'000 pour avoir un site vitrine de 5 pages. Aujourd'hui, avec les bons outils (et les bonnes personnes), on peut te livrer un site pro en 1 semaine pour moins de CHF 1'500.
+Fini le temps où il fallait 6 mois et CHF 15'000 pour avoir un site vitrine de 5 pages. Aujourd’hui, avec les bons outils (et les bonnes personnes), on peut te livrer un site pro en 1 semaine pour moins de CHF 1'500.
 
-Mais attention, "plus simple" ne veut pas dire "cheap" ou "au rabais". Ça veut dire qu'on a éliminé les 80% de bullshit pour se concentrer sur ce qui compte vraiment : **ton contenu, ton message, ta valeur ajoutée**.
+Mais attention, « plus simple » ne veut pas dire « cheap » ou « au rabais ». Ça veut dire qu’on a éliminé les 80% de bullshit pour se concentrer sur ce qui compte vraiment : **ton contenu, ton message, ta valeur ajoutée**.
 
 ---
 
@@ -106,22 +106,22 @@ Pour le détail exact des packs et des inclusions, va voir la [page tarifs Jon L
 
 ## Tarif création site web freelance Suisse romande
 
-Si tu compares strictement freelance vs agence, l'écart est énorme.
+Si tu compares strictement freelance vs agence, l’écart est énorme.
 
-**Tarif horaire moyen en Suisse romande (2026) :**
+**Tarif horaire moyen en Suisse romande (2026) :**
 
-- Freelance junior : CHF 60 à 90 / heure
-- Freelance senior (5+ ans) : CHF 90 à 150 / heure
-- Agence (taux client) : CHF 130 à 220 / heure
+- Freelance junior : CHF 60 à 90 / heure
+- Freelance senior (5+ ans) : CHF 90 à 150 / heure
+- Agence (taux client) : CHF 130 à 220 / heure
 
-Pour un site vitrine de 5-10 pages bien fait, compte 30 à 60 heures de travail. Ça donne :
+Pour un site vitrine de 5-10 pages bien fait, compte 30 à 60 heures de travail. Ça donne :
 
-- Freelance : **CHF 1'800 à 9'000**
-- Agence : **CHF 3'900 à 13'200**
+- Freelance : **CHF 1'800 à 9'000**
+- Agence : **CHF 3'900 à 13'200**
 
-Chez Jon Labs, je casse cette logique. Je facture au **forfait projet**, pas à l'heure. Pourquoi ? Parce que tu dois savoir combien ça va te coûter avant de signer, pas après.
+Chez Jon Labs, je casse cette logique. Je facture au **forfait projet**, pas à l’heure. Pourquoi ? Parce que tu dois savoir combien ça va te coûter avant de signer, pas après.
 
-Mes sites vitrines démarrent à **CHF 850** (CHF 950 sur Webflow), sur devis selon le nombre de pages et les fonctionnalités. La différence avec un freelance qui facture CHF 100/h sur 40h (= CHF 4'000), c'est que j'ai construit des process et des templates de base qui me font gagner du temps. Tu profites de ce gain.
+Mes sites vitrines démarrent à **CHF 850** (CHF 950 sur Webflow), sur devis selon le nombre de pages et les fonctionnalités. La différence avec un freelance qui facture CHF 100/h sur 40h (= CHF 4'000), c’est que j’ai construit des process et des templates de base qui me font gagner du temps. Tu profites de ce gain.
 
 ---
 
@@ -184,23 +184,23 @@ Et devine quoi ? Plus c'est long, plus ça coûte.
 
 Bon, assez de théorie marché. Tu veux mes chiffres à moi. Les voici.
 
-**Important :** Les tarifs ci-dessous sont **mes tarifs chez Jon Labs**. Je me positionne volontairement accessible pour rendre le web de qualité disponible au plus grand nombre. Pour le détail, va voir la [page tarifs](/tarifs) ou la fiche [création de site web](/services/creation-site-web).
+**Important :** Les tarifs ci-dessous sont **mes tarifs chez Jon Labs**. Je me positionne volontairement accessible pour rendre le web de qualité disponible au plus grand nombre. Pour le détail, va voir la [page tarifs](/tarifs) ou la fiche [création de site web](/services/creation-site-web).
 
 ### Site vitrine simple (5-10 pages)
 
 **Dès CHF 850** (CHF 950 sur Webflow, devis selon ton projet)
 
-**Ce que tu obtiens :**
+**Ce que tu obtiens :**
 - 5-10 pages statiques (Accueil, Services, À propos, Contact, etc.)
 - Design responsive (mobile-first, évidemment)
 - Formulaire de contact
 - SEO de base (title, meta, structure)
 - Hébergement facile (Vercel, Netlify, Framer)
 
-**Pour qui ?**
+**Pour qui ?**
 Indépendants, artisans, petites structures qui veulent juste **exister en ligne proprement**.
 
-**Durée :** 1 semaine (si tu fournis ton contenu dès le début)
+**Durée :** 1 semaine (si tu fournis ton contenu dès le début)
 
 ---
 
@@ -218,19 +218,19 @@ Le devis part d'un audit de ton site actuel : on en parle sur la fiche [créatio
 
 **Sur devis** (selon ton catalogue et tes besoins)
 
-**Ce que tu obtiens :**
+**Ce que tu obtiens :**
 - Catalogue produits
 - Panier et paiement en ligne (Stripe, Twint, etc.)
 - Gestion de stock (ou intégration avec ton système)
 - Espace client (optionnel)
 - Emails de confirmation automatiques
 
-**Pour qui ?**
+**Pour qui ?**
 Boutiques qui veulent vendre en ligne. Artisans locaux qui veulent élargir leur portée.
 
-**Le piège :** L'e-commerce, c'est pas juste "mettre des produits en ligne". C'est toute une logistique derrière (gestion de stock, livraison, SAV, etc.). Si tu n'as pas déjà ça en place, le site ne résoudra rien.
+**Le piège :** L’e-commerce, c’est pas juste « mettre des produits en ligne ». C’est toute une logistique derrière (gestion de stock, livraison, SAV, etc.). Si tu n’as pas déjà ça en place, le site ne résoudra rien.
 
-**Durée :** 3-6 semaines minimum
+**Durée :** 3-6 semaines minimum
 
 ---
 
@@ -254,13 +254,13 @@ Actuellement, je développe une app de gestion budgétaire pour des camps de vac
 
 ---
 
-## Prix d'un package SEO local en Suisse
+## Prix d’un package SEO local en Suisse
 
-Si on t'a vendu un site vitrine sans SEO, on t'a vendu un panneau publicitaire au fond d'une cave.
+Si on t’a vendu un site vitrine sans SEO, on t’a vendu un panneau publicitaire au fond d’une cave.
 
-**Un site sans SEO, c'est invisible. Point.**
+**Un site sans SEO, c’est invisible. Point.**
 
-Voici les fourchettes réalistes pour un package SEO local en Suisse romande en 2026 :
+Voici les fourchettes réalistes pour un package SEO local en Suisse romande en 2026 :
 
 | Type de prestation SEO | Bas (CHF) | Médian (CHF) | Haut (CHF) |
 |---|---|---|---|
@@ -273,20 +273,20 @@ Voici les fourchettes réalistes pour un package SEO local en Suisse romande en 
 
 - Optimisation et suivi du Google Business Profile
 - Citations locales (annuaires Suisse, local.ch, search.ch)
-- Stratégie d'avis clients
+- Stratégie d’avis clients
 - SEO on-page (balises, structure, maillage interne)
 - Suivi de positionnement sur les mots-clés locaux
 
-### Ce qui s'ajoute dans un package premium
+### Ce qui s’ajoute dans un package premium
 
 - Création de contenu mensuel (1 à 4 articles de blog)
 - Netlinking local (partenariats, presse locale)
 - Optimisation technique avancée (Core Web Vitals, schema markup)
 - Reporting mensuel avec recommandations
 
-Important : un package SEO local en dessous de **CHF 500/mois**, c'est rarement sérieux. Tu paies pour 1 ou 2 heures par mois, ce qui ne suffit pas à bouger les positions sur des mots-clés concurrentiels.
+Important : un package SEO local en dessous de **CHF 500/mois**, c’est rarement sérieux. Tu paies pour 1 ou 2 heures par mois, ce qui ne suffit pas à bouger les positions sur des mots-clés concurrentiels.
 
-Pour aller plus loin sur le sujet, j'ai écrit un article complet sur [comment être un spécialiste développement web en Suisse](/blog/specialiste-developpement-web-suisse) qui couvre la dimension SEO + dev.
+Pour aller plus loin sur le sujet, j’ai écrit un article complet sur [comment être un spécialiste développement web en Suisse](/blog/specialiste-developpement-web-suisse) qui couvre la dimension SEO + dev.
 
 ---
 
@@ -323,11 +323,11 @@ Une mise en garde toutefois : même un site en ligne rapide ne vaut rien si pers
 
 ## Les red flags à éviter (ce que personne ne te dit)
 
-Avant de signer avec qui que ce soit (moi y compris), fais gaffe à ces trucs :
+Avant de signer avec qui que ce soit (moi y compris), fais gaffe à ces trucs :
 
-### "Site web complet pour CHF 300"
+### « Site web complet pour CHF 300 »
 
-À ce prix-là, c'est soit :
+À ce prix-là, c’est soit :
 - Un template WordPress de base sans personnalisation
 - Un stagiaire qui apprend sur ton dos
 - Une arnaque pure et simple
@@ -336,29 +336,29 @@ Avant de signer avec qui que ce soit (moi y compris), fais gaffe à ces trucs :
 
 ### Devis sans brief
 
-Si quelqu'un te donne un devis avant de t'avoir posé 50 questions sur ton projet, fuis.
+Si quelqu’un te donne un devis avant de t’avoir posé 50 questions sur ton projet, fuis.
 
 Sérieusement.
 
-Comment il peut savoir combien ça va coûter s'il ne sait même pas ce que tu veux ?
+Comment il peut savoir combien ça va coûter s’il ne sait même pas ce que tu veux ?
 
-### "On commence et on verra après pour le contenu"
+### « On commence et on verra après pour le contenu »
 
 Grosse erreur. ÉNORME.
 
-Le contenu (textes, images, structure), c'est 70% du boulot. Si tu ne l'as pas au départ, le projet va trainer, trainer, trainer...
+Le contenu (textes, images, structure), c’est 70% du boulot. Si tu ne l’as pas au départ, le projet va trainer, trainer, trainer…
 
 Et au final, tu paieras plus cher pour un résultat moyen.
 
 ### Pas de process clair
 
-Tu dois savoir dès le début :
-- Combien d'allers-retours de révisions ?
-- Qui fait quoi ?
-- Qu'est-ce qui est inclus, qu'est-ce qui ne l'est pas ?
-- Quelle est la timeline ?
+Tu dois savoir dès le début :
+- Combien d’allers-retours de révisions ?
+- Qui fait quoi ?
+- Qu’est-ce qui est inclus, qu’est-ce qui ne l’est pas ?
+- Quelle est la timeline ?
 
-Si c'est flou au départ, ça va être la guerre à la fin.
+Si c’est flou au départ, ça va être la guerre à la fin.
 
 ---
 
@@ -384,15 +384,15 @@ D'ailleurs, j'ai audité 50 sites d'indépendants romands et la majorité ramait
 
 ---
 
-## Ce qu'il faut retenir
+## Ce qu’il faut retenir
 
 1. **Un site vitrine pro démarre à CHF 850** chez Jon Labs (moins cher que la moyenne suisse)
 2. **Le marché suisse romand pour un freelance** se situe entre CHF 1'500 et 8'000 pour un vitrine, CHF 5'000 à 15'000 en agence
-3. **Le facteur #1 qui fait exploser les coûts, c'est le manque de contenu** au départ : prépare tes textes et images AVANT
-4. **Fuis les devis à CHF 300** : c'est soit une arnaque, soit du travail bâclé
-5. **Mobile-first obligatoire** : 70% du trafic vient du smartphone
-6. **Action > Perfection** : mieux vaut un site en ligne qu'un site parfait jamais lancé
-7. **SEO local** : compte CHF 500 à 1'500 par mois pour un package sérieux
+3. **Le facteur #1 qui fait exploser les coûts, c’est le manque de contenu** au départ : prépare tes textes et images AVANT
+4. **Fuis les devis à CHF 300** : c’est soit une arnaque, soit du travail bâclé
+5. **Mobile-first obligatoire** : 70% du trafic vient du smartphone
+6. **Action > Perfection** : mieux vaut un site en ligne qu’un site parfait jamais lancé
+7. **SEO local** : compte CHF 500 à 1'500 par mois pour un package sérieux
 
 ---
 
@@ -407,14 +407,14 @@ Quelques ressources pour creuser le sujet :
 
 ---
 
-**Tu as un projet en tête ?**
+**Tu as un projet en tête ?**
 
-Remplis le formulaire avec un maximum d'infos (même en vrac, c'est OK). Je te réponds sous 24-48h avec un devis personnalisé et transparent.
+Remplis le formulaire avec un maximum d’infos (même en vrac, c’est OK). Je te réponds sous 24-48h avec un devis personnalisé et transparent.
 
 Pas de bullshit. Pas de tunnel de vente. Juste une discussion honnête sur ce dont tu as vraiment besoin.
 
 [Réserver un appel →](https://cal.com/jonathan-vouilloz/appel-de-bienvenue)
 
-Ou découvrir les services :
+Ou découvrir les services :
 
 [Voir les services →](/services)

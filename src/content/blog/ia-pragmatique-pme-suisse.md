@@ -13,21 +13,21 @@ draft: false
 readingTime: 12
 ---
 
-J'utilise l'IA tous les jours.
+J’utilise l’IA tous les jours.
 
-Pour développer, brainstormer, planifier mes projets. Même pour analyser des livrets de règles de jeux de société (oui, vraiment, j'y reviendrai).
+Pour développer, brainstormer, planifier mes projets. Même pour analyser des livrets de règles de jeux de société (oui, vraiment, j’y reviendrai).
 
-Et quand je parle avec des indépendants ou des PME romandes, je réalise un truc : la plupart utilisent ChatGPT pour... traduire des emails. Ou reformuler un texte.
+Et quand je parle avec des indépendants ou des PME romandes, je réalise un truc : la plupart utilisent ChatGPT pour… traduire des emails. Ou reformuler un texte.
 
-C'est comme acheter une Ferrari pour aller chercher le courrier.
+C’est comme acheter une Ferrari pour aller chercher le courrier.
 
-Et les chiffres le confirment : **52% des usages professionnels de l'IA en Suisse se limitent à la traduction** (AXA/Sotomo, octobre 2025). Ajoutez les 47% pour la correspondance, et vous avez le tableau complet.
+Et les chiffres le confirment : **52% des usages professionnels de l’IA en Suisse se limitent à la traduction** (AXA/Sotomo, octobre 2025). Ajoutez les 47% pour la correspondance, et vous avez le tableau complet.
 
-Pas de jugement. L'IA, c'est nouveau, c'est flou, et personne ne t'a montré ce que tu pouvais vraiment en faire.
+Pas de jugement. L’IA, c’est nouveau, c’est flou, et personne ne t’a montré ce que tu pouvais vraiment en faire.
 
-Cet article, c'est exactement ça : **5 usages concrets qui changent la donne**, avec des outils, des exemples, et un calcul ROI réaliste pour le marché suisse.
+Cet article, c’est exactement ça : **5 usages concrets qui changent la donne**, avec des outils, des exemples, et un calcul ROI réaliste pour le marché suisse.
 
-C'est parti.
+C’est parti.
 
 ---
 
@@ -51,27 +51,27 @@ Alors voilà ce que j'aurais aimé qu'on me montre quand j'ai commencé.
 
 ---
 
-## Les 5 quick wins que j'utilise au quotidien
+## Les 5 quick wins que j’utilise au quotidien
 
 ### 1. Le brainstorming augmenté
 
-Quand je démarre un projet client, je ne pars plus d'une page blanche.
+Quand je démarre un projet client, je ne pars plus d’une page blanche.
 
-Je pose le contexte à Claude (mon outil principal), je lui demande de challenger mes idées, de proposer des angles auxquels je n'aurais pas pensé.
+Je pose le contexte à Claude (mon outil principal), je lui demande de challenger mes idées, de proposer des angles auxquels je n’aurais pas pensé.
 
-Ce n'est pas l'IA qui décide. C'est moi. Mais elle me force à structurer ma pensée, à considérer des options que j'aurais zappées.
+Ce n’est pas l’IA qui décide. C’est moi. Mais elle me force à structurer ma pensée, à considérer des options que j’aurais zappées.
 
-**Résultat :** Des idées plus solides, plus vite. Et surtout, moins de "syndrome de la page blanche" (tu sais, ce moment où tu fixes ton écran en te demandant par où commencer).
+**Résultat :** Des idées plus solides, plus vite. Et surtout, moins de « syndrome de la page blanche » (tu sais, ce moment où tu fixes ton écran en te demandant par où commencer).
 
-**Mon outil :** Claude. Mais ChatGPT ou Gemini font aussi le job. D'ailleurs, si tu veux comprendre comment Claude fonctionne côté recherche web et pourquoi il cite certaines sources plutôt que d'autres, j'ai détaillé ça dans [comment apparaître sur Claude](/blog/apparaitre-claude).
+**Mon outil :** Claude. Mais ChatGPT ou Gemini font aussi le job. D’ailleurs, si tu veux comprendre comment Claude fonctionne côté recherche web et pourquoi il cite certaines sources plutôt que d’autres, j’ai détaillé ça dans [comment apparaître sur Claude](/blog/apparaitre-claude).
 
-> **Le "prompting", c'est quoi ?**
+> **Le « prompting », c’est quoi ?**
 >
-> Un prompt, c'est simplement la façon dont tu formules ta demande à l'IA. Plus tu es précis sur le contexte, le format attendu, et ce que tu veux éviter, meilleur sera le résultat.
+> Un prompt, c’est simplement la façon dont tu formules ta demande à l’IA. Plus tu es précis sur le contexte, le format attendu, et ce que tu veux éviter, meilleur sera le résultat.
 >
-> Exemple concret : *"Agis comme un consultant marketing. Je lance un service d'automatisation pour PME suisses. Propose-moi 5 angles de communication, en évitant le jargon technique."*
+> Exemple concret : *"Agis comme un consultant marketing. Je lance un service d’automatisation pour PME suisses. Propose-moi 5 angles de communication, en évitant le jargon technique. »*
 >
-> La différence entre un prompt vague et un prompt précis ? C'est la différence entre une réponse générique et une réponse utile.
+> La différence entre un prompt vague et un prompt précis ? C’est la différence entre une réponse générique et une réponse utile.
 
 ---
 
@@ -89,27 +89,27 @@ Je ne prends pas tout. Je challenge, j'ajuste, je réorganise. Mais partir d'une
 
 ---
 
-### 3. L'analyse de documents longs
+### 3. L’analyse de documents longs
 
-OK, celui-là va te sembler bizarre, mais c'est mon préféré.
+OK, celui-là va te sembler bizarre, mais c’est mon préféré.
 
-Dans mon activité parallèle (les jeux de société, longue histoire), j'utilise **NotebookLM** pour analyser des livrets de règles. Tu sais, ces pavés de 20-30 pages où tu cherches désespérément une clarification sur un point précis ?
+Dans mon activité parallèle (les jeux de société, longue histoire), j’utilise **NotebookLM** pour analyser des livrets de règles. Tu sais, ces pavés de 20-30 pages où tu cherches désespérément une clarification sur un point précis ?
 
-Je les uploade, et je peux poser des questions directement. "Comment fonctionne la phase de combat ?", "Quelle est la différence entre ces deux actions ?". L'IA me répond en citant les passages concernés.
+Je les uploade, et je peux poser des questions directement. « Comment fonctionne la phase de combat ? », « Quelle est la différence entre ces deux actions ? ». L’IA me répond en citant les passages concernés.
 
-**Application business :** Contrats, cahiers des charges, rapports annuels, documentation technique, tout document de +10 pages que tu dois digérer rapidement.
+**Application business :** Contrats, cahiers des charges, rapports annuels, documentation technique, tout document de +10 pages que tu dois digérer rapidement.
 
-Un client m'envoie un cahier des charges de 25 pages ? En 10 minutes, j'ai identifié les points clés, les zones floues, et les questions à poser.
+Un client m’envoie un cahier des charges de 25 pages ? En 10 minutes, j’ai identifié les points clés, les zones floues, et les questions à poser.
 
-**Mon outil :** NotebookLM (Google, gratuit). Tu peux aussi utiliser Claude en uploadant directement tes fichiers. Pour aller plus loin sur les workflows concrets et les nouveautés 2025-2026, j'ai écrit le guide complet de NotebookLM avec cas d'usage PME.
+**Mon outil :** NotebookLM (Google, gratuit). Tu peux aussi utiliser Claude en uploadant directement tes fichiers. Pour aller plus loin sur les workflows concrets et les nouveautés 2025-2026, j’ai écrit le guide complet de NotebookLM avec cas d’usage PME.
 
-> **NotebookLM, c'est quoi ?**
+> **NotebookLM, c’est quoi ?**
 >
-> C'est un outil Google gratuit qui te permet d'uploader des documents (PDF, textes, même des pages web) et de "discuter" avec eux.
+> C’est un outil Google gratuit qui te permet d’uploader des documents (PDF, textes, même des pages web) et de « discuter » avec eux.
 >
-> La particularité : l'IA ne répond **qu'à partir de tes sources**. Pas d'invention, pas d'hallucinations. Elle cite les passages précis.
+> La particularité : l’IA ne répond **qu’à partir de tes sources**. Pas d’invention, pas d’hallucinations. Elle cite les passages précis.
 >
-> Idéal pour la recherche, l'analyse, ou simplement retrouver une info dans un document trop long.
+> Idéal pour la recherche, l’analyse, ou simplement retrouver une info dans un document trop long.
 
 ---
 
@@ -137,25 +137,25 @@ L'IA, c'est un sparring partner. Pas un ghostwriter.
 
 Celui-là est spécifique à mon métier de dev, mais il illustre bien le principe.
 
-L'IA m'aide à :
+L’IA m’aide à :
 
-- **Debugger plus vite** : je colle l'erreur, elle m'explique le problème et propose des solutions
-- **Générer du code "boilerplate"** : les structures répétitives que je fais 100 fois par an, [les skills de Anthropic](https://support.claude.com/en/articles/12512176-what-are-skills) illustrent la puissance de l'IA
-- **Explorer des solutions techniques** : "Comment connecter X à Y ?" avec des exemples de code
+- **Debugger plus vite** : je colle l’erreur, elle m’explique le problème et propose des solutions
+- **Générer du code « boilerplate"** : les structures répétitives que je fais 100 fois par an, [les skills de Anthropic](https://support.claude.com/en/articles/12512176-what-are-skills) illustrent la puissance de l’IA
+- **Explorer des solutions techniques** : « Comment connecter X à Y ? » avec des exemples de code
 
-Ma productivité a clairement augmenté, mais attention à ne pas tomber dans le piège de l'objet brillant. Le code généré brut est rarement utilisable tel quel pour des projets de grande envergue, mais pour du proto, du MVP, c'est LARGEMENT suffisant. On réduit la friction au max.
+Ma productivité a clairement augmenté, mais attention à ne pas tomber dans le piège de l’objet brillant. Le code généré brut est rarement utilisable tel quel pour des projets de grande envergue, mais pour du proto, du MVP, c’est LARGEMENT suffisant. On réduit la friction au max.
 
 Je passe moins de temps à chercher dans la doc, à tester des trucs au hasard.
 
-**Mes outils :** Claude pour le raisonnement et les développement, c'est juste le meilleur. (Gemini se débrouille bien aussi)
+**Mes outils :** Claude pour le raisonnement et les développement, c’est juste le meilleur. (Gemini se débrouille bien aussi)
 
-> **Le "pair programming" avec l'IA**
+> **Le « pair programming » avec l’IA**
 >
-> L'idée n'est pas de déléguer, mais de dialoguer.
+> L’idée n’est pas de déléguer, mais de dialoguer.
 >
-> Tu expliques ce que tu veux faire. L'IA propose. Tu corriges. Elle affine. C'est un ping-pong qui accélère tout.
+> Tu expliques ce que tu veux faire. L’IA propose. Tu corriges. Elle affine. C’est un ping-pong qui accélère tout.
 >
-> Et contrairement à un vrai collègue, elle ne te juge pas quand tu poses une question "bête" à 23h.
+> Et contrairement à un vrai collègue, elle ne te juge pas quand tu poses une question « bête » à 23h.
 
 ---
 
@@ -188,35 +188,35 @@ Le message : tu n'es pas obligé de choisir entre performance et conformité. Le
 
 ---
 
-## Le calcul ROI : combien tu gagnes vraiment ?
+## Le calcul ROI : combien tu gagnes vraiment ?
 
-"L'IA fait gagner du temps."
+« L’IA fait gagner du temps. »
 
-OK, mais combien ? Parce que "du temps", ça ne veut rien dire.
+OK, mais combien ? Parce que « du temps », ça ne veut rien dire.
 
-### Les chiffres d'études
+### Les chiffres d’études
 
-Selon une étude du cabinet Asterès pour le FAFCEA (mai 2025), les utilisateurs d'IA générative gagnent en moyenne **2,1 heures par semaine**, et jusqu'à **4,3 heures** pour les plus avancés. Une autre étude de la London School of Economics (octobre 2025) évoque même des gains allant jusqu'à 11 heures pour les salariés formés.
+Selon une étude du cabinet Asterès pour le FAFCEA (mai 2025), les utilisateurs d’IA générative gagnent en moyenne **2,1 heures par semaine**, et jusqu’à **4,3 heures** pour les plus avancés. Une autre étude de la London School of Economics (octobre 2025) évoque même des gains allant jusqu’à 11 heures pour les salariés formés.
 
 ### Mon calcul perso (conservateur)
 
-- **Temps gagné :** ~3h/semaine (estimation basse)
-- **Taux horaire moyen indépendant Suisse romande :** 120 CHF/h
-- **Économie mensuelle :** 3h × 4 semaines × 120 CHF = **1'440 CHF**
-- **Coût des outils :** ~50-100 CHF/mois (Claude Pro + quelques extras)
-- **ROI net : ~1'350 CHF/mois**
+- **Temps gagné :** ~3h/semaine (estimation basse)
+- **Taux horaire moyen indépendant Suisse romande :** 120 CHF/h
+- **Économie mensuelle :** 3h × 4 semaines × 120 CHF = **1'440 CHF**
+- **Coût des outils :** ~50-100 CHF/mois (Claude Pro + quelques extras)
+- **ROI net : ~1'350 CHF/mois**
 
-Et encore, je ne compte pas le gain qualitatif : moins de charge mentale, des livrables mieux structurés, moins de procrastination sur les tâches pénibles.
+Et encore, je ne compte pas le gain qualitatif : moins de charge mentale, des livrables mieux structurés, moins de procrastination sur les tâches pénibles.
 
 ### Le vrai gain
 
-Ce n'est pas juste de l'argent. C'est de la bande passante mentale.
+Ce n’est pas juste de l’argent. C’est de la bande passante mentale.
 
-Les tâches qui traînaient pendant des jours ? Je les fais en 30 minutes.
+Les tâches qui traînaient pendant des jours ? Je les fais en 30 minutes.
 
-Les projets où je bloquais sur la structure ? Je démarre en 10 minutes.
+Les projets où je bloquais sur la structure ? Je démarre en 10 minutes.
 
-L'IA ne me rend pas plus intelligent. Elle me rend plus fluide.
+L’IA ne me rend pas plus intelligent. Elle me rend plus fluide.
 
 ---
 
@@ -266,13 +266,13 @@ Si le test est concluant :
 
 ---
 
-## Ce qu'il faut retenir
+## Ce qu’il faut retenir
 
-1. **L'IA est sous-utilisée** : 52% des usages se limitent à la traduction alors que le potentiel est bien plus large
-2. **5 quick wins accessibles** : Brainstorming, planification, analyse de docs, rédaction assistée, développement accéléré
-3. **ROI mesurable** : ~3h/semaine gagnées = ~1'400 CHF/mois pour un coût de 50-100 CHF d'outils
-4. **Souveraineté possible** : Des alternatives suisses existent (EURIA, SwissGPT) pour les données sensibles
-5. **Commencer petit** : Une tâche pénible, un outil gratuit, 30 jours de test
+1. **L’IA est sous-utilisée** : 52% des usages se limitent à la traduction alors que le potentiel est bien plus large
+2. **5 quick wins accessibles** : Brainstorming, planification, analyse de docs, rédaction assistée, développement accéléré
+3. **ROI mesurable** : ~3h/semaine gagnées = ~1'400 CHF/mois pour un coût de 50-100 CHF d’outils
+4. **Souveraineté possible** : Des alternatives suisses existent (EURIA, SwissGPT) pour les données sensibles
+5. **Commencer petit** : Une tâche pénible, un outil gratuit, 30 jours de test
 
 ---
 
@@ -297,23 +297,23 @@ Autant apprendre à la conduire.
 | Donnée | Source | Lien |
 |--------|--------|------|
 | 52% usage traduction, 47% correspondance | AXA / Sotomo, octobre 2025 | [Communiqué de presse AXA](https://www.axa.ch/fr/aproposdaxa/medias/communiques-presse/derniers-communiques-presse/2025/20251008-etude-sur-le-marche-du-travail-pme-2025-ia.html) |
-| 37% des PME suisses utilisent l'IA | AXA / Sotomo, octobre 2025 | [Même source](https://www.axa.ch/fr/aproposdaxa/medias/communiques-presse/derniers-communiques-presse/2025/20251008-etude-sur-le-marche-du-travail-pme-2025-ia.html) |
-| 55% des pros romands utilisent l'IA (admin) | Qualinsight, juin 2024 | [Article synthèse Qualinsight](https://qualinsight.ch/actualites/etude-aupres-des-pme-romandes-sur-leurs-usages-de-lia/) |
+| 37% des PME suisses utilisent l’IA | AXA / Sotomo, octobre 2025 | [Même source](https://www.axa.ch/fr/aproposdaxa/medias/communiques-presse/derniers-communiques-presse/2025/20251008-etude-sur-le-marche-du-travail-pme-2025-ia.html) |
+| 55% des pros romands utilisent l’IA (admin) | Qualinsight, juin 2024 | [Article synthèse Qualinsight](https://qualinsight.ch/actualites/etude-aupres-des-pme-romandes-sur-leurs-usages-de-lia/) |
 | Rapport complet Qualinsight | Qualinsight, juin 2024 | [Rapport PDF](https://qualinsight.ch/wp-content/uploads/2024/06/Etude_IASuisseRomande_UsagesFreinsPerspectives_2024_RapportComplet.pdf) |
-| Gain moyen 2,1h/semaine (jusqu'à 4,3h) | Asterès / FAFCEA, mai 2025 | [Étude Asterès](https://asteres.fr/en/etude/lintelligence-artificielle-et-les-chefs-dentreprise-artisanale-un-gain-de-temps-de-deux-heures-par-semaine-pour-les-premiers-utilisateurs/) |
+| Gain moyen 2,1h/semaine (jusqu’à 4,3h) | Asterès / FAFCEA, mai 2025 | [Étude Asterès](https://asteres.fr/en/etude/lintelligence-artificielle-et-les-chefs-dentreprise-artisanale-un-gain-de-temps-de-deux-heures-par-semaine-pour-les-premiers-utilisateurs/) |
 | Synthèse gains de temps IA | France Num, juillet 2025 | [Article France Num](https://www.francenum.gouv.fr/magazine-du-numerique/utiliser-lintelligence-artificielle-fait-gagner-2-heures-par-semaine-aux) |
 | PME suisses et IA (relais) | KMU Admin (Confédération) | [Article kmu.admin.ch](https://www.kmu.admin.ch/kmu/fr/home/actuel/news/2025/ai-progresse-pme-suisses.html) |
 
 ---
 
-**Tu veux automatiser des workflows complets dans ton entreprise ?**
+**Tu veux automatiser des workflows complets dans ton entreprise ?**
 
-Si tu veux connecter tes outils, créer des processus sur-mesure, intégrer l'IA de façon durable, c'est exactement ce que je fais chez Jon Labs : [un accompagnement IA pragmatique](/consultant-ia), du premier cas d'usage au déploiement. Et pour que ton équipe s'approprie ces usages au quotidien, il y a la [formation IA pour ton équipe](/services/formation-ia-equipe).
+Si tu veux connecter tes outils, créer des processus sur-mesure, intégrer l’IA de façon durable, c’est exactement ce que je fais chez Jon Labs : [un accompagnement IA pragmatique](/consultant-ia), du premier cas d’usage au déploiement. Et pour que ton équipe s’approprie ces usages au quotidien, il y a la [formation IA pour ton équipe](/services/formation-ia-equipe).
 
-Pas de l'IA pour le buzz. De l'automatisation pragmatique, adaptée à ton contexte suisse.
+Pas de l’IA pour le buzz. De l’automatisation pragmatique, adaptée à ton contexte suisse.
 
 [Réserver un appel →](https://cal.com/jonathan-vouilloz/appel-de-bienvenue)
 
-Ou découvrir les services :
+Ou découvrir les services :
 
 [Voir les services →](/services)

@@ -22,13 +22,13 @@ faqs:
     answer: "Non. Traiter plusieurs cas d'usage en parallèle dilue l'attention du référent interne et complique le suivi des bugs. Un déploiement séquentiel, un cas d'usage après l'autre, avance plus vite au final qu'un déploiement simultané mal suivi."
 ---
 
-Déployer un **agent IA** prend 8 semaines quand le projet est cadré correctement, pas 6 mois de comité de pilotage. La méthode se découpe en 4 phases de 2 semaines : cadrage, construction, référent interne, généralisation à l'équipe.
+Déployer un **agent IA** prend 8 semaines quand le projet est cadré correctement, pas 6 mois de comité de pilotage. La méthode se découpe en 4 phases de 2 semaines : cadrage, construction, référent interne, généralisation à l’équipe.
 
-Ce découpage n'a rien d'arbitraire. Il vient d'une constante observée sur le terrain, en Suisse romande comme ailleurs : les projets qui traînent sont ceux qui sautent l'étape de cadrage ou qui empilent une gouvernance trop lourde pour une **structure de 1 à 15 personnes**. Ceux qui avancent vite suivent un rythme simple, avec un seul cas d'usage à la fois.
+Ce découpage n’a rien d’arbitraire. Il vient d’une constante observée sur le terrain, en Suisse romande comme ailleurs : les projets qui traînent sont ceux qui sautent l’étape de cadrage ou qui empilent une gouvernance trop lourde pour une **structure de 1 à 15 personnes**. Ceux qui avancent vite suivent un rythme simple, avec un seul cas d’usage à la fois.
 
-Si tu n'as pas encore posé les bases de ta stratégie IA globale, commence par le [guide complet pour mettre l'IA en place dans ton entreprise](/guides/mettre-en-place-ia-entreprise-guide). Cet article-ci est la feuille de route opérationnelle du rollout, une fois qu'un cas d'usage a été choisi.
+Si tu n’as pas encore posé les bases de ta stratégie IA globale, commence par le [guide complet pour mettre l’IA en place dans ton entreprise](/guides/mettre-en-place-ia-entreprise-guide). Cet article-ci est la feuille de route opérationnelle du rollout, une fois qu’un cas d’usage a été choisi.
 
-![Feuille de route de déploiement d'un agent IA en 8 semaines pour une PME](/images/blog/implementer-agent-ia-etapes.webp)
+![Feuille de route de déploiement d’un agent IA en 8 semaines pour une PME](/images/blog/implementer-agent-ia-etapes.webp)
 
 ---
 
@@ -42,15 +42,15 @@ Si tu n'as pas encore posé les bases de ta stratégie IA globale, commence par 
 
 ---
 
-## Semaine 1-2 : cadrer le cas d'usage de ton agent IA avant de choisir un outil
+## Semaine 1-2 : cadrer le cas d’usage de ton agent IA avant de choisir un outil
 
-Les deux premières semaines servent à choisir un seul cas d'usage, pas dix. C'est l'étape que la majorité des projets sautent, et c'est celle qui explique le plus d'échecs plus loin dans le processus. Pour choisir ce cas d'usage, [cartographie d'abord tes processus](/blog/cartographier-processus-avant-automatiser) : chaque flux avec son volume et son risque.
+Les deux premières semaines servent à choisir un seul cas d’usage, pas dix. C’est l’étape que la majorité des projets sautent, et c’est celle qui explique le plus d’échecs plus loin dans le processus. Pour choisir ce cas d’usage, [cartographie d’abord tes processus](/blog/cartographier-processus-avant-automatiser) : chaque flux avec son volume et son risque.
 
-Trois critères permettent de sélectionner le bon cas d'usage à ce stade : le volume (combien de fois la tâche revient par semaine), la répétitivité (est-ce que la tâche suit toujours le même schéma) et le risque (que se passe-t-il si l'agent se trompe). Un bon premier cas d'usage combine un volume élevé, une répétitivité forte et un risque faible, comme le tri d'emails entrants ou la relance de documents manquants.
+Trois critères permettent de sélectionner le bon cas d’usage à ce stade : le volume (combien de fois la tâche revient par semaine), la répétitivité (est-ce que la tâche suit toujours le même schéma) et le risque (que se passe-t-il si l’agent se trompe). Un bon premier cas d’usage combine un volume élevé, une répétitivité forte et un risque faible, comme le tri d’emails entrants ou la relance de documents manquants.
 
-Si tu n'as pas encore cartographié tes processus internes, cette étape amont doit être faite avant de lancer le cadrage : elle évite de choisir un cas d'usage flou ou encore en pleine refonte. Une fois le cas d'usage choisi, l'atelier de cadrage dure généralement 2 à 4 heures et débouche sur un périmètre écrit noir sur blanc : ce que l'agent fait, ce qu'il ne fait pas, et à quel moment il transfère à un humain.
+Si tu n’as pas encore cartographié tes processus internes, cette étape amont doit être faite avant de lancer le cadrage : elle évite de choisir un cas d’usage flou ou encore en pleine refonte. Une fois le cas d’usage choisi, l’atelier de cadrage dure généralement 2 à 4 heures et débouche sur un périmètre écrit noir sur blanc : ce que l’agent fait, ce qu’il ne fait pas, et à quel moment il transfère à un humain.
 
-Ce cadrage initial correspond exactement à la logique d'un projet pilote pensé pour prouver le retour sur investissement en 30 jours : un périmètre restreint, des critères de succès définis avant de démarrer, pas après.
+Ce cadrage initial correspond exactement à la logique d’un projet pilote pensé pour prouver le retour sur investissement en 30 jours : un périmètre restreint, des critères de succès définis avant de démarrer, pas après.
 
 ---
 
@@ -64,13 +64,13 @@ Un point de vigilance revient systématiquement à ce stade : tester l'agent sur
 
 ---
 
-## Semaine 5-6 : le référent IA interne, 10 à 20% de son temps
+## Semaine 5-6 : le référent IA interne, 10 à 20% de son temps
 
-Un **référent IA interne** suffit dans une structure de 1 à 15 personnes, pas un comité de pilotage. Cette personne consacre 10 à 20% de son temps de travail au suivi de l'agent, ce qui représente environ une demi-journée à une journée par semaine.
+Un **référent IA interne** suffit dans une structure de 1 à 15 personnes, pas un comité de pilotage. Cette personne consacre 10 à 20% de son temps de travail au suivi de l’agent, ce qui représente environ une demi-journée à une journée par semaine.
 
-Concrètement, le référent porte plusieurs casquettes à la fois : support de premier niveau pour l'équipe (répondre aux questions du quotidien sur l'agent), remontée des bugs ou des cas mal traités vers le prestataire, et ajustement progressif des prompts ou des règles selon ce qui se passe en usage réel. Rien à voir avec un poste technique à temps plein, c'est une fonction de relais.
+Concrètement, le référent porte plusieurs casquettes à la fois : support de premier niveau pour l’équipe (répondre aux questions du quotidien sur l’agent), remontée des bugs ou des cas mal traités vers le prestataire, et ajustement progressif des prompts ou des règles selon ce qui se passe en usage réel. Rien à voir avec un poste technique à temps plein, c’est une fonction de relais.
 
-Qui impliquer dans ce rôle ? Généralement, la personne qui connaît déjà le mieux le processus concerné par l'agent, pas forcément la plus technique de l'équipe. Un référent qui comprend le métier repère plus vite un cas mal géré qu'un profil technique qui ne connaît pas les subtilités du processus. Cette phase de 2 semaines permet de roder ce fonctionnement avant d'ouvrir l'agent à toute l'équipe.
+Qui impliquer dans ce rôle ? Généralement, la personne qui connaît déjà le mieux le processus concerné par l’agent, pas forcément la plus technique de l’équipe. Un référent qui comprend le métier repère plus vite un cas mal géré qu’un profil technique qui ne connaît pas les subtilités du processus. Cette phase de 2 semaines permet de roder ce fonctionnement avant d’ouvrir l’agent à toute l’équipe.
 
 ---
 
@@ -86,13 +86,13 @@ La mesure des premiers résultats ne doit pas attendre la fin du mois. Un point 
 
 ## Le budget réaliste en CHF pour déployer un agent IA en 8 semaines
 
-Le **budget d'un déploiement d'agent IA** sur 8 semaines démarre à CHF 2'500 pour un agent simple, cadrage compris, et peut monter selon la complexité de l'intégration.
+Le **budget d’un déploiement d’agent IA** sur 8 semaines démarre à CHF 2'500 pour un agent simple, cadrage compris, et peut monter selon la complexité de l’intégration.
 
-Cette fourchette de CHF 2'500 à 4'000 couvre l'atelier de cadrage, le développement de l'agent, les tests avec le groupe pilote et la mise en production. Elle repose sur un **coût horaire suisse chargé de CHF 60 à 120 par heure** selon le prestataire et la région. Pour comparer ce montant au temps réellement gagné par l'équipe, une méthode de calcul du gain de temps généré par l'automatisation permet de vérifier si l'investissement se rentabilise sur les premiers mois d'usage.
+Cette fourchette de CHF 2'500 à 4'000 couvre l’atelier de cadrage, le développement de l’agent, les tests avec le groupe pilote et la mise en production. Elle repose sur un **coût horaire suisse chargé de CHF 60 à 120 par heure** selon le prestataire et la région. Pour comparer ce montant au temps réellement gagné par l’équipe, une méthode de calcul du gain de temps généré par l’automatisation permet de vérifier si l’investissement se rentabilise sur les premiers mois d’usage.
 
 <!-- TODO:image infographic — Répartition du budget en CHF sur les 8 semaines : cadrage, développement, tests, budget récurrent — brief: src/content/blog/.briefs/implementer-agent-ia-etapes.md#image-2 (hors périmètre de /generate-cover, à produire via /generate-images en complément) -->
 
-Ce budget se répartit dans des proportions assez stables d'un projet à l'autre : l'atelier de cadrage pèse 10 à 15% du total, le développement et les tests 60 à 70%, et une marge de sécurité pour les ajustements de la phase pilote occupe les 15 à 20% restants. À cela s'ajoute un budget récurrent une fois l'agent en production, distinct du budget initial de déploiement.
+Ce budget se répartit dans des proportions assez stables d’un projet à l’autre : l’atelier de cadrage pèse 10 à 15% du total, le développement et les tests 60 à 70%, et une marge de sécurité pour les ajustements de la phase pilote occupe les 15 à 20% restants. À cela s’ajoute un budget récurrent une fois l’agent en production, distinct du budget initial de déploiement.
 
 ---
 
@@ -106,23 +106,23 @@ La troisième erreur, la plus sournoise, consiste à déployer l'agent sur des d
 
 ---
 
-## FAQ sur le déploiement d'un agent IA
+## FAQ sur le déploiement d’un agent IA
 
-### Combien de temps prend le déploiement d'un agent IA ?
+### Combien de temps prend le déploiement d’un agent IA ?
 
-Compte 8 semaines pour un rollout complet une fois le cas d'usage validé : 2 semaines de cadrage, 2 semaines de construction et tests, 2 semaines avec le référent interne, puis 2 semaines de généralisation à l'équipe. Ce chiffre suppose qu'un seul cas d'usage est traité à la fois, pas plusieurs en parallèle.
+Compte 8 semaines pour un rollout complet une fois le cas d’usage validé : 2 semaines de cadrage, 2 semaines de construction et tests, 2 semaines avec le référent interne, puis 2 semaines de généralisation à l’équipe. Ce chiffre suppose qu’un seul cas d’usage est traité à la fois, pas plusieurs en parallèle.
 
-### Qui impliquer dans un projet d'agent IA en PME ?
+### Qui impliquer dans un projet d’agent IA en PME ?
 
-Un référent interne consacrant 10 à 20% de son temps, idéalement la personne qui connaît déjà le mieux le processus concerné. Pas besoin d'un comité de pilotage pour une structure de 1 à 15 personnes : ça ralentit le projet sans réduire le risque.
+Un référent interne consacrant 10 à 20% de son temps, idéalement la personne qui connaît déjà le mieux le processus concerné. Pas besoin d’un comité de pilotage pour une structure de 1 à 15 personnes : ça ralentit le projet sans réduire le risque.
 
-### Quel budget prévoir pour déployer un agent IA en 8 semaines ?
+### Quel budget prévoir pour déployer un agent IA en 8 semaines ?
 
-Entre CHF 2'500 et 4'000 pour un agent simple, cadrage inclus, sur la base d'un coût horaire suisse chargé de CHF 60 à 120 par heure. Ce montant couvre le cadrage, le développement, les tests et la mise en production, hors coûts récurrents mensuels.
+Entre CHF 2'500 et 4'000 pour un agent simple, cadrage inclus, sur la base d’un coût horaire suisse chargé de CHF 60 à 120 par heure. Ce montant couvre le cadrage, le développement, les tests et la mise en production, hors coûts récurrents mensuels.
 
-### Faut-il déployer plusieurs cas d'usage en même temps pour gagner du temps ?
+### Faut-il déployer plusieurs cas d’usage en même temps pour gagner du temps ?
 
-Non. Traiter plusieurs cas d'usage en parallèle dilue l'attention du référent interne et complique le suivi des bugs. Un déploiement séquentiel, un cas d'usage après l'autre, avance plus vite au final qu'un déploiement simultané mal suivi.
+Non. Traiter plusieurs cas d’usage en parallèle dilue l’attention du référent interne et complique le suivi des bugs. Un déploiement séquentiel, un cas d’usage après l’autre, avance plus vite au final qu’un déploiement simultané mal suivi.
 
 ---
 
@@ -138,4 +138,4 @@ Si ton entreprise hésite encore entre attendre et se lancer, la feuille de rout
 
 ## Sources et Références
 
-- Méthode terrain Jon Labs, observée sur des déploiements d'agents IA en PME romande (fiduciaire, régie, commerce de détail), aucune source externe utilisée pour cet article.
+- Méthode terrain Jon Labs, observée sur des déploiements d’agents IA en PME romande (fiduciaire, régie, commerce de détail), aucune source externe utilisée pour cet article.

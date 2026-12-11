@@ -25,17 +25,17 @@ faqs:
     answer: "Expo, sans hésiter, pour un premier projet. Tu obtiens le routage, les builds natifs cloud, les notifications, le stockage et la soumission aux stores sans toucher à Xcode ni à Android Studio. La limite historique — impossible d'ajouter du code natif — n'existe plus depuis les development builds. Pour un projet avec des besoins natifs très spécifiques, la question mérite d'être reposée."
 ---
 
-Tout le monde raconte le développement d'une **application mobile**. Presque personne ne raconte les deux jours entre « l'app est finie » et « l'app est téléchargeable ». C'est pourtant là que se perdent les délais.
+Tout le monde raconte le développement d’une **application mobile**. Presque personne ne raconte les deux jours entre « l’app est finie » et « l’app est téléchargeable ». C’est pourtant là que se perdent les délais.
 
-Ce journal raconte une publication réelle, du cadrage à la mise en ligne, sur un projet que j'ai mené de bout en bout en août 2026 : [Nooria](/portfolio/nooria), une app de conversations parent-enfant. Ce qui a marché, ce qui a été rejeté, et ce que je referais autrement.
+Ce journal raconte une publication réelle, du cadrage à la mise en ligne, sur un projet que j’ai mené de bout en bout en août 2026 : [Nooria](/portfolio/nooria), une app de conversations parent-enfant. Ce qui a marché, ce qui a été rejeté, et ce que je referais autrement.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - Le cadrage écrit avant le code est ce qui compresse le plus le délai : trois jours de PRD ont supprimé toutes les décisions à prendre pendant le développement.
-> - Le choix **local-first** — aucune donnée qui quitte l'appareil — supprime d'un coup l'authentification, le backend, les coûts récurrents et l'essentiel des obligations RGPD.
-> - Apple a rejeté le premier build pour trois raisons, dont **aucune ne concernait le code** : une URL en 404, des abonnements absents de la soumission, un questionnaire d'âge mal rempli.
+> - Le cadrage écrit avant le code est ce qui compresse le plus le délai : trois jours de PRD ont supprimé toutes les décisions à prendre pendant le développement.
+> - Le choix **local-first** — aucune donnée qui quitte l’appareil — supprime d’un coup l’authentification, le backend, les coûts récurrents et l’essentiel des obligations RGPD.
+> - Apple a rejeté le premier build pour trois raisons, dont **aucune ne concernait le code** : une URL en 404, des abonnements absents de la soumission, un questionnaire d’âge mal rempli.
 > - La review dure 1 à 3 jours. La préparation de la soumission, elle, prend facilement une semaine sur une première publication.
-> - Deux semaines de bout en bout, c'est un projet solo sans validation client. Sur un projet d'entreprise, compte toujours [3 à 6 mois](/blog/developper-application-mobile-suisse).
+> - Deux semaines de bout en bout, c’est un projet solo sans validation client. Sur un projet d’entreprise, compte toujours [3 à 6 mois](/blog/developper-application-mobile-suisse).
 
 ---
 
@@ -49,19 +49,19 @@ Le contexte compte pour lire les délais annoncés plus bas : c'est un produit d
 
 ## Étape 1 — Trois jours de cadrage écrit
 
-Avant la première ligne de code, un document de spécifications produit. Pas un cahier des charges administratif : un document qui **tranche**.
+Avant la première ligne de code, un document de spécifications produit. Pas un cahier des charges administratif : un document qui **tranche**.
 
-Ce qu'il contenait :
+Ce qu’il contenait :
 
-- **La promesse en une phrase**, testable. Si on ne sait pas la dire, on ne sait pas ce qu'on construit.
-- **La cible, et surtout le hors-cible.** Ici : enfants de 7 à 11 ans. Explicitement exclus : moins de 7 ans, plus de 12 ans, usage scolaire, usage enfant seul. Chaque exclusion a supprimé des dizaines d'heures d'écrans à concevoir.
-- **La boucle d'usage**, écran par écran. Image → situation → question → relances → repère → prolongement facultatif.
-- **Le modèle économique.** Cinq missions gratuites permanentes, un abonnement annuel mis en avant, un hebdomadaire, pas d'essai limité dans le temps.
+- **La promesse en une phrase**, testable. Si on ne sait pas la dire, on ne sait pas ce qu’on construit.
+- **La cible, et surtout le hors-cible.** Ici : enfants de 7 à 11 ans. Explicitement exclus : moins de 7 ans, plus de 12 ans, usage scolaire, usage enfant seul. Chaque exclusion a supprimé des dizaines d’heures d’écrans à concevoir.
+- **La boucle d’usage**, écran par écran. Image → situation → question → relances → repère → prolongement facultatif.
+- **Le modèle économique.** Cinq missions gratuites permanentes, un abonnement annuel mis en avant, un hebdomadaire, pas d’essai limité dans le temps.
 - **Les non-décisions assumées**, marquées comme telles, pour ne pas les redécouvrir en plein développement.
 
-Le gain n'est pas théorique. Pendant le développement, il n'y a plus eu de question ouverte : chaque écran avait déjà sa règle. C'est exactement le point que je détaille dans l'article sur le [cahier des charges d'une application métier](/blog/cahier-des-charges-application-metier) — la phase de cadrage est la seule dont le retour sur investissement est mesurable directement en jours économisés.
+Le gain n’est pas théorique. Pendant le développement, il n’y a plus eu de question ouverte : chaque écran avait déjà sa règle. C’est exactement le point que je détaille dans l’article sur le [cahier des charges d’une application métier](/blog/cahier-des-charges-application-metier) — la phase de cadrage est la seule dont le retour sur investissement est mesurable directement en jours économisés.
 
-**Erreur classique à éviter :** écrire un PRD qui décrit des fonctionnalités. Un bon document décrit des décisions, avec leur raison. Six mois plus tard, on veut savoir *pourquoi* la limite gratuite est à cinq et pas à trois.
+**Erreur classique à éviter :** écrire un PRD qui décrit des fonctionnalités. Un bon document décrit des décisions, avec leur raison. Six mois plus tard, on veut savoir *pourquoi* la limite gratuite est à cinq et pas à trois.
 
 ---
 
@@ -92,18 +92,18 @@ Pour un produit destiné à des enfants, le calcul est vite fait : la meilleure 
 
 ## Étape 3 — Les abonnements, avant la soumission
 
-Les achats intégrés se configurent à **trois endroits différents**, et les trois doivent être cohérents :
+Les achats intégrés se configurent à **trois endroits différents**, et les trois doivent être cohérents :
 
-1. **App Store Connect** — les produits d'abonnement, leur groupe, leurs prix par territoire, leurs localisations, et leur capture d'écran de review.
-2. **Le service de gestion des abonnements** (ici RevenueCat) — un droit d'accès unique, une offre courante, et des packages reliés aux identifiants produits Apple.
-3. **L'application** — l'écran de paywall, la restauration d'achat, et les liens légaux obligatoires.
+1. **App Store Connect** — les produits d’abonnement, leur groupe, leurs prix par territoire, leurs localisations, et leur capture d’écran de review.
+2. **Le service de gestion des abonnements** (ici RevenueCat) — un droit d’accès unique, une offre courante, et des packages reliés aux identifiants produits Apple.
+3. **L’application** — l’écran de paywall, la restauration d’achat, et les liens légaux obligatoires.
 
-Deux pièges, tous les deux coûteux :
+Deux pièges, tous les deux coûteux :
 
-- **Un abonnement configuré n'est pas un abonnement soumis.** Il faut ouvrir chaque produit et cliquer explicitement `Add for Review`, puis l'ajouter à la soumission avec le binaire. Sinon le reviewer voit un paywall vide.
-- **Le paywall doit afficher trois liens** : tes conditions d'utilisation, ta politique de confidentialité, et la licence standard Apple. L'absence de l'un des trois est un motif de rejet à part entière.
+- **Un abonnement configuré n’est pas un abonnement soumis.** Il faut ouvrir chaque produit et cliquer explicitement `Add for Review`, puis l’ajouter à la soumission avec le binaire. Sinon le reviewer voit un paywall vide.
+- **Le paywall doit afficher trois liens** : tes conditions d’utilisation, ta politique de confidentialité, et la licence standard Apple. L’absence de l’un des trois est un motif de rejet à part entière.
 
-Teste toujours sur un appareil réel avec un compte sandbox dédié, et couvrez les quatre parcours : achat, restauration, annulation, erreur réseau.
+Teste toujours sur un appareil réel avec un compte sandbox dédié, et couvrez les quatre parcours : achat, restauration, annulation, erreur réseau.
 
 ---
 
@@ -131,17 +131,17 @@ Au sens d'Apple, ce n'est pas la même chose. Une barrière parentale protège l
 
 ---
 
-## La checklist que j'aurais voulu avoir
+## La checklist que j’aurais voulu avoir
 
-À faire **avant** de cliquer sur `Submit for Review` :
+À faire **avant** de cliquer sur `Submit for Review` :
 
 1. Ouvrir chaque URL de la fiche produit en navigation privée, sur mobile, et vérifier un code 200.
 2. Vérifier que le paywall affiche les trois liens légaux, y compris la licence standard Apple.
-3. Ouvrir chaque abonnement, vérifier sa capture de review, cliquer `Add for Review`, puis l'ajouter à la soumission.
-4. Relire le questionnaire d'âge en se demandant, pour chaque case : *est-ce que le binaire fait littéralement ça ?*
+3. Ouvrir chaque abonnement, vérifier sa capture de review, cliquer `Add for Review`, puis l’ajouter à la soumission.
+4. Relire le questionnaire d’âge en se demandant, pour chaque case : *est-ce que le binaire fait littéralement ça ? *
 5. Vérifier que la déclaration de confidentialité correspond aux SDK réellement présents dans le build soumis, pas à ceux prévus.
 6. Écrire des notes de review qui expliquent comment franchir toute barrière et comment tester les achats.
-7. Prendre les captures d'écran sur le build candidat, jamais sur une maquette avec des prix fictifs.
+7. Prendre les captures d’écran sur le build candidat, jamais sur une maquette avec des prix fictifs.
 
 ---
 
@@ -164,20 +164,20 @@ Sur un projet client, avec une phase de découverte, des validations, un backend
 
 ## Ce que je referais autrement
 
-**Préparer la soumission en parallèle du développement, pas après.** Les pages légales, les URL, les captures, les questionnaires : tout ça pouvait être fait pendant que le code avançait. Le faire à la fin a coûté un cycle de review complet.
+**Préparer la soumission en parallèle du développement, pas après.** Les pages légales, les URL, les captures, les questionnaires : tout ça pouvait être fait pendant que le code avançait. Le faire à la fin a coûté un cycle de review complet.
 
-**Tester les achats avant de finir les écrans.** Le parcours d'abonnement touche à trois systèmes qui ne sont pas les vôtres. C'est la partie la plus imprévisible du projet, donc celle qu'il faut attaquer en premier.
+**Tester les achats avant de finir les écrans.** Le parcours d’abonnement touche à trois systèmes qui ne sont pas les vôtres. C’est la partie la plus imprévisible du projet, donc celle qu’il faut attaquer en premier.
 
-**Documenter les décisions au fil de l'eau.** Un journal daté, une ligne par arbitrage, avec la raison. C'est ce qui a permis de reprendre le projet après quelques jours sans rien redécouvrir.
+**Documenter les décisions au fil de l’eau.** Un journal daté, une ligne par arbitrage, avec la raison. C’est ce qui a permis de reprendre le projet après quelques jours sans rien redécouvrir.
 
-Ce que je ne changerais pas : le local-first, et le PRD écrit avant le code. Ce sont les deux décisions qui ont fait le calendrier.
+Ce que je ne changerais pas : le local-first, et le PRD écrit avant le code. Ce sont les deux décisions qui ont fait le calendrier.
 
 ---
 
 ## Pour aller plus loin
 
-L'étude de cas complète — décisions produit, stack, captures, ce qui a été publié et ce qui reste en réserve — est ici : [Nooria, l'étude de cas](/portfolio/nooria).
+L’étude de cas complète — décisions produit, stack, captures, ce qui a été publié et ce qui reste en réserve — est ici : [Nooria, l’étude de cas](/portfolio/nooria).
 
-Si tu as un projet mobile en tête et que la question est « est-ce qu'une app est vraiment la bonne réponse », commence par [le guide PME avant de commander une app](/blog/developper-application-mobile-suisse). Si la décision est déjà prise, la page [développement d'application mobile](/services/developpement-application-mobile) dit ce que je fais et à quelles conditions.
+Si tu as un projet mobile en tête et que la question est « est-ce qu’une app est vraiment la bonne réponse », commence par [le guide PME avant de commander une app](/blog/developper-application-mobile-suisse). Si la décision est déjà prise, la page [développement d’application mobile](/services/developpement-application-mobile) dit ce que je fais et à quelles conditions.
 
-Une question sur un projet précis ? [Écris-moi](/contact), je réponds.
+Une question sur un projet précis ? [Écris-moi](/contact), je réponds.

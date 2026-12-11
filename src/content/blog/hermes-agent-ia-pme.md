@@ -23,11 +23,11 @@ faqs:
     answer: "Nous Research est une startup américaine spécialisée dans les modèles de langage open source. Connue pour sa série de modèles Hermes LLM, des fine-tunes de haute qualité reconnus dans la communauté open source. La société a levé 65 millions USD et développe Hermes Agent sous licence MIT depuis février 2026."
 ---
 
-En février 2026, **Nous Research** a lancé **Hermes Agent**. En moins de trois mois, l'outil a atteint **61 000 étoiles sur GitHub**. Pour mettre ça en perspective : Make, l'outil de workflow préféré de milliers de PME, a mis dix ans pour atteindre ce niveau de notoriété dans la communauté tech.
+En février 2026, **Nous Research** a lancé **Hermes Agent**. En moins de trois mois, l’outil a atteint **61 000 étoiles sur GitHub**. Pour mettre ça en perspective : Make, l’outil de workflow préféré de milliers de PME, a mis dix ans pour atteindre ce niveau de notoriété dans la communauté tech.
 
 La majorité des articles sur Hermes Agent sont en anglais. Écrits par des développeurs, pour des développeurs, avec des commandes CLI, des configurations Docker, des architectures multi-agents. Utile si tu codes. Inutile si tu diriges une fiduciaire à Lausanne ou une agence de communication à Genève.
 
-Ce guide est différent. Il est écrit pour quelqu'un qui a entendu parler d'Hermes Agent sur LinkedIn ou dans une newsletter tech, qui se demande si c'est quelque chose qu'il peut utiliser, ou juste un gadget pour geeks. Tu trouveras ici ce que c'est (sans jargon), qui l'a créé, les cas d'usage concrets pour une [PME en Suisse romande](/blog/automatisation-pme-suisse-guide-complet), ce que ça coûte vraiment en CHF, et une comparaison directe avec OpenClaw.
+Ce guide est différent. Il est écrit pour quelqu’un qui a entendu parler d’Hermes Agent sur LinkedIn ou dans une newsletter tech, qui se demande si c’est quelque chose qu’il peut utiliser, ou juste un gadget pour geeks. Tu trouveras ici ce que c’est (sans jargon), qui l’a créé, les cas d’usage concrets pour une [PME en Suisse romande](/blog/automatisation-pme-suisse-guide-complet), ce que ça coûte vraiment en CHF, et une comparaison directe avec OpenClaw.
 
 Pas de hype. Pas de RP. Un regard terrain honnête.
 
@@ -43,23 +43,23 @@ Pas de hype. Pas de RP. Un regard terrain honnête.
 
 ---
 
-## Hermes Agent, c'est quoi : sans le jargon technique
+## Hermes Agent, c’est quoi : sans le jargon technique
 
 **Hermes Agent** est un assistant IA qui ne disparaît pas entre deux conversations.
 
-Là où ChatGPT ou Claude oublient tout à chaque nouvelle session, Hermes Agent mémorise tes préférences de travail, tes projets en cours, les tâches qu'il a déjà effectuées, les contacts avec lesquels tu travailles. C'est la **mémoire persistante**, une des différences fondamentales avec les assistants IA classiques.
+Là où ChatGPT ou Claude oublient tout à chaque nouvelle session, Hermes Agent mémorise tes préférences de travail, tes projets en cours, les tâches qu’il a déjà effectuées, les contacts avec lesquels tu travailles. C’est la **mémoire persistante**, une des différences fondamentales avec les assistants IA classiques.
 
-Mais la mémoire n'est qu'une partie. Ce qui distingue vraiment un **agent IA autonome** comme Hermes, c'est sa capacité à exécuter des tâches multi-étapes sans que tu aies besoin de tout décrire étape par étape. Tu lui donnes un objectif ("prépare un résumé hebdomadaire de l'activité de mes cinq principaux concurrents") et il décompose lui-même les étapes : chercher des informations, filtrer ce qui est pertinent, rédiger le résumé, t'envoyer le résultat.
+Mais la mémoire n’est qu’une partie. Ce qui distingue vraiment un **agent IA autonome** comme Hermes, c’est sa capacité à exécuter des tâches multi-étapes sans que tu aies besoin de tout décrire étape par étape. Tu lui donnes un objectif (« prépare un résumé hebdomadaire de l’activité de mes cinq principaux concurrents ») et il décompose lui-même les étapes : chercher des informations, filtrer ce qui est pertinent, rédiger le résumé, t’envoyer le résultat.
 
-La métaphore utile pour un dirigeant : imagine un collaborateur qui ne prend jamais de vacances, n'oublie rien de ce que tu lui as dit depuis six mois, et peut déléguer lui-même à des sous-agents pour les tâches complexes.
+La métaphore utile pour un dirigeant : imagine un collaborateur qui ne prend jamais de vacances, n’oublie rien de ce que tu lui as dit depuis six mois, et peut déléguer lui-même à des sous-agents pour les tâches complexes.
 
-Quelques différences concrètes avec ce que tu utilises peut-être déjà :
+Quelques différences concrètes avec ce que tu utilises peut-être déjà :
 
-- Versus ChatGPT ou Claude : mémoire persistante, capacité d'action (pas seulement de réponse), architecture qui peut déléguer.
-- Versus Make ou n8n : Hermes Agent décide lui-même des étapes à suivre pour atteindre un objectif. Tu lui donnes une cible, pas une recette. Pour comprendre en détail [la différence entre un workflow et un agent IA autonome](/blog/workflows-vs-agents-ia-pme), consulte ce guide dédié.
-- Versus un assistant IA classique : il peut appeler des outils externes, modifier des fichiers, envoyer des emails, avec tes autorisations. Pour qu'il lise et utilise le web, il lui faut un outil dédié : j'en compare onze dans mon [comparatif des navigateurs pour agents IA](/blog/comparatif-browser-agents-ia).
+- Versus ChatGPT ou Claude : mémoire persistante, capacité d’action (pas seulement de réponse), architecture qui peut déléguer.
+- Versus Make ou n8n : Hermes Agent décide lui-même des étapes à suivre pour atteindre un objectif. Tu lui donnes une cible, pas une recette. Pour comprendre en détail [la différence entre un workflow et un agent IA autonome](/blog/workflows-vs-agents-ia-pme), consulte ce guide dédié.
+- Versus un assistant IA classique : il peut appeler des outils externes, modifier des fichiers, envoyer des emails, avec tes autorisations. Pour qu’il lise et utilise le web, il lui faut un outil dédié : j’en compare onze dans mon [comparatif des navigateurs pour agents IA](/blog/comparatif-browser-agents-ia).
 
-Ce n'est pas de la magie. C'est une architecture logicielle qui combine mémoire, raisonnement et accès à des outils. Mais pour un dirigeant de PME non-technique, l'effet pratique est réel : des tâches récurrentes qui tournent sans que tu y penses.
+Ce n’est pas de la magie. C’est une architecture logicielle qui combine mémoire, raisonnement et accès à des outils. Mais pour un dirigeant de PME non-technique, l’effet pratique est réel : des tâches récurrentes qui tournent sans que tu y penses.
 
 ---
 
@@ -82,45 +82,45 @@ L'équipe a des antécédents techniques solides, le financement est conséquent
 
 ---
 
-## Ce que Hermes Agent peut faire pour une PME : cas d'usage concrets
+## Ce que Hermes Agent peut faire pour une PME : cas d’usage concrets
 
-Hermes Agent ne fait pas tout mieux que tous les autres outils. Voici les cas d'usage où il apporte une vraie valeur pour une **PME de 5 à 15 personnes**, avec une évaluation honnête de ce qui marche et ce qui demande encore du recul. Pour des exemples qui dépassent Hermes, j'ai rassemblé [10 cas d'usage d'agent IA en entreprise](/blog/agent-ia-entreprise-cas-usage), secteur par secteur.
+Hermes Agent ne fait pas tout mieux que tous les autres outils. Voici les cas d’usage où il apporte une vraie valeur pour une **PME de 5 à 15 personnes**, avec une évaluation honnête de ce qui marche et ce qui demande encore du recul. Pour des exemples qui dépassent Hermes, j’ai rassemblé [10 cas d’usage d’agent IA en entreprise](/blog/agent-ia-entreprise-cas-usage), secteur par secteur.
 
 ### Veille concurrentielle continue
 
-Tu lui demandes de surveiller l'activité en ligne de cinq concurrents (nouvelles publications, actualités, changements tarifaires visibles) et de t'envoyer un résumé chaque semaine.
+Tu lui demandes de surveiller l’activité en ligne de cinq concurrents (nouvelles publications, actualités, changements tarifaires visibles) et de t’envoyer un résumé chaque semaine.
 
 Hermes Agent cherche les informations, filtre ce qui est pertinent selon tes critères, rédige le résumé.
 
-Gain attendu : 2 à 3 heures par semaine économisées sur la veille manuelle.
+Gain attendu : 2 à 3 heures par semaine économisées sur la veille manuelle.
 
-Limite réaliste : ça fonctionne bien pour la veille factuelle (nouvelles, publications). Moins efficace pour les analyses qui demandent un jugement contextuel fin. Il peut rater la nuance d'un changement de positionnement stratégique.
+Limite réaliste : ça fonctionne bien pour la veille factuelle (nouvelles, publications). Moins efficace pour les analyses qui demandent un jugement contextuel fin. Il peut rater la nuance d’un changement de positionnement stratégique.
 
 ### Rédaction de propositions commerciales
 
 Tu fournis le contexte du prospect (secteur, taille, problème exprimé) et tes offres de service. Hermes Agent structure une proposition commerciale avec les sections habituelles.
 
-Gain attendu : un premier draft en dix minutes au lieu d'une heure.
+Gain attendu : un premier draft en dix minutes au lieu d’une heure.
 
-Limite réaliste : le draft demande toujours une relecture humaine. Le ton relationnel, les ajustements de prix, la sensibilité sur certains points, c'est toi qui portes ces éléments, pas l'agent.
+Limite réaliste : le draft demande toujours une relecture humaine. Le ton relationnel, les ajustements de prix, la sensibilité sur certains points, c’est toi qui portes ces éléments, pas l’agent.
 
 ### Réponses aux emails entrants complexes
 
-Il lit les emails de ta boîte de réception, identifie les priorités, rédige des réponses contextualisées en tenant compte de l'historique mémorisé.
+Il lit les emails de ta boîte de réception, identifie les priorités, rédige des réponses contextualisées en tenant compte de l’historique mémorisé.
 
-Gain attendu : 1 à 2 heures par jour économisées sur le tri et la rédaction d'emails.
+Gain attendu : 1 à 2 heures par jour économisées sur le tri et la rédaction d’emails.
 
-Limite réaliste : les emails à fort enjeu (contrats, conflits, négociations) nécessitent toujours une validation humaine avant envoi. Ne jamais laisser l'agent envoyer sans relecture sur ce type de correspondance.
+Limite réaliste : les emails à fort enjeu (contrats, conflits, négociations) nécessitent toujours une validation humaine avant envoi. Ne jamais laisser l’agent envoyer sans relecture sur ce type de correspondance.
 
 ### Suivi autonome des relances clients
 
-Il suit l'état de tes devis ouverts, génère des relances personnalisées selon le contexte (date de l'offre, historique client, montant), les prépare pour ton approbation avant envoi.
+Il suit l’état de tes devis ouverts, génère des relances personnalisées selon le contexte (date de l’offre, historique client, montant), les prépare pour ton approbation avant envoi.
 
-Gain attendu : zéro devis oublié, relances cohérentes avec le contexte relationnel.
+Gain attendu : zéro devis oublié, relances cohérentes avec le contexte relationnel.
 
-C'est là où Hermes Agent dépasse clairement un workflow classique. Une relance personnalisée qui tient compte du contexte ("tu m'avais dit que le budget serait validé fin mars") nécessite du raisonnement, pas seulement de l'automatisation séquentielle. Make ne fait pas ça.
+C’est là où Hermes Agent dépasse clairement un workflow classique. Une relance personnalisée qui tient compte du contexte (« tu m’avais dit que le budget serait validé fin mars ») nécessite du raisonnement, pas seulement de l’automatisation séquentielle. Make ne fait pas ça.
 
-Ces cas d'usage sont émergents. Hermes Agent est un outil récent, et certains workflows peuvent nécessiter une configuration initiale technique. Sans prestataire ou développeur interne, la mise en place n'est pas triviale.
+Ces cas d’usage sont émergents. Hermes Agent est un outil récent, et certains workflows peuvent nécessiter une configuration initiale technique. Sans prestataire ou développeur interne, la mise en place n’est pas triviale.
 
 ---
 
@@ -150,7 +150,7 @@ Recommandation directe : si tu n'as pas de développeur en interne et que tu veu
 
 ---
 
-## Hermes Agent vs OpenClaw : la comparaison honnête
+## Hermes Agent vs OpenClaw : la comparaison honnête
 
 Deux **agents IA open source avec accès multicanal natif**. Deux profils différents.
 
@@ -163,14 +163,14 @@ Deux **agents IA open source avec accès multicanal natif**. Deux profils diffé
 | Hébergement | Serveur ou VPS requis | Tourne en local sur ta machine |
 | Accès mobile | API ou interface web | WhatsApp, Telegram, macOS natif |
 | Architecture | Multi-agents, mémoire persistante, LLM configurable | Mémoire persistante, intégrations OS natif, multichannel |
-| Point fort | Agents spécialisés, **workflows d'entreprise multi-agents**, architecture extensible | Expérience utilisateur, accessibilité mobile, intégrations natives |
-| Point faible | Setup plus technique, outil récent | Plus orienté usage individuel que workflow d'entreprise |
+| Point fort | Agents spécialisés, **workflows d’entreprise multi-agents**, architecture extensible | Expérience utilisateur, accessibilité mobile, intégrations natives |
+| Point faible | Setup plus technique, outil récent | Plus orienté usage individuel que workflow d’entreprise |
 
-Recommandation par profil :
+Recommandation par profil :
 
-- PME avec prestataire tech ou développeur interne : Hermes Agent pour les tâches multi-agents complexes, les projets d'équipe, les workflows opérationnels côté entreprise.
-- Dirigeant solo ou TPE qui veut un **assistant personnel** : OpenClaw pour l'accessibilité mobile immédiate et l'expérience utilisateur plus fluide.
-- Les deux outils sont complémentaires : Hermes pour les workflows opérationnels côté organisation, OpenClaw pour les tâches quotidiennes de direction.
+- PME avec prestataire tech ou développeur interne : Hermes Agent pour les tâches multi-agents complexes, les projets d’équipe, les workflows opérationnels côté entreprise.
+- Dirigeant solo ou TPE qui veut un **assistant personnel** : OpenClaw pour l’accessibilité mobile immédiate et l’expérience utilisateur plus fluide.
+- Les deux outils sont complémentaires : Hermes pour les workflows opérationnels côté organisation, OpenClaw pour les tâches quotidiennes de direction.
 
 Pour aller plus loin sur le second outil, consulte le [guide complet sur OpenClaw](/blog/openclaw-pme-suisse).
 
@@ -190,19 +190,19 @@ La confiance dans les actions autonomes. Un agent qui "décide seul" peut prendr
 
 ## FAQ sur Hermes Agent
 
-### Comment installer Hermes Agent ?
+### Comment installer Hermes Agent ?
 
-Hermes Agent nécessite un serveur ou un **VPS cloud, environ CHF 7 à 20/mois** (voir [quel VPS choisir pour Hermes Agent](/blog/meilleurs-vps-hermes-agent-suisse)). L'installation se fait en ligne de commande depuis le dépôt GitHub officiel de Nous Research. Pour une PME non-technique, ne pas le faire seul : prévoir 4 à 12 heures de prestataire technique pour une mise en place stable et sécurisée.
+Hermes Agent nécessite un serveur ou un **VPS cloud, environ CHF 7 à 20/mois** (voir [quel VPS choisir pour Hermes Agent](/blog/meilleurs-vps-hermes-agent-suisse)). L’installation se fait en ligne de commande depuis le dépôt GitHub officiel de Nous Research. Pour une PME non-technique, ne pas le faire seul : prévoir 4 à 12 heures de prestataire technique pour une mise en place stable et sécurisée.
 
-### Quelle différence entre Hermes Agent et OpenClaw ?
+### Quelle différence entre Hermes Agent et OpenClaw ?
 
-Hermes Agent est conçu pour des workflows d'équipe multi-agents, hébergé sur serveur, plus puissant pour les processus d'entreprise. OpenClaw tourne en local sur ta machine, s'intègre à WhatsApp et Telegram, et convient mieux à un usage individuel quotidien. Les deux ont la mémoire persistante. Le choix dépend de ton profil : PME avec prestataire, prendre Hermes Agent. Dirigeant solo, prendre OpenClaw. Les deux peuvent être utilisés de façon complémentaire.
+Hermes Agent est conçu pour des workflows d’équipe multi-agents, hébergé sur serveur, plus puissant pour les processus d’entreprise. OpenClaw tourne en local sur ta machine, s’intègre à WhatsApp et Telegram, et convient mieux à un usage individuel quotidien. Les deux ont la mémoire persistante. Le choix dépend de ton profil : PME avec prestataire, prendre Hermes Agent. Dirigeant solo, prendre OpenClaw. Les deux peuvent être utilisés de façon complémentaire.
 
-### Hermes Agent est-il vraiment gratuit ?
+### Hermes Agent est-il vraiment gratuit ?
 
-Le code est gratuit (MIT License). Les coûts réels sont l'hébergement (CHF 5 à 15/mois), l'API LLM comme OpenAI ou Anthropic (CHF 10 à 50/mois selon l'usage), et la mise en place par un prestataire (dès CHF 1'500 pour un agent sur une tâche précise). Budget total réaliste première année : CHF 1'700 à 2'300 avec prestataire.
+Le code est gratuit (MIT License). Les coûts réels sont l’hébergement (CHF 5 à 15/mois), l’API LLM comme OpenAI ou Anthropic (CHF 10 à 50/mois selon l’usage), et la mise en place par un prestataire (dès CHF 1'500 pour un agent sur une tâche précise). Budget total réaliste première année : CHF 1'700 à 2'300 avec prestataire.
 
-### Nous Research, c'est quoi ?
+### Nous Research, c’est quoi ?
 
 Nous Research est une startup américaine spécialisée dans les modèles de langage open source. Connue pour sa série de modèles Hermes LLM, des fine-tunes de haute qualité reconnus dans la communauté open source. La société a levé 65 millions USD et développe Hermes Agent sous licence MIT depuis février 2026.
 
@@ -222,7 +222,7 @@ Tu préfères ne pas le déployer toi-même ? Je conçois et j'installe des [age
 
 ## Sources et Références
 
-- Hermes Agent officiel : https://hermes-agent.nousresearch.com
-- GitHub Nous Research : https://github.com/NousResearch/hermes-agent
-- Hermes Agent, guide complet 2026 : https://virtualuncle.com/hermes-agent-complete-guide-2026/
-- The New Stack, OpenClaw vs Hermes Agent : https://thenewstack.io/persistent-ai-agents-compared/
+- Hermes Agent officiel : https://hermes-agent.nousresearch.com
+- GitHub Nous Research : https://github.com/NousResearch/hermes-agent
+- Hermes Agent, guide complet 2026 : https://virtualuncle.com/hermes-agent-complete-guide-2026/
+- The New Stack, OpenClaw vs Hermes Agent : https://thenewstack.io/persistent-ai-agents-compared/

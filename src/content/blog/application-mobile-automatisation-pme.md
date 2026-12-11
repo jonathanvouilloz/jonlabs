@@ -26,18 +26,18 @@ faqs:
     answer: "Dès la première réunion de cadrage, avant même de parler de design ou de fonctionnalités. L'intégration conditionne des choix d'architecture qui sont très coûteux à modifier après. Si ton prestataire soulève la question uniquement en fin de projet, c'est un signal d'alerte."
 ---
 
-J'ai vu des PME investir 8 000 CHF dans une app mobile, puis la regarder se vider de ses utilisateurs six mois après le lancement. La raison est quasi-systématique : **l'app est un îlot**. Les données ne sortent pas vers le CRM. Les commandes ne déclenchent pas de notification Slack. Les rapports ne s'envoient pas automatiquement au comptable.
+J’ai vu des PME investir 8 000 CHF dans une app mobile, puis la regarder se vider de ses utilisateurs six mois après le lancement. La raison est quasi-systématique : **l’app est un îlot**. Les données ne sortent pas vers le CRM. Les commandes ne déclenchent pas de notification Slack. Les rapports ne s’envoient pas automatiquement au comptable.
 
-Les employés gardent leurs anciens outils "en parallèle" et l'app devient redondante. Elle coûte en maintenance, rapporte peu en valeur réelle.
+Les employés gardent leurs anciens outils « en parallèle » et l’app devient redondante. Elle coûte en maintenance, rapporte peu en valeur réelle.
 
-Ce problème est entièrement évitable, à condition d'intégrer l'automatisation dans le projet dès le départ, et pas comme un ajout de dernière minute.
+Ce problème est entièrement évitable, à condition d’intégrer l’automatisation dans le projet dès le départ, et pas comme un ajout de dernière minute.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - Une app mobile isolée perd jusqu'à 70% de sa valeur potentielle si elle ne se connecte pas à tes outils métiers.
-> - L'intégration (CRM, agenda, facturation) représente 30 à 40% du budget d'une app bien faite, c'est un prérequis, pas un luxe.
+> - Une app mobile isolée perd jusqu’à 70% de sa valeur potentielle si elle ne se connecte pas à tes outils métiers.
+> - L’intégration (CRM, agenda, facturation) représente 30 à 40% du budget d’une app bien faite, c’est un prérequis, pas un luxe.
 > - Make, Zapier, n8n et les API custom sont les quatre outils à connaître pour automatiser les flux entre ton app et le reste.
-> - Intégrer dès le début coûte 3 fois moins cher qu'intégrer après-coup.
+> - Intégrer dès le début coûte 3 fois moins cher qu’intégrer après-coup.
 > - Un workflow complet app + automatisation peut réduire le délai de facturation de 3 jours à 4 heures.
 
 ---
@@ -56,25 +56,25 @@ Autre donnée à garder en tête : intégrer dès le départ du projet coûte 3 
 
 ## Les connecteurs les plus utiles pour une PME
 
-**CRM : HubSpot, Pipedrive, Salesforce**
+**CRM : HubSpot, Pipedrive, Salesforce**
 
-L'app génère un lead, un contact ou une opportunité commerciale. Cette information doit apparaître dans le **CRM** sans qu'un employé ait à ouvrir un deuxième onglet. Make, Zapier ou une API directe font l'affaire, le choix dépend du volume et de la complexité de la logique métier.
+L’app génère un lead, un contact ou une opportunité commerciale. Cette information doit apparaître dans le **CRM** sans qu’un employé ait à ouvrir un deuxième onglet. Make, Zapier ou une API directe font l’affaire, le choix dépend du volume et de la complexité de la logique métier.
 
-**Agenda : Google Calendar, Microsoft Outlook**
+**Agenda : Google Calendar, Microsoft Outlook**
 
-Une réservation dans l'app crée automatiquement un rendez-vous dans l'agenda de la bonne personne. Incontournable pour les apps de service (kinés, consultants, entreprises de maintenance). Sans cette intégration, la gestion des plannings redevient manuelle.
+Une réservation dans l’app crée automatiquement un rendez-vous dans l’agenda de la bonne personne. Incontournable pour les apps de service (kinés, consultants, entreprises de maintenance). Sans cette intégration, la gestion des plannings redevient manuelle.
 
-**Facturation : Bexio, AbacusGo, Zoho Invoice**
+**Facturation : Bexio, AbacusGo, Zoho Invoice**
 
-Un rapport de chantier validé depuis l'app déclenche la génération d'un brouillon de facture dans le logiciel de comptabilité. Cette seule intégration, c'est **30 à 45 minutes économisées par intervention**, directement mesurable sur la masse salariale.
+Un rapport de chantier validé depuis l’app déclenche la génération d’un brouillon de facture dans le logiciel de comptabilité. Cette seule intégration, c’est **30 à 45 minutes économisées par intervention**, directement mesurable sur la masse salariale.
 
-**Notifications : Slack, email, SMS**
+**Notifications : Slack, email, SMS**
 
-Un formulaire soumis depuis le terrain notifie le responsable en temps réel. Ça se configure en moins d'une heure avec n'importe quel outil no-code, et l'impact sur la réactivité opérationnelle est immédiat.
+Un formulaire soumis depuis le terrain notifie le responsable en temps réel. Ça se configure en moins d’une heure avec n’importe quel outil no-code, et l’impact sur la réactivité opérationnelle est immédiat.
 
-**Stockage : Google Drive, Dropbox**
+**Stockage : Google Drive, Dropbox**
 
-Les photos terrain et documents signés s'archivent automatiquement au bon endroit, avec les bons noms de fichier. Fini les "tu peux m'envoyer les photos par WhatsApp ?" en fin de journée.
+Les photos terrain et documents signés s’archivent automatiquement au bon endroit, avec les bons noms de fichier. Fini les « tu peux m’envoyer les photos par WhatsApp ? » en fin de journée.
 
 ---
 
@@ -118,22 +118,22 @@ Dans la pratique, 80% des intégrations PME courantes passent par Make ou Zapier
 
 ---
 
-## Workflow concret : PME de nettoyage industriel, 8 équipes terrain
+## Workflow concret : PME de nettoyage industriel, 8 équipes terrain
 
 Un cas concret pour voir ce que ça donne. Une PME de nettoyage industriel avec 8 équipes terrain.
 
-Avant l'intégration : chaque technicien rentrait son rapport sur papier, un assistant le ressaisissait dans le logiciel de facturation, un autre envoyait l'email au client. Délai moyen entre fin d'intervention et envoi de facture : 3 jours.
+Avant l’intégration : chaque technicien rentrait son rapport sur papier, un assistant le ressaisissait dans le logiciel de facturation, un autre envoyait l’email au client. Délai moyen entre fin d’intervention et envoi de facture : 3 jours.
 
-Le flow automatisé :
+Le flow automatisé :
 
-1. Le technicien soumet son rapport d'intervention depuis l'app mobile (offline, synchronisation dès qu'il retrouve du réseau)
+1. Le technicien soumet son rapport d’intervention depuis l’app mobile (offline, synchronisation dès qu’il retrouve du réseau)
 2. Make détecte le nouveau rapport via webhook
 3. **Bexio** génère le brouillon de facture avec les prestations listées depuis le rapport
 4. Google Drive archive les photos avec le nom du client et la date
 5. Email automatique au client avec le rapport PDF en pièce jointe
-6. Slack notifie le responsable : "Intervention terminée, facture prête à envoyer"
+6. Slack notifie le responsable : « Intervention terminée, facture prête à envoyer »
 
-Résultat : zéro saisie manuelle. Délai de facturation passé de 3 jours à **4 heures**. Les techniciens utilisent l'app parce qu'elle remplace réellement quelque chose. Elle fait partie du flux, elle ne s'y ajoute pas.
+Résultat : zéro saisie manuelle. Délai de facturation passé de 3 jours à **4 heures**. Les techniciens utilisent l’app parce qu’elle remplace réellement quelque chose. Elle fait partie du flux, elle ne s’y ajoute pas.
 
 ---
 
@@ -156,7 +156,7 @@ Pour les critères techniques à valider avant de choisir ton prestataire, le [g
 
 ## Les intégrations les plus rentables par secteur
 
-Toutes les intégrations ne valent pas le même investissement. Par secteur, celle qui dégage le retour le plus rapide :
+Toutes les intégrations ne valent pas le même investissement. Par secteur, celle qui dégage le retour le plus rapide :
 
 | Secteur | Intégration prioritaire | Gain direct |
 |---|---|---|
@@ -166,9 +166,9 @@ Toutes les intégrations ne valent pas le même investissement. Par secteur, cel
 | Consultants | App time-tracking → Facture mensuelle auto | Facturation sans saisie manuelle |
 | Associations | App membre → Email de bienvenue + Accès événements | Onboarding fluide sans intervention |
 
-Le [développement d'une application métier sur mesure](/blog/application-metier-pme-sur-mesure) couvre les spécificités de chaque secteur avec des exemples concrets d'architecture.
+Le [développement d’une application métier sur mesure](/blog/application-metier-pme-sur-mesure) couvre les spécificités de chaque secteur avec des exemples concrets d’architecture.
 
-Si tu gères déjà des processus répétitifs hors app (approbations, relances, rapports), la [section dédiée à l'automatisation](/consultant-ia#automatisation) explique comment les structurer avant d'envisager une app.
+Si tu gères déjà des processus répétitifs hors app (approbations, relances, rapports), la [section dédiée à l’automatisation](/consultant-ia#automatisation) explique comment les structurer avant d’envisager une app.
 
 ---
 
@@ -198,11 +198,11 @@ Dès la première réunion de cadrage, avant même de parler de design ou de fon
 
 ## Conclusion
 
-Une app mobile sans intégration, c'est un terminal isolé qui collecte des données mais ne les fait circuler nulle part. Elle répond à un besoin, mais elle ne s'insère pas dans le flux réel de ton entreprise. Adoption faible, retour sur investissement décevant.
+Une app mobile sans intégration, c’est un terminal isolé qui collecte des données mais ne les fait circuler nulle part. Elle répond à un besoin, mais elle ne s’insère pas dans le flux réel de ton entreprise. Adoption faible, retour sur investissement décevant.
 
-Connecter ton app à ton CRM, ton agenda, ta facturation, ce n'est pas une option à envisager après la livraison. C'est 30 à 40% de la valeur réelle de l'investissement, et ça se décide au démarrage du projet.
+Connecter ton app à ton CRM, ton agenda, ta facturation, ce n’est pas une option à envisager après la livraison. C’est 30 à 40% de la valeur réelle de l’investissement, et ça se décide au démarrage du projet.
 
-Si tu développes une app en ce moment, ou si tu en as une qui sous-performe, [je t'accompagne comme consultant IA sur les deux volets](/consultant-ia) : l'app et les automatisations.
+Si tu développes une app en ce moment, ou si tu en as une qui sous-performe, [je t’accompagne comme consultant IA sur les deux volets](/consultant-ia) : l’app et les automatisations.
 
 [**Connecter ton app à tes outils métiers →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=application-mobile-automatisation-pme)
 

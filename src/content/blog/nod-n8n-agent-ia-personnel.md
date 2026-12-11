@@ -161,7 +161,7 @@ Le travail d’équipe ensuite, puisqu’une installation sert une personne et q
 | n8n | Lancer un workflow existant | Le répétable reste dans n8n |
 | Son navigateur | Les sites sans API | Plus lent et plus fragile, à garder pour ce qu’aucun connecteur ne couvre |
 
-Les apps en un clic sont d’une simplicité étonnante. Pour Google Agenda, une page de consentement, j’accepte, et c’est branché. Je préfère ça au navigateur qui clique à ta place sur un site : c’est une solution de repli, à garder pour quand le bon connecteur manque.
+Les apps en un clic sont d’une simplicité étonnante. Pour Google Agenda, une page de consentement, j’accepte, et c’est branché. Je préfère ça au navigateur qui clique à ta place sur un site : c’est une solution de repli, à garder pour quand le bon connecteur manque.
 
 ### Ce que l’auto-hébergement ne couvre pas
 
@@ -195,7 +195,7 @@ Chaque duel mérite son propre article, et ils arrivent. En attendant, pose-toi 
 - **Hermes** convient à qui veut plusieurs profils, ses propres skills et un serveur léger, et accepte d’assembler plus de choses soi-même. [Le guide d’installation](/blog/installer-hermes-agent) montre ce que ça demande.
 - **[OpenBot](/blog/openbot-souverainete-self-hosted)** est plus automatisé et plus fluide sur mobile, avec une licence et un compte éditeur à regarder de près.
 - **[OpenClaw](/blog/openclaw-pme-suisse)**, le projet communautaire d’origine, je ne l’ai pas testé de première main.
-- **[Grok Bot](/blog/grok-bot-pme-suisse)** et **[Claude Duet](/blog/claude-duet-suisse)** jouent dans une autre catégorie : des agents hébergés par leur éditeur aux États-Unis, que tu ne peux pas installer chez toi.
+- **[Grok Bot](/blog/grok-bot-pme-suisse)** et **[Claude Duet](/blog/claude-duet-suisse)** jouent dans une autre catégorie : des agents hébergés par leur éditeur aux États-Unis, que tu ne peux pas installer chez toi.
 
 ## FAQ sur Nod
 

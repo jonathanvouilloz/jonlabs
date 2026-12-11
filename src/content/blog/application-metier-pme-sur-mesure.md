@@ -26,19 +26,19 @@ faqs:
     answer: "Dans les cas présentés : de 5 semaines (restaurant, webapp simple) à 16 semaines (PME industrielle, app complexe offline-first). La durée dépend de la complexité des règles métier, du nombre d'écrans, des intégrations, et du temps de validation des prototypes avec les utilisateurs. Une app simple avec un bon brief peut être opérationnelle en 6–8 semaines."
 ---
 
-Tu gères un process manuel depuis des années. Un tableur ici, des carnets papier là, des photos sur WhatsApp, des rapports Word le soir. Ça tourne, mais ça coûte du temps, et le temps c'est de l'argent.
+Tu gères un process manuel depuis des années. Un tableur ici, des carnets papier là, des photos sur WhatsApp, des rapports Word le soir. Ça tourne, mais ça coûte du temps, et le temps c’est de l’argent.
 
-La question que posent beaucoup de dirigeants de PME romandes : est-ce qu'une **application métier sur mesure** vaut vraiment l'investissement, ou est-ce qu'on s'en sort mieux avec un SaaS ?
+La question que posent beaucoup de dirigeants de PME romandes : est-ce qu’une **application métier sur mesure** vaut vraiment l’investissement, ou est-ce qu’on s’en sort mieux avec un SaaS ?
 
-La réponse courte : ça dépend de tes process. La réponse longue : voici 5 cas réels de PME romandes avec les chiffres.
+La réponse courte : ça dépend de tes process. La réponse longue : voici 5 cas réels de PME romandes avec les chiffres.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
 > - Une **application métier sur mesure pour PME** est souvent rentabilisée en 6 à 24 mois selon le cas.
-> - Un SaaS générique à 300–800 CHF/mois représente 10 000–30 000 CHF sur 3 ans, sans s'adapter à tes process.
-> - Les 5 cas couvrent : électricien, salon de coiffure, association, PME industrielle, restaurant.
-> - Le seuil de décision clé : si le délai de retour est inférieur à 24 mois, l'app vaut l'investissement.
-> - L'ownership total (pas de frais récurrents, pas de dépendance à un éditeur) change la donne sur 3–5 ans.
+> - Un SaaS générique à 300–800 CHF/mois représente 10 000–30 000 CHF sur 3 ans, sans s’adapter à tes process.
+> - Les 5 cas couvrent : électricien, salon de coiffure, association, PME industrielle, restaurant.
+> - Le seuil de décision clé : si le délai de retour est inférieur à 24 mois, l’app vaut l’investissement.
+> - L’ownership total (pas de frais récurrents, pas de dépendance à un éditeur) change la donne sur 3–5 ans.
 
 ---
 
@@ -61,20 +61,20 @@ Mais si ton process est stable et représente un goulot d'étranglement mesurabl
 
 ---
 
-## Cas 1 : Électricien à Lausanne, app de suivi chantier
+## Cas 1 : Électricien à Lausanne, app de suivi chantier
 
-**Problème résolu :** 2 à 3 heures de saisie administrative par technicien et par jour, avec des rapports Word rédigés le soir et des factures émises 48 heures après l'intervention.
+**Problème résolu :** 2 à 3 heures de saisie administrative par technicien et par jour, avec des rapports Word rédigés le soir et des factures émises 48 heures après l’intervention.
 
-Une PME de 4 électriciens basée dans la région lausannoise travaillait comme ça depuis des années : carnets papier sur chantier, photos envoyées par WhatsApp au bureau, rapport Word le soir, facturation le lendemain ou le surlendemain. Le délai de facturation fragilisait la trésorerie, les erreurs de saisie créaient des litiges, et les techniciens perdaient 2 à 3 heures par jour en administratif.
+Une PME de 4 électriciens basée dans la région lausannoise travaillait comme ça depuis des années : carnets papier sur chantier, photos envoyées par WhatsApp au bureau, rapport Word le soir, facturation le lendemain ou le surlendemain. Le délai de facturation fragilisait la trésorerie, les erreurs de saisie créaient des litiges, et les techniciens perdaient 2 à 3 heures par jour en administratif.
 
-**Solution développée :** une application mobile Flutter fonctionnant **en mode offline-first**. Les techniciens remplissent 5 champs sur le chantier (nature de l'intervention, matériel posé, temps passé, observations), prennent des photos géolocalisées, et l'ensemble se synchronise automatiquement dès le retour au dépôt. Le rapport PDF et le bon de travail sont générés sans manipulation supplémentaire.
+**Solution développée :** une application mobile Flutter fonctionnant **en mode offline-first**. Les techniciens remplissent 5 champs sur le chantier (nature de l’intervention, matériel posé, temps passé, observations), prennent des photos géolocalisées, et l’ensemble se synchronise automatiquement dès le retour au dépôt. Le rapport PDF et le bon de travail sont générés sans manipulation supplémentaire.
 
-**Coût de développement :** 14 000 CHF (10 semaines, développeur freelance)
+**Coût de développement :** 14 000 CHF (10 semaines, développeur freelance)
 
-**ROI calculé :**
-- 2 h économisées/technicien/semaine × 4 techniciens × 50 semaines × 70 CHF/h
-- **= 28 000 CHF économisés par an**
-- Délai de retour sur investissement : **6 mois**
+**ROI calculé :**
+- 2 h économisées/technicien/semaine × 4 techniciens × 50 semaines × 70 CHF/h
+- **= 28 000 CHF économisés par an**
+- Délai de retour sur investissement : **6 mois**
 
 ---
 
@@ -95,23 +95,23 @@ Un salon avec 5 postes à Genève utilisait Planity pour les réservations. Le p
 
 ---
 
-## Cas 3 : Association sportive dans le canton de Vaud, gestion membres mobile
+## Cas 3 : Association sportive dans le canton de Vaud, gestion membres mobile
 
-**Problème résolu :** 6 heures de secrétariat bénévole par semaine, taux de renouvellement faible, engagement des membres impossible à mesurer.
+**Problème résolu :** 6 heures de secrétariat bénévole par semaine, taux de renouvellement faible, engagement des membres impossible à mesurer.
 
-Une association sportive de 380 membres dans le canton de Vaud gérait tout via Excel et emails. Les renouvellements d'adhésion se faisaient manuellement : envoi d'un email, attente de virement, mise à jour du tableur. Les membres oubliaient de renouveler. Le suivi des présences aux entraînements était inexistant, ce qui rendait toute communication segmentée impossible (adultes vs juniors, actifs vs passifs).
+Une association sportive de 380 membres dans le canton de Vaud gérait tout via Excel et emails. Les renouvellements d’adhésion se faisaient manuellement : envoi d’un email, attente de virement, mise à jour du tableur. Les membres oubliaient de renouveler. Le suivi des présences aux entraînements était inexistant, ce qui rendait toute communication segmentée impossible (adultes vs juniors, actifs vs passifs).
 
-**Solution développée :** une **app membre (PWA)** accessible depuis le téléphone sans installation. Chaque membre dispose d'une carte membre digitale, peut renouveler son adhésion en ligne, et s'enregistre aux séances via QR code. Le système envoie des newsletters segmentées selon la section (adultes, juniors, encadrants).
+**Solution développée :** une **app membre (PWA)** accessible depuis le téléphone sans installation. Chaque membre dispose d’une carte membre digitale, peut renouveler son adhésion en ligne, et s’enregistre aux séances via QR code. Le système envoie des newsletters segmentées selon la section (adultes, juniors, encadrants).
 
-**Coût de développement :** 7 500 CHF (6 semaines)
+**Coût de développement :** 7 500 CHF (6 semaines)
 
-**ROI calculé :**
-- Réduction du temps de secrétariat : 6 h/semaine → 1,5 h/semaine
-- Taux de renouvellement amélioré de +12 %
-- **Cotisations récupérées estimées : 3 800 CHF/an**
-- Délai de retour sur investissement : **24 mois**
+**ROI calculé :**
+- Réduction du temps de secrétariat : 6 h/semaine → 1,5 h/semaine
+- Taux de renouvellement amélioré de +12%
+- **Cotisations récupérées estimées : 3 800 CHF/an**
+- Délai de retour sur investissement : **24 mois**
 
-Ce cas a le ROI le plus long des cinq. Il reste justifié parce que le bénévolat libéré a une valeur réelle : 4,5 h/semaine × 45 CHF/h (valeur bénévolat selon les standards SSO) × 50 semaines = 10 125 CHF/an si on valorise le temps bénévole.
+Ce cas a le ROI le plus long des cinq. Il reste justifié parce que le bénévolat libéré a une valeur réelle : 4,5 h/semaine × 45 CHF/h (valeur bénévolat selon les standards SSO) × 50 semaines = 10 125 CHF/an si on valorise le temps bénévole.
 
 ---
 
@@ -135,23 +135,23 @@ Dans une PME à forte densité de techniciens, chaque heure gagnée par personne
 
 ---
 
-## Cas 5 : Restaurant à Genève, commande interne salle/cuisine
+## Cas 5 : Restaurant à Genève, commande interne salle/cuisine
 
-**Problème résolu :** 3 à 4 erreurs de commande par service, 15 minutes de délai supplémentaire sur les plats, tables tournantes réduites.
+**Problème résolu :** 3 à 4 erreurs de commande par service, 15 minutes de délai supplémentaire sur les plats, tables tournantes réduites.
 
-Un restaurant de 80 couverts à Genève fonctionnait avec des bons de commande papier : le serveur note, va en cuisine, re-note sur l'ardoise. Les erreurs de transmission sont fréquentes. Le délai entre la prise de commande et le début de préparation dépasse parfois 10 minutes. Résultat : le service ralentit, les tables ne tournent pas assez vite, et les clients mécontents laissent des avis en conséquence.
+Un restaurant de 80 couverts à Genève fonctionnait avec des bons de commande papier : le serveur note, va en cuisine, re-note sur l’ardoise. Les erreurs de transmission sont fréquentes. Le délai entre la prise de commande et le début de préparation dépasse parfois 10 minutes. Résultat : le service ralentit, les tables ne tournent pas assez vite, et les clients mécontents laissent des avis en conséquence.
 
-**Solution développée :** une **webapp sur tablette** utilisée en salle. Le serveur saisit la commande directement, elle apparaît en temps réel sur l'écran cuisine et déclenche l'impression du ticket. Pas de double-saisie, pas d'interprétation, timing optimisé. Les modifications (supplément, allergie) sont transmises immédiatement sans aller-retour.
+**Solution développée :** une **webapp sur tablette** utilisée en salle. Le serveur saisit la commande directement, elle apparaît en temps réel sur l’écran cuisine et déclenche l’impression du ticket. Pas de double-saisie, pas d’interprétation, timing optimisé. Les modifications (supplément, allergie) sont transmises immédiatement sans aller-retour.
 
-**Coût de développement :** 8 000 CHF (5 semaines)
+**Coût de développement :** 8 000 CHF (5 semaines)
 
-**ROI calculé :**
-- Erreurs de commande réduites de **90 %**
-- Service accéléré d'environ **8 minutes par table**
-- 1 table supplémentaire par service estimée à 150 CHF = **+4 500 CHF/mois**
-- Délai de retour sur investissement : **2 mois**
+**ROI calculé :**
+- Erreurs de commande réduites de **90%**
+- Service accéléré d’environ **8 minutes par table**
+- 1 table supplémentaire par service estimée à 150 CHF = **+4 500 CHF/mois**
+- Délai de retour sur investissement : **2 mois**
 
-C'est le ROI le plus rapide des cinq cas, parce que l'impact est directement sur le chiffre d'affaires, pas uniquement sur des coûts évités.
+C’est le ROI le plus rapide des cinq cas, parce que l’impact est directement sur le chiffre d’affaires, pas uniquement sur des coûts évités.
 
 ---
 
@@ -177,22 +177,22 @@ Pour aller plus loin sur le budget, l'article sur le [budget d'un MVP d'applicat
 
 ---
 
-## À quel moment contacter un développeur ?
+## À quel moment contacter un développeur ?
 
-Tu es prêt à engager le processus quand tu peux répondre à ces 4 questions :
+Tu es prêt à engager le processus quand tu peux répondre à ces 4 questions :
 
-1. **Quel est le process exact de A à Z ?** Si tu ne peux pas le décrire en 10 étapes, il n'est pas assez formalisé pour être développé.
-2. **Qui utilise l'app ?** Tes employés sur le terrain ? tes clients ? les deux ?
-3. **Que coûte le problème aujourd'hui ?** Temps perdu × coût horaire, CA manqué, erreurs coûteuses.
-4. **Le process est-il stable ?** Si tu le modifies tous les 3 mois, attends la stabilisation.
+1. **Quel est le process exact de A à Z ?** Si tu ne peux pas le décrire en 10 étapes, il n’est pas assez formalisé pour être développé.
+2. **Qui utilise l’app ?** Tes employés sur le terrain ? tes clients ? les deux ?
+3. **Que coûte le problème aujourd’hui ?** Temps perdu × coût horaire, CA manqué, erreurs coûteuses.
+4. **Le process est-il stable ?** Si tu le modifies tous les 3 mois, attends la stabilisation.
 
-Si tu ne sais pas encore si une app ou un outil SaaS est la bonne réponse, le [guide complet sur le développement d'application mobile en Suisse](/blog/developper-application-mobile-suisse) couvre les deux approches avec les critères de choix.
+Si tu ne sais pas encore si une app ou un outil SaaS est la bonne réponse, le [guide complet sur le développement d’application mobile en Suisse](/blog/developper-application-mobile-suisse) couvre les deux approches avec les critères de choix.
 
-Pour les PME qui ont des process manuels répétitifs, il y a souvent un angle complémentaire : [l'automatisation couplée à l'app mobile](/blog/application-mobile-automatisation-pme) permet de réduire encore davantage les interventions humaines sur les tâches à faible valeur.
+Pour les PME qui ont des process manuels répétitifs, il y a souvent un angle complémentaire : [l’automatisation couplée à l’app mobile](/blog/application-mobile-automatisation-pme) permet de réduire encore davantage les interventions humaines sur les tâches à faible valeur.
 
-Si tu veux comprendre comment construire ton projet d'outils sur mesure, la [page sur mes outils sur mesure](/consultant-ia) détaille mon approche et les technologies utilisées.
+Si tu veux comprendre comment construire ton projet d’outils sur mesure, la [page sur mes outils sur mesure](/consultant-ia) détaille mon approche et les technologies utilisées.
 
-Et si ton besoin est une application web pour ton équipe plutôt qu'une app sur les stores, la page [application sur mesure](/services/application-sur-mesure) montre ce que je construis concrètement : espace client, outil de gestion, tableau de bord.
+Et si ton besoin est une application web pour ton équipe plutôt qu’une app sur les stores, la page [application sur mesure](/services/application-sur-mesure) montre ce que je construis concrètement : espace client, outil de gestion, tableau de bord.
 
 ---
 
@@ -222,21 +222,21 @@ Dans les cas présentés : de 5 semaines (restaurant, webapp simple) à 16 semai
 
 ## Conclusion
 
-Les 5 cas couvrent des secteurs très différents : artisanat, services, associatif, industrie, restauration. Mais ils ont un point commun : le process manuel coûtait plus cher que l'app à développer.
+Les 5 cas couvrent des secteurs très différents : artisanat, services, associatif, industrie, restauration. Mais ils ont un point commun : le process manuel coûtait plus cher que l’app à développer.
 
-La formule ROI est simple. Si tu identifies un process qui coûte du temps ou du CA, et que le délai de retour sur investissement est inférieur à 24 mois, l'app sur mesure mérite au moins une estimation sérieuse.
+La formule ROI est simple. Si tu identifies un process qui coûte du temps ou du CA, et que le délai de retour sur investissement est inférieur à 24 mois, l’app sur mesure mérite au moins une estimation sérieuse.
 
-Avant de contacter un prestataire, prépare un [cahier des charges d'application métier](/blog/cahier-des-charges-application-metier) — les 6 blocs qui débloquent un devis en une page.
+Avant de contacter un prestataire, prépare un [cahier des charges d’application métier](/blog/cahier-des-charges-application-metier) — les 6 blocs qui débloquent un devis en une page.
 
-[**Évaluer le ROI d'une app pour ton process →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=application-metier-pme-sur-mesure)
+[**Évaluer le ROI d’une app pour ton process →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=application-metier-pme-sur-mesure)
 
 ---
 
 ## Sources et Références
 
-- Cas d'usage internes : 5 projets PME Suisse romande (Lausanne, Genève, Vaud, Neuchâtel), 2024–2025
-- Fourchettes de coût horaire technicien : données marché CH (70–80 CHF/h selon le secteur)
-- Valeur bénévolat : standards Statistique Suisse / Swiss Volunteering Monitor
+- Cas d’usage internes : 5 projets PME Suisse romande (Lausanne, Genève, Vaud, Neuchâtel), 2024–2025
+- Fourchettes de coût horaire technicien : données marché CH (70–80 CHF/h selon le secteur)
+- Valeur bénévolat : standards Statistique Suisse / Swiss Volunteering Monitor
 - [Développer une application mobile en Suisse, guide complet](/blog/developper-application-mobile-suisse)
 - [Budget MVP application mobile](/blog/budget-mvp-application-mobile)
 - [Outils sur mesure pour PME](/consultant-ia)

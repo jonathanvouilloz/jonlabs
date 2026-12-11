@@ -27,16 +27,16 @@ faqs:
     answer: "Non. L'App Store d'Apple et le Google Play Store sont des plateformes mondiales. Il n'existe pas de store suisse spécifique. Les contraintes réglementaires suisses (nLPD) s'appliquent indépendamment du store de distribution."
 ---
 
-Une application mobile pour une entreprise en Suisse coûte **entre 3 500 et 10 000 CHF** en native iOS + Android, et une app métier simple demande **3 à 5 mois** de développement. Elle se justifie pour les équipes terrain, les outils ouverts plusieurs fois par semaine et les process qui ont besoin du mode offline, de la caméra ou du GPS. Pour le reste, une PWA ou un site responsive fait le travail pour 4 à 8 fois moins cher : c'est le cas de **80 % des PME qui commandent une app**.
+Une application mobile pour une entreprise en Suisse coûte **entre 3 500 et 10 000 CHF** en native iOS + Android, et une app métier simple demande **3 à 5 mois** de développement. Elle se justifie pour les équipes terrain, les outils ouverts plusieurs fois par semaine et les process qui ont besoin du mode offline, de la caméra ou du GPS. Pour le reste, une PWA ou un site responsive fait le travail pour 4 à 8 fois moins cher : c’est le cas de **80% des PME qui commandent une app**.
 
-Les 20 % qui ont un vrai besoin d'app, et qui n'en ont pas, perdent de l'argent chaque semaine. La suite t'aide à savoir dans quel camp tu es avant de signer un devis. Si ton besoin est déjà clair, la page [développement d'application mobile sur mesure](/services/developpement-application-mobile) explique comment je cadre et livre ce type de projet.
+Les 20% qui ont un vrai besoin d’app, et qui n’en ont pas, perdent de l’argent chaque semaine. La suite t’aide à savoir dans quel camp tu es avant de signer un devis. Si ton besoin est déjà clair, la page [développement d’application mobile sur mesure](/services/developpement-application-mobile) explique comment je cadre et livre ce type de projet.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - 80 % des PME n'ont pas besoin d'une app native : un site responsive ou une PWA suffit.
-> - Une app mobile pour une entreprise suisse se justifie si tu coches au moins 2 critères sur 3 : usage fréquent, besoin offline ou accès hardware, ROI > coût sur 2 ans.
-> - Une PWA coûte 4 à 8 fois moins cher qu'une app native pour couvrir 90 % des cas d'usage courants.
-> - Les cas où l'app est indispensable : terrain offline, notifications push critiques, accès caméra/GPS/NFC.
+> - 80% des PME n’ont pas besoin d’une app native : un site responsive ou une PWA suffit.
+> - Une app mobile pour une entreprise suisse se justifie si tu coches au moins 2 critères sur 3 : usage fréquent, besoin offline ou accès hardware, ROI > coût sur 2 ans.
+> - Une PWA coûte 4 à 8 fois moins cher qu’une app native pour couvrir 90% des cas d’usage courants.
+> - Les cas où l’app est indispensable : terrain offline, notifications push critiques, accès caméra/GPS/NFC.
 > - Si tu hésites encore après avoir lu cet article, 30 minutes de discussion suffisent pour trancher.
 
 ---
@@ -71,15 +71,15 @@ Exemple simple : si l'app fait gagner 3 heures par semaine à 4 employés factur
 
 ## Les cas où une app mobile est clairement pertinente
 
-Une app mobile vaut l'investissement dans quatre scénarios précis.
+Une app mobile vaut l’investissement dans quatre scénarios précis.
 
-**App terrain et chantier (offline-first).** Techniciens qui remplissent des rapports depuis le terrain, photos de chantier géolocalisées, check-lists d'inspection. Sans connexion fiable, une app native est la seule solution. C'est le cas d'usage le plus solide.
+**App terrain et chantier (offline-first).** Techniciens qui remplissent des rapports depuis le terrain, photos de chantier géolocalisées, check-lists d’inspection. Sans connexion fiable, une app native est la seule solution. C’est le cas d’usage le plus solide.
 
-**App client à haute fréquence.** Livraison, réservation premium, programme de fidélité avec notifications push iOS/Android natives. Si tes clients ouvrent l'outil plusieurs fois par semaine et que les notifications en temps réel font partie de la valeur, une app se justifie.
+**App client à haute fréquence.** Livraison, réservation premium, programme de fidélité avec notifications push iOS/Android natives. Si tes clients ouvrent l’outil plusieurs fois par semaine et que les notifications en temps réel font partie de la valeur, une app se justifie.
 
-**App interne avec accès hardware.** Scan de QR codes, capture photo avec géolocalisation, signature numérique, lecture NFC pour des accès ou des inventaires. Quand le process dépend du hardware, il n'y a pas d'alternative sérieuse.
+**App interne avec accès hardware.** Scan de QR codes, capture photo avec géolocalisation, signature numérique, lecture NFC pour des accès ou des inventaires. Quand le process dépend du hardware, il n’y a pas d’alternative sérieuse.
 
-**Remplacement d'un process papier intensif.** Formulaires, check-lists de contrôle qualité, rapports d'inspection. Si le volume est quotidien et que le terrain impose du offline, une app métier sur mesure est souvent la solution la moins chère sur 5 ans comparée au coût humain du papier.
+**Remplacement d’un process papier intensif.** Formulaires, check-lists de contrôle qualité, rapports d’inspection. Si le volume est quotidien et que le terrain impose du offline, une app métier sur mesure est souvent la solution la moins chère sur 5 ans comparée au coût humain du papier.
 
 ---
 
@@ -101,35 +101,35 @@ Pour comprendre en détail les différences techniques entre les deux approches,
 
 ---
 
-## 3 cas de PME romandes : avec ou sans app
+## 3 cas de PME romandes : avec ou sans app
 
 Ces exemples sont représentatifs de projets réels. Les chiffres sont des ordres de grandeur basés sur les tarifs pratiqués en Romandie en 2026.
 
-### Cas 1 : L'électricien lausannois qui avait besoin d'une app
+### Cas 1 : L’électricien lausannois qui avait besoin d’une app
 
-Un électricien de Lausanne avec 3 techniciens. Avant : carnets papier, photos partagées sur WhatsApp, rapport Excel le soir au bureau.
+Un électricien de Lausanne avec 3 techniciens. Avant : carnets papier, photos partagées sur WhatsApp, rapport Excel le soir au bureau.
 
-Après une app métier sur mesure : rapport de chantier rempli en 5 minutes depuis le terrain, photos géolocalisées automatiquement, client notifié à la fin de l'intervention.
+Après une app métier sur mesure : rapport de chantier rempli en 5 minutes depuis le terrain, photos géolocalisées automatiquement, client notifié à la fin de l’intervention.
 
-**ROI calculé :** 2 heures gagnées par technicien par semaine × 3 techniciens × 70 CHF/h = **420 CHF économisés par semaine**, soit 21 000 CHF sur l'année. L'app a coûté 8 000 CHF. Retour sur investissement en moins de 5 mois.
+**ROI calculé :** 2 heures gagnées par technicien par semaine × 3 techniciens × 70 CHF/h = **420 CHF économisés par semaine**, soit 21 000 CHF sur l’année. L’app a coûté 8 000 CHF. Retour sur investissement en moins de 5 mois.
 
-C'est le cas idéal : besoin offline, accès caméra/GPS, usage quotidien.
+C’est le cas idéal : besoin offline, accès caméra/GPS, usage quotidien.
 
-### Cas 2 : Le restaurant genevois qui n'avait pas besoin d'une app
+### Cas 2 : Le restaurant genevois qui n’avait pas besoin d’une app
 
-Un restaurant à Genève voulait une app de commande pour ses clients. Budget estimé par l'agence sollicitée : 25 000 CHF pour une app iOS + Android.
+Un restaurant à Genève voulait une app de commande pour ses clients. Budget estimé par l’agence sollicitée : 25 000 CHF pour une app iOS + Android.
 
-Après analyse : leur carte change chaque semaine, les commandes sont passées sur place, les clients ne reviennent pas assez souvent pour justifier une installation. **Une PWA à 4 000 CHF** résolvait 90 % du besoin : menus consultables depuis un QR code, commande de table, paiement. Le 10 % restant (notifications push iOS natives) n'était pas critique pour leur modèle d'affaires.
+Après analyse : leur carte change chaque semaine, les commandes sont passées sur place, les clients ne reviennent pas assez souvent pour justifier une installation. **Une PWA à 4 000 CHF** résolvait 90% du besoin : menus consultables depuis un QR code, commande de table, paiement. Le 10% restant (notifications push iOS natives) n’était pas critique pour leur modèle d’affaires.
 
-Économie : 21 000 CHF.
+Économie : 21 000 CHF.
 
-### Cas 3 : L'association vaudoise qui a choisi la webapp
+### Cas 3 : L’association vaudoise qui a choisi la webapp
 
-Une association de 400 membres dans le canton de Vaud. Gestion des adhésions, paiements, accès aux événements. Une app était sur la table. Budget envisagé : 30 000 CHF.
+Une association de 400 membres dans le canton de Vaud. Gestion des adhésions, paiements, accès aux événements. Une app était sur la table. Budget envisagé : 30 000 CHF.
 
-La réalité : aucun besoin offline, pas d'accès hardware requis, fréquence d'utilisation de 2 à 3 fois par mois. Une webapp responsive à **8 000 CHF** couvrait 100 % du besoin : accès mobile via navigateur, paiement Stripe, gestion des inscriptions.
+La réalité : aucun besoin offline, pas d’accès hardware requis, fréquence d’utilisation de 2 à 3 fois par mois. Une webapp responsive à **8 000 CHF** couvrait 100% du besoin : accès mobile via navigateur, paiement Stripe, gestion des inscriptions.
 
-Économie : 22 000 CHF réinvestis dans les activités de l'association.
+Économie : 22 000 CHF réinvestis dans les activités de l’association.
 
 ---
 
@@ -147,27 +147,27 @@ Si tu coches 2 ou 3 : une app mobile est probablement le bon investissement. La 
 
 ---
 
-## FAQ sur l'application mobile pour PME
+## FAQ sur l’application mobile pour PME
 
-### Combien coûte une application mobile pour une PME suisse ?
+### Combien coûte une application mobile pour une PME suisse ?
 
-Entre **3 500 et 10 000 CHF** pour une app native iOS + Android, selon la complexité fonctionnelle. Une app simple (3-4 écrans, logique métier basique) se situe entre 3 500 et 8 500 CHF, une app métier complète entre 5 000 et 10 000 CHF. Une marketplace ou une app complexe démarre à 15 000 CHF. À titre de comparaison, une agence facture souvent 25 000 à 50 000 CHF pour le même périmètre. Une PWA reste 4 à 8 fois moins chère pour 90 % des fonctionnalités.
+Entre **3 500 et 10 000 CHF** pour une app native iOS + Android, selon la complexité fonctionnelle. Une app simple (3-4 écrans, logique métier basique) se situe entre 3 500 et 8 500 CHF, une app métier complète entre 5 000 et 10 000 CHF. Une marketplace ou une app complexe démarre à 15 000 CHF. À titre de comparaison, une agence facture souvent 25 000 à 50 000 CHF pour le même périmètre. Une PWA reste 4 à 8 fois moins chère pour 90% des fonctionnalités.
 
-### Quelle est la différence entre une app native et une PWA ?
+### Quelle est la différence entre une app native et une PWA ?
 
-Une app native est installée depuis l'App Store ou le Google Play Store. Elle a accès au hardware du téléphone (caméra, GPS, Bluetooth, NFC), fonctionne offline et peut envoyer des notifications push iOS. Une PWA est une webapp accessible depuis le navigateur, installable sur l'écran d'accueil sans passer par les stores. En 2026, 60 à 70 % des demandes de PME suisses peuvent être satisfaites par une PWA.
+Une app native est installée depuis l’App Store ou le Google Play Store. Elle a accès au hardware du téléphone (caméra, GPS, Bluetooth, NFC), fonctionne offline et peut envoyer des notifications push iOS. Une PWA est une webapp accessible depuis le navigateur, installable sur l’écran d’accueil sans passer par les stores. En 2026, 60 à 70% des demandes de PME suisses peuvent être satisfaites par une PWA.
 
-### Combien de temps faut-il pour développer une app mobile ?
+### Combien de temps faut-il pour développer une app mobile ?
 
-Pour une app métier simple : **3 à 5 mois** de développement. Pour une app avec backend, logique offline et intégrations tierces : 6 à 12 mois. La phase de définition du cahier des charges (2 à 4 semaines) est souvent sous-estimée, mais critique pour éviter les dérives de périmètre.
+Pour une app métier simple : **3 à 5 mois** de développement. Pour une app avec backend, logique offline et intégrations tierces : 6 à 12 mois. La phase de définition du cahier des charges (2 à 4 semaines) est souvent sous-estimée, mais critique pour éviter les dérives de périmètre.
 
-### Puis-je commencer par une PWA puis migrer vers une app native ?
+### Puis-je commencer par une PWA puis migrer vers une app native ?
 
-Oui, et c'est souvent la stratégie la plus intelligente. La PWA te permet de valider l'adoption réelle par tes utilisateurs avant d'investir dans une app native. Si l'usage est au rendez-vous et que les limites de la PWA (offline, hardware) deviennent bloquantes, la migration est possible : une partie du code (backend, API) est réutilisable.
+Oui, et c’est souvent la stratégie la plus intelligente. La PWA te permet de valider l’adoption réelle par tes utilisateurs avant d’investir dans une app native. Si l’usage est au rendez-vous et que les limites de la PWA (offline, hardware) deviennent bloquantes, la migration est possible : une partie du code (backend, API) est réutilisable.
 
-### Est-ce que les PME suisses ont besoin de passer par des stores locaux ?
+### Est-ce que les PME suisses ont besoin de passer par des stores locaux ?
 
-Non. L'App Store d'Apple et le Google Play Store sont des plateformes mondiales. Il n'existe pas de store "suisse" spécifique. Les contraintes réglementaires suisses (nLPD pour la protection des données) s'appliquent indépendamment du store de distribution.
+Non. L’App Store d’Apple et le Google Play Store sont des plateformes mondiales. Il n’existe pas de store « suisse » spécifique. Les contraintes réglementaires suisses (nLPD pour la protection des données) s’appliquent indépendamment du store de distribution.
 
 ---
 
@@ -184,5 +184,5 @@ La décision honnête : commence par répondre aux 4 questions de cet article. S
 ## Sources et Références
 
 - [Guide développement application mobile Suisse](/blog/developper-application-mobile-suisse) — Jon Labs, 2026
-- Données de marché et tarifs : retours terrain, projets PME romandes 2024-2026 (données internes)
-- Coûts de développement : tarifs pratiqués par les agences et freelances spécialisés en Suisse romande, 2026
+- Données de marché et tarifs : retours terrain, projets PME romandes 2024-2026 (données internes)
+- Coûts de développement : tarifs pratiqués par les agences et freelances spécialisés en Suisse romande, 2026

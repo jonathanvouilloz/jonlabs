@@ -26,18 +26,18 @@ faqs:
     answer: "Quand tu as besoin d'un ou plusieurs de ces éléments : accès Bluetooth ou NFC, notifications push iOS sans friction, paiements in-app via les stores, authentification biométrique forte (Face ID), ou fonctionnement hors ligne complet avec synchronisation complexe."
 ---
 
-**Pinterest a converti son site mobile en Progressive Web App et a vu l'engagement de ses utilisateurs augmenter de 60%.** Starbucks a déployé une PWA capable de prendre des commandes sans connexion, directement depuis le navigateur. Pourtant, quand une PME romande pense "app", elle pense automatiquement App Store.
+**Pinterest a converti son site mobile en Progressive Web App et a vu l’engagement de ses utilisateurs augmenter de 60%.** Starbucks a déployé une PWA capable de prendre des commandes sans connexion, directement depuis le navigateur. Pourtant, quand une PME romande pense « app », elle pense automatiquement App Store.
 
-Ce réflexe coûte cher. Beaucoup de PME paient 10 000 CHF ou plus pour une application mobile native alors qu'une **PWA** aurait répondu à 90% de leurs besoins pour un tiers du budget. Pas parce que la PWA est meilleure dans l'absolu, mais parce que le choix dépend de critères précis que personne ne leur a expliqués.
+Ce réflexe coûte cher. Beaucoup de PME paient 10 000 CHF ou plus pour une application mobile native alors qu’une **PWA** aurait répondu à 90% de leurs besoins pour un tiers du budget. Pas parce que la PWA est meilleure dans l’absolu, mais parce que le choix dépend de critères précis que personne ne leur a expliqués.
 
 Ce guide te donne les critères de bascule. Directement, sans bla-bla.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - La PWA coûte 2 à 5 fois moins cher qu'une application mobile native et est indexable par Google.
-> - L'application native s'impose quand tu as besoin de Bluetooth, NFC, ou de notifications push critiques sur iOS.
-> - Avec un budget inférieur à 10 000 CHF, commence par une PWA.
-> - Les mises à jour d'une PWA sont instantanées, pas de validation App Store qui prend 1 à 3 jours.
+> - La PWA coûte 2 à 5 fois moins cher qu’une application mobile native et est indexable par Google.
+> - L’application native s’impose quand tu as besoin de Bluetooth, NFC, ou de notifications push critiques sur iOS.
+> - Avec un budget inférieur à 10 000 CHF, commence par une PWA.
+> - Les mises à jour d’une PWA sont instantanées, pas de validation App Store qui prend 1 à 3 jours.
 > - La règle des 3 questions à la fin de cet article tranche 80% des cas en 2 minutes.
 
 ---
@@ -56,15 +56,15 @@ La différence clé : la PWA vit dans le navigateur. L'app native vit dans l'OS 
 
 La PWA a des angles morts concrets. Voici les 5 cas où elle atteint ses limites.
 
-**Notifications push sur iOS** : Apple a longtemps bloqué cette fonctionnalité. Depuis iOS 16.4 (avril 2023), les notifications push sont disponibles, mais avec une contrainte importante : l'utilisateur doit d'abord installer la PWA sur son écran d'accueil pour les recevoir. Sur les iPhone non mis à jour, ça ne fonctionnera pas.
+**Notifications push sur iOS** : Apple a longtemps bloqué cette fonctionnalité. Depuis iOS 16.4 (avril 2023), les notifications push sont disponibles, mais avec une contrainte importante : l’utilisateur doit d’abord installer la PWA sur son écran d’accueil pour les recevoir. Sur les iPhone non mis à jour, ça ne fonctionnera pas.
 
-**Bluetooth, NFC et USB avancé** : l'accès à ces interfaces est limité ou inexistant selon le navigateur. Si ton app doit se connecter à un lecteur de carte, à une machine industrielle ou à un terminal de paiement, une **application native** est obligatoire.
+**Bluetooth, NFC et USB avancé** : l’accès à ces interfaces est limité ou inexistant selon le navigateur. Si ton app doit se connecter à un lecteur de carte, à une machine industrielle ou à un terminal de paiement, une **application native** est obligatoire.
 
-**Paiements in-app via Apple Pay et Google Pay** : l'intégration est complexe hors des stores. Pour des achats récurrents ou des abonnements in-app, la mécanique des stores reste plus solide.
+**Paiements in-app via Apple Pay et Google Pay** : l’intégration est complexe hors des stores. Pour des achats récurrents ou des abonnements in-app, la mécanique des stores reste plus solide.
 
-**Publication sur l'App Store et le Play Store** : une PWA n'est pas publiable sur les stores nativement. Des solutions comme [Capacitor](https://capacitorjs.com/) permettent d'encapsuler une PWA dans une coque native, mais c'est un travail supplémentaire et une complexité à maintenir.
+**Publication sur l’App Store et le Play Store** : une PWA n’est pas publiable sur les stores nativement. Des solutions comme [Capacitor](https://capacitorjs.com/) permettent d’encapsuler une PWA dans une coque native, mais c’est un travail supplémentaire et une complexité à maintenir.
 
-**Face ID et Touch ID** : l'accès à la reconnaissance biométrique via une PWA reste limité. Pour une app de paiement ou d'accès sécurisé avec authentification forte, c'est un point bloquant.
+**Face ID et Touch ID** : l’accès à la reconnaissance biométrique via une PWA reste limité. Pour une app de paiement ou d’accès sécurisé avec authentification forte, c’est un point bloquant.
 
 ---
 
@@ -84,18 +84,18 @@ La PWA gagne sur 5 points que beaucoup de PME découvrent trop tard.
 
 ---
 
-## Tableau de décision — application native ou PWA ?
+## Tableau de décision — application native ou PWA ?
 
-Voici le tableau de bascule. Si ta situation correspond à la colonne "App native", une application mobile native s'impose. Sinon, commence par une PWA.
+Voici le tableau de bascule. Si ta situation correspond à la colonne « App native », une application mobile native s’impose. Sinon, commence par une PWA.
 
 | Critère | App native | PWA |
 |---|---|---|
-| Notifications push iOS critiques (sans condition d'installation préalable) | ✓ | Limité depuis iOS 16.4 |
+| Notifications push iOS critiques (sans condition d’installation préalable) | ✓ | Limité depuis iOS 16.4 |
 | Accès Bluetooth ou NFC | ✓ | ✗ |
 | Fonctionnement hors ligne complet (pas partiel) | ✓ | Partiel via cache |
-| Présence sur l'App Store souhaitée | ✓ | ✗ |
-| Budget inférieur à 10 000 CHF | ✗ | ✓ |
-| SEO important pour l'acquisition | ✗ | ✓ |
+| Présence sur l’App Store souhaitée | ✓ | ✗ |
+| Budget inférieur à 10 000 CHF | ✗ | ✓ |
+| SEO important pour l’acquisition | ✗ | ✓ |
 | Mises à jour fréquentes sans friction | ✗ | ✓ |
 | Première version ou test de concept | ✗ | ✓ |
 | Accès caméra et GPS | ✓ | Partiel selon navigateur |
@@ -129,25 +129,25 @@ Les critères du tableau prennent du sens avec des exemples concrets.
 
 Avant de choisir, réponds honnêtement à ces 3 questions. Elles tranchent 80% des cas.
 
-**1. As-tu besoin d'un accès hardware avancé (Bluetooth, NFC) ou de notifications push critiques sur iOS, sans condition préalable d'installation ?**
+**1. As-tu besoin d’un accès hardware avancé (Bluetooth, NFC) ou de notifications push critiques sur iOS, sans condition préalable d’installation ?**
 
-**2. Ton budget est-il inférieur à 10 000 CHF ?**
+**2. Ton budget est-il inférieur à 10 000 CHF ?**
 
-**3. Veux-tu que ton outil soit trouvable via Google (SEO) ?**
+**3. Veux-tu que ton outil soit trouvable via Google (SEO) ?**
 
-La grille de lecture :
+La grille de lecture :
 
-- Tu réponds **non / oui / oui** : commence par une PWA. Tu peux toujours migrer vers une app native plus tard si les besoins évoluent.
-- Tu réponds **oui** à la question 1 : app native, sans exception.
-- Tu réponds **non / non / non** (budget > 10 000 CHF, pas de SEO, pas d'accès hardware) : les deux options sont viables. La question à se poser : est-ce que la présence sur les stores a une valeur marketing pour toi ?
+- Tu réponds **non / oui / oui** : commence par une PWA. Tu peux toujours migrer vers une app native plus tard si les besoins évoluent.
+- Tu réponds **oui** à la question 1 : app native, sans exception.
+- Tu réponds **non / non / non** (budget > 10 000 CHF, pas de SEO, pas d’accès hardware) : les deux options sont viables. La question à se poser : est-ce que la présence sur les stores a une valeur marketing pour toi ?
 
-La bonne stratégie que je recommande souvent : commencer par une PWA, valider le produit avec de vrais utilisateurs, puis migrer vers une app native si la croissance le justifie. Ça évite de brûler 15 000 CHF sur une app que personne n'utilise.
+La bonne stratégie que je recommande souvent : commencer par une PWA, valider le produit avec de vrais utilisateurs, puis migrer vers une app native si la croissance le justifie. Ça évite de brûler 15 000 CHF sur une app que personne n’utilise.
 
-Si la grille te renvoie vers le natif, l'étape d'après est de figer le périmètre et de [faire développer une app iOS et Android](/services/developpement-application-mobile) sur une base de code unique, plutôt que de repartir sur deux chantiers séparés.
+Si la grille te renvoie vers le natif, l’étape d’après est de figer le périmètre et de [faire développer une app iOS et Android](/services/developpement-application-mobile) sur une base de code unique, plutôt que de repartir sur deux chantiers séparés.
 
-Pour aller plus loin sur les étapes de développement et les budgets réels, le [guide complet sur le développement d'application mobile en Suisse](/blog/developper-application-mobile-suisse) détaille chaque phase et les fourchettes de prix du marché.
+Pour aller plus loin sur les étapes de développement et les budgets réels, le [guide complet sur le développement d’application mobile en Suisse](/blog/developper-application-mobile-suisse) détaille chaque phase et les fourchettes de prix du marché.
 
-Si tu veux une fourchette tarifaire précise selon ton contexte, consulte aussi l'article sur le [prix d'une application mobile en Suisse](/blog/prix-application-mobile-suisse).
+Si tu veux une fourchette tarifaire précise selon ton contexte, consulte aussi l’article sur le [prix d’une application mobile en Suisse](/blog/prix-application-mobile-suisse).
 
 ---
 
@@ -177,9 +177,9 @@ Quand tu as besoin d'un ou plusieurs de ces éléments : accès Bluetooth ou NFC
 
 ## Conclusion
 
-Pour une PME romande avec un budget sous 10 000 CHF et sans besoin d'accès hardware avancé, la PWA est la réponse rationnelle. Moins chère, plus rapide à déployer, indexable, multi-plateforme : elle couvre la majorité des usages métier courants.
+Pour une PME romande avec un budget sous 10 000 CHF et sans besoin d’accès hardware avancé, la PWA est la réponse rationnelle. Moins chère, plus rapide à déployer, indexable, multi-plateforme : elle couvre la majorité des usages métier courants.
 
-L'app native n'est pas morte. Elle reste indispensable dès que tu touches au hardware (Bluetooth, NFC), aux notifications push iOS critiques, ou aux paiements in-app. Mais elle mérite d'être choisie pour de bonnes raisons, pas parce que "une app, c'est plus sérieux qu'un site web".
+L’app native n’est pas morte. Elle reste indispensable dès que tu touches au hardware (Bluetooth, NFC), aux notifications push iOS critiques, ou aux paiements in-app. Mais elle mérite d’être choisie pour de bonnes raisons, pas parce que « une app, c’est plus sérieux qu’un site web ».
 
 Si tu veux clarifier quel format correspond à ton projet avant de consulter des agences et de recevoir des devis qui orientent vers la solution la plus chère, on peut en parler directement.
 
@@ -189,8 +189,8 @@ Si tu veux clarifier quel format correspond à ton projet avant de consulter des
 
 ## Sources et Références
 
-- Pinterest Engineering — migration vers PWA et résultats d'engagement (+60%)
+- Pinterest Engineering — migration vers PWA et résultats d’engagement (+60%)
 - Starbucks — déploiement PWA avec fonctionnement hors ligne pour commandes sans connexion
 - Apple Developer Documentation — support des notifications push PWA sur iOS 16.4+
-- [Capacitor by Ionic](https://capacitorjs.com/) — outil d'encapsulation PWA vers app native
+- [Capacitor by Ionic](https://capacitorjs.com/) — outil d’encapsulation PWA vers app native
 - [Guide développement application mobile Suisse](/blog/developper-application-mobile-suisse) — Jon Labs, 2026

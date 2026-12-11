@@ -22,15 +22,15 @@ faqs:
     answer: "Les deux sont open source. Hermes Agent est orienté orchestration multi-agents et tâches complexes déléguées. OpenClaw est plus accessible en local, sans infrastructure cloud. Le bon choix dépend de ton cas d'usage et de ta configuration technique."
 ---
 
-Depuis six mois, j'ai au moins une conversation par semaine avec un dirigeant romand qui me pose la même question : « Est-ce que mon Make, c'est pareil qu'un agent IA ? »
+Depuis six mois, j’ai au moins une conversation par semaine avec un dirigeant romand qui me pose la même question : « Est-ce que mon Make, c’est pareil qu’un agent IA ? »
 
-La réponse courte : non.
+La réponse courte : non.
 
-La réponse longue, c'est cet article.
+La réponse longue, c’est cet article.
 
-Un **workflow d'automatisation** exécute ce que tu lui as dit de faire. Un **agent IA autonome** décide par lui-même comment atteindre l'objectif que tu lui donnes. Ce n'est pas une nuance technique, c'est une différence de nature. Et si tu confonds les deux, tu risques soit de sous-investir dans des outils qui te feraient gagner des heures, soit de te lancer dans une configuration complexe pour un problème qui aurait été résolu en dix minutes avec Make.
+Un **workflow d’automatisation** exécute ce que tu lui as dit de faire. Un **agent IA autonome** décide par lui-même comment atteindre l’objectif que tu lui donnes. Ce n’est pas une nuance technique, c’est une différence de nature. Et si tu confonds les deux, tu risques soit de sous-investir dans des outils qui te feraient gagner des heures, soit de te lancer dans une configuration complexe pour un problème qui aurait été résolu en dix minutes avec Make.
 
-Dans cet article : définitions claires, exemples concrets pour une PME romande, coûts réels en CHF, et un arbre de décision en trois questions pour savoir ce qu'il te faut.
+Dans cet article : définitions claires, exemples concrets pour une PME romande, coûts réels en CHF, et un arbre de décision en trois questions pour savoir ce qu’il te faut.
 
 ---
 
@@ -44,13 +44,13 @@ Dans cet article : définitions claires, exemples concrets pour une PME romande,
 
 ---
 
-## Workflows déterministes : ce que font n8n, Make et Zapier
+## Workflows déterministes : ce que font n8n, Make et Zapier
 
-Un workflow déterministe suit une logique fixe : « SI A ALORS B ». Tu définis les règles une fois, le système les applique à chaque fois de la même façon. Résultat garanti, zéro surprise, zéro décision autonome.
+Un workflow déterministe suit une logique fixe : « SI A ALORS B ». Tu définis les règles une fois, le système les applique à chaque fois de la même façon. Résultat garanti, zéro surprise, zéro décision autonome.
 
-Exemple concret pour une PME romande : un client paye une facture sur Stripe, un email de confirmation part automatiquement, une ligne s'ajoute dans le CRM Google Sheets, une notification Slack prévient la comptable. Ce flux tourne 24h/24 sans intervention humaine. Si un cas ne correspond pas à la logique définie, le workflow s'arrête ou sort en erreur. Il n'improvise pas.
+Exemple concret pour une PME romande : un client paye une facture sur Stripe, un email de confirmation part automatiquement, une ligne s’ajoute dans le CRM Google Sheets, une notification Slack prévient la comptable. Ce flux tourne 24h/24 sans intervention humaine. Si un cas ne correspond pas à la logique définie, le workflow s’arrête ou sort en erreur. Il n’improvise pas.
 
-Les trois outils de référence :
+Les trois outils de référence :
 
 | Outil | Point fort | Limite |
 |---|---|---|
@@ -58,9 +58,9 @@ Les trois outils de référence :
 | **Make** | Interface visuelle intuitive, nombreux connecteurs | Cloud uniquement, prix monte avec le volume |
 | **Zapier** | Le plus simple à prendre en main | Le plus coûteux à volume équivalent |
 
-**L'automatisation avec n8n** mérite une attention particulière : open source, self-hosted gratuit, communauté francophone qui grossit vite. Pour les PME qui ont un prestataire technique, c'est souvent le meilleur rapport coût/flexibilité.
+**L’automatisation avec n8n** mérite une attention particulière : open source, self-hosted gratuit, communauté francophone qui grossit vite. Pour les PME qui ont un prestataire technique, c’est souvent le meilleur rapport coût/flexibilité.
 
-Les workflows déterministes ont quatre avantages concrets : ils sont fiables à 100 % sur les tâches définies, auditables (tu sais exactement ce qui se passe à chaque étape), leur coût est maîtrisé, et ils sont faciles à débugger. Leur limite : ils ne s'adaptent pas si le contexte change, bloquent si une règle n'est pas prévue, et ne servent à rien pour les tâches qui demandent du jugement.
+Les workflows déterministes ont quatre avantages concrets : ils sont fiables à 100% sur les tâches définies, auditables (tu sais exactement ce qui se passe à chaque étape), leur coût est maîtrisé, et ils sont faciles à débugger. Leur limite : ils ne s’adaptent pas si le contexte change, bloquent si une règle n’est pas prévue, et ne servent à rien pour les tâches qui demandent du jugement.
 
 ---
 
@@ -94,16 +94,16 @@ Ce qu'un agent ne fait pas mieux qu'un workflow : les tâches répétitives et i
 
 ## La vraie différence en une phrase
 
-**Workflow** = recette de cuisine que tu as écrite toi-même. **Agent IA** = cuisinier qui invente la recette selon ce qu'il y a dans le frigo.
+**Workflow** = recette de cuisine que tu as écrite toi-même. **Agent IA** = cuisinier qui invente la recette selon ce qu’il y a dans le frigo.
 
-Les deux sont utiles, les deux sont complémentaires. La question n'est pas de savoir lequel est meilleur, mais lequel correspond à quel usage.
+Les deux sont utiles, les deux sont complémentaires. La question n’est pas de savoir lequel est meilleur, mais lequel correspond à quel usage.
 
-Voici la grille de correspondance :
+Voici la grille de correspondance :
 
 | Critère | Workflow (n8n / Make / Zapier) | Agent IA (Hermes / OpenClaw) |
 |---|---|---|
 | Type de tâche | Répétitive, identique à chaque fois | Variable, dépend du contexte |
-| Reproductibilité | 100 % prédictible | Variable selon les données reçues |
+| Reproductibilité | 100% prédictible | Variable selon les données reçues |
 | Coût mensuel CHF | CHF 0 à 30 | CHF 15 à 65+ (hébergement + API LLM) |
 | Difficulté de config | Faible à moyenne | Moyenne à élevée |
 | Idéal pour | Facturation, notifications, synchro CRM | Personnalisation, analyse, rédaction |
@@ -137,7 +137,7 @@ Dans une PME bien structurée, les workflows gèrent la plomberie répétitive e
 
 ---
 
-## Coûts réels en CHF : ce que tu vas payer
+## Coûts réels en CHF : ce que tu vas payer
 
 Voici les vrais chiffres, coûts cachés inclus.
 
@@ -149,14 +149,14 @@ Voici les vrais chiffres, coûts cachés inclus.
 | **Make** plan Core | dès CHF 10 | Raisonnable pour une PME standard |
 | **Zapier** free tier | CHF 0 | Très limité (5 Zaps, 100 tâches/mois) |
 | **Zapier** plan Starter | dès CHF 20 | Le plus coûteux à volume équivalent |
-| **Hermes Agent** | CHF 15 à 65 | Open source MIT : hébergement VPS + coût API LLM |
+| **Hermes Agent** | CHF 15 à 65 | Open source MIT : hébergement VPS + coût API LLM |
 | **OpenClaw** | CHF 0 à ~50 | Tourne en local, coût = API LLM si utilisé |
 
-Le coût caché que les articles promotionnels ne mentionnent pas :
+Le coût caché que les articles promotionnels ne mentionnent pas :
 
-Les agents IA « gratuits » ont un coût réel. Il se décompose en trois postes : le temps de configuration (compter 4 à 20 heures selon la complexité), le coût des appels API LLM (OpenAI, Anthropic, Mistral, de CHF 10 à 50/mois selon le volume), et la maintenance quand les données changent de format ou que les APIs évoluent.
+Les agents IA « gratuits » ont un coût réel. Il se décompose en trois postes : le temps de configuration (compter 4 à 20 heures selon la complexité), le coût des appels API LLM (OpenAI, Anthropic, Mistral, de CHF 10 à 50/mois selon le volume), et la maintenance quand les données changent de format ou que les APIs évoluent.
 
-Un dirigeant non-technique qui configure un **agent IA pour sa PME** sans accompagnement risque de perdre deux à trois jours pour un résultat partiel. Le temps perdu coûte souvent plus cher que [déléguer la mise en place à un consultant IA](/consultant-ia) qui l'aurait faite en quelques heures.
+Un dirigeant non-technique qui configure un **agent IA pour sa PME** sans accompagnement risque de perdre deux à trois jours pour un résultat partiel. Le temps perdu coûte souvent plus cher que [déléguer la mise en place à un consultant IA](/consultant-ia) qui l’aurait faite en quelques heures.
 
 <!-- TODO:image infographic — grille tarifaire n8n / Make / Zapier / Hermes Agent / OpenClaw en CHF/mois — brief: src/content/blog/.briefs/workflows-vs-agents-ia-pme.md#image-3 -->
 
@@ -192,21 +192,21 @@ Tu veux savoir laquelle de ces approches s'applique à ton cas spécifique ? Ré
 
 ## FAQ sur les workflows et agents IA pour PME
 
-### Quelle différence entre n8n et Make ?
+### Quelle différence entre n8n et Make ?
 
-Les deux appartiennent à la même catégorie : les workflows déterministes. La différence principale est technique. **n8n** est open source et peut tourner sur ton propre serveur (self-hosted gratuit), ce qui le rend plus flexible et moins coûteux à grande échelle. **Make** est entièrement en cloud, avec une interface visuelle plus accessible pour un non-développeur. Si tu n'as pas de dev, commence par Make. Si tu travailles avec un prestataire technique, n8n offre plus de contrôle.
+Les deux appartiennent à la même catégorie : les workflows déterministes. La différence principale est technique. **n8n** est open source et peut tourner sur ton propre serveur (self-hosted gratuit), ce qui le rend plus flexible et moins coûteux à grande échelle. **Make** est entièrement en cloud, avec une interface visuelle plus accessible pour un non-développeur. Si tu n’as pas de dev, commence par Make. Si tu travailles avec un prestataire technique, n8n offre plus de contrôle.
 
-### Quand utiliser un agent IA plutôt qu'un workflow ?
+### Quand utiliser un agent IA plutôt qu’un workflow ?
 
-Trois critères : la tâche demande du jugement (adapter un message selon un contexte), les données d'entrée varient d'un cas à l'autre (chaque email est différent), la personnalisation est importante (proposition commerciale sur mesure). Si les trois conditions sont réunies, un **agent IA autonome** vaut l'investissement. Si la tâche est identique à chaque exécution, un workflow suffit.
+Trois critères : la tâche demande du jugement (adapter un message selon un contexte), les données d’entrée varient d’un cas à l’autre (chaque email est différent), la personnalisation est importante (proposition commerciale sur mesure). Si les trois conditions sont réunies, un **agent IA autonome** vaut l’investissement. Si la tâche est identique à chaque exécution, un workflow suffit.
 
-### Les agents IA peuvent-ils remplacer les workflows ?
+### Les agents IA peuvent-ils remplacer les workflows ?
 
-Non. Ce sont deux outils complémentaires. Un agent IA peut décider de lancer des actions, mais ces actions sont souvent exécutées par des workflows déterministes en dessous. Dans une PME bien structurée, l'agent IA gère les exceptions et les tâches qui demandent du jugement, tandis que les workflows s'occupent de la plomberie répétitive. Utiliser un agent IA pour réchauffer une facture récurrente, c'est mal calibré.
+Non. Ce sont deux outils complémentaires. Un agent IA peut décider de lancer des actions, mais ces actions sont souvent exécutées par des workflows déterministes en dessous. Dans une PME bien structurée, l’agent IA gère les exceptions et les tâches qui demandent du jugement, tandis que les workflows s’occupent de la plomberie répétitive. Utiliser un agent IA pour réchauffer une facture récurrente, c’est mal calibré.
 
-### Hermes Agent ou OpenClaw : lequel choisir pour une PME ?
+### Hermes Agent ou OpenClaw : lequel choisir pour une PME ?
 
-Les deux sont open source et conçus pour des cas d'usage différents. **Hermes Agent** est orienté orchestration multi-agents et tâches complexes déléguées. **OpenClaw** est plus accessible en local, sans infrastructure cloud. Le bon choix dépend de ton cas d'usage et de ta configuration technique. Pour aller dans le détail : [guide détaillé sur Hermes Agent](/blog/hermes-agent-ia-pme) et [guide complet sur OpenClaw](/blog/openclaw-pme-suisse).
+Les deux sont open source et conçus pour des cas d’usage différents. **Hermes Agent** est orienté orchestration multi-agents et tâches complexes déléguées. **OpenClaw** est plus accessible en local, sans infrastructure cloud. Le bon choix dépend de ton cas d’usage et de ta configuration technique. Pour aller dans le détail : [guide détaillé sur Hermes Agent](/blog/hermes-agent-ia-pme) et [guide complet sur OpenClaw](/blog/openclaw-pme-suisse).
 
 ---
 
@@ -224,7 +224,7 @@ Si tu veux qu'on regarde ensemble ce qui fait sens pour ton entreprise, tes proc
 
 - [Hermes Agent, Nous Research](https://hermes-agent.nousresearch.com)
 - [OpenClaw officiel](https://openclaw.ai)
-- [Hermes Agent : guide complet 2026](https://virtualuncle.com/hermes-agent-complete-guide-2026/)
+- [Hermes Agent : guide complet 2026](https://virtualuncle.com/hermes-agent-complete-guide-2026/)
 - [Tarifs n8n](https://n8n.io/pricing)
 - [Tarifs Make](https://www.make.com/en/pricing)
 - [Tarifs Zapier](https://zapier.com/pricing)

@@ -26,17 +26,17 @@ faqs:
     answer: "Oui, deux principaux : la maintenance corrective (bugs, mises à jour de sécurité, compatibilité avec les systèmes tiers) et la maintenance évolutive (nouvelles fonctionnalités, évolutions métier). Budget annuel réaliste : 10 à 15 % du coût de développement. Pour un logiciel à 50 000 CHF, prévois 5 000 à 7 500 CHF/an. L'hébergement cloud (serveurs, bases de données) représente en général 50 à 300 CHF/mois selon la charge."
 ---
 
-Je vais être 100 % transparent sur les tarifs. Quand tu cherches « prix d'un logiciel sur mesure pour une PME », tu tombes sur des fourchettes entre 5 000 et 500 000 euros. C'est vrai. Et c'est totalement inutile pour décider si ton budget tient la route.
+Je vais être 100% transparent sur les tarifs. Quand tu cherches « prix d’un logiciel sur mesure pour une PME », tu tombes sur des fourchettes entre 5 000 et 500 000 euros. C’est vrai. Et c’est totalement inutile pour décider si ton budget tient la route.
 
-Le problème n'est pas que les prestataires cachent leurs prix. C'est qu'un **logiciel sur mesure pour PME** n'est pas un produit unitaire : c'est un projet, et chaque projet est différent. Ce qui est possible, en revanche, c'est de te donner des fourchettes CHF réelles par profil de projet, la décomposition des postes, et les facteurs qui font doubler les budgets en cours de route.
+Le problème n’est pas que les prestataires cachent leurs prix. C’est qu’un **logiciel sur mesure pour PME** n’est pas un produit unitaire : c’est un projet, et chaque projet est différent. Ce qui est possible, en revanche, c’est de te donner des fourchettes CHF réelles par profil de projet, la décomposition des postes, et les facteurs qui font doubler les budgets en cours de route.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - Le **prix d'un logiciel sur mesure pour une PME** en Suisse romande va de 15 000 à 120 000 CHF selon la complexité.
-> - Trois profils couvrent 90 % des projets PME : outil interne simple, application métier complète, ERP ou plateforme sur mesure.
-> - Un freelance senior romand facture 130–180 CHF/h ; une agence ajoute 20 à 40 % au budget.
+> - Le **prix d’un logiciel sur mesure pour une PME** en Suisse romande va de 15 000 à 120 000 CHF selon la complexité.
+> - Trois profils couvrent 90% des projets PME : outil interne simple, application métier complète, ERP ou plateforme sur mesure.
+> - Un freelance senior romand facture 130–180 CHF/h ; une agence ajoute 20 à 40% au budget.
 > - Quatre pièges font exploser les budgets, tous évitables avec une bonne préparation.
-> - Première étape avant tout chiffrage : définir ton besoin par écrit.
+> - Première étape avant tout chiffrage : définir ton besoin par écrit.
 
 ---
 
@@ -64,31 +64,31 @@ Avant de budgéter, pose-toi aussi la question de savoir si [un logiciel sur mes
 
 <!-- TODO:image schema/diagram — Tableau comparatif des 3 profils PME avec prix, délai et complexité — brief: src/content/blog/.briefs/prix-logiciel-sur-mesure-pme.md#image-2 -->
 
-Voici les fourchettes observées en Suisse romande, aux tarifs d'un freelance senior (130–180 CHF/h). Une agence ajoute 20 à 40 % sur ces fourchettes.
+Voici les fourchettes observées en Suisse romande, aux tarifs d’un freelance senior (130–180 CHF/h). Une agence ajoute 20 à 40% sur ces fourchettes.
 
-Jette un œil aux [5 cas concrets d'applications métier livrées](/blog/application-metier-pme-sur-mesure) pour voir comment ces chiffres se traduisent dans des projets réels. Quand le logiciel existe déjà pour ton métier, le ticket baisse : mon [logiciel de gestion de box et garde-meubles](/logiciel-gestion-box) démarre à CHF 850 de mise en place.
+Jette un œil aux [5 cas concrets d’applications métier livrées](/blog/application-metier-pme-sur-mesure) pour voir comment ces chiffres se traduisent dans des projets réels. Quand le logiciel existe déjà pour ton métier, le ticket baisse : mon [logiciel de gestion de box et garde-meubles](/logiciel-gestion-box) démarre à CHF 850 de mise en place.
 
-### Profil 1 : outil interne simple (15 000–40 000 CHF)
+### Profil 1 : outil interne simple (15 000–40 000 CHF)
 
-Une PME de 5 à 15 utilisateurs qui veut digitaliser un process mono-usage : planning, rapport de terrain, formulaire d'inspection, dashboard interne. Périmètre typique : 4 à 10 écrans, 1 ou 2 rôles, peu ou pas d'intégrations. Délai : 6 à 12 semaines.
+Une PME de 5 à 15 utilisateurs qui veut digitaliser un process mono-usage : planning, rapport de terrain, formulaire d’inspection, dashboard interne. Périmètre typique : 4 à 10 écrans, 1 ou 2 rôles, peu ou pas d’intégrations. Délai : 6 à 12 semaines.
 
-Exemple terrain : une app de rapport de chantier pour une PME du bâtiment, 8 écrans, mode offline, export PDF automatique. Résultat : **18 000 CHF, 10 semaines**. Les techniciens saisissent leurs rapports sur le chantier, le PDF part au client dans l'heure qui suit l'intervention.
+Exemple terrain : une app de rapport de chantier pour une PME du bâtiment, 8 écrans, mode offline, export PDF automatique. Résultat : **18 000 CHF, 10 semaines**. Les techniciens saisissent leurs rapports sur le chantier, le PDF part au client dans l’heure qui suit l’intervention.
 
-Ce profil est souvent sous-estimé. Beaucoup de dirigeants pensent que « ça ne peut pas coûter si peu ». La réalité : un projet bien défini, avec peu d'intégrations et un périmètre stable, peut être livré vite et pour peu.
+Ce profil est souvent sous-estimé. Beaucoup de dirigeants pensent que « ça ne peut pas coûter si peu ». La réalité : un projet bien défini, avec peu d’intégrations et un périmètre stable, peut être livré vite et pour peu.
 
-### Profil 2 : application métier complète (40 000–120 000 CHF)
+### Profil 2 : application métier complète (40 000–120 000 CHF)
 
-Une PME avec plusieurs départements ou rôles, des besoins d'intégration (ERP, CRM, compta), un module de reporting et des règles métier non triviales. Périmètre : 10 à 30 écrans, 3 à 6 rôles, 2 à 5 intégrations, logique métier (calculs, workflows, historique). Délai : 3 à 6 mois.
+Une PME avec plusieurs départements ou rôles, des besoins d’intégration (ERP, CRM, compta), un module de reporting et des règles métier non triviales. Périmètre : 10 à 30 écrans, 3 à 6 rôles, 2 à 5 intégrations, logique métier (calculs, workflows, historique). Délai : 3 à 6 mois.
 
-Exemple terrain : un **CRM métier** couplé à un module de gestion des interventions pour une société de services techniques romande. Résultat : **65 000 CHF, 5 mois**. Le système remplaçait 3 outils SaaS distincts mal intégrés entre eux.
+Exemple terrain : un **CRM métier** couplé à un module de gestion des interventions pour une société de services techniques romande. Résultat : **65 000 CHF, 5 mois**. Le système remplaçait 3 outils SaaS distincts mal intégrés entre eux.
 
-C'est le profil le plus courant pour les PME de 10 à 50 personnes. Risque principal : le scope creep (on y revient dans la section pièges).
+C’est le profil le plus courant pour les PME de 10 à 50 personnes. Risque principal : le scope creep (on y revient dans la section pièges).
 
-### Profil 3 : ERP ou plateforme sur mesure (120 000 CHF et plus)
+### Profil 3 : ERP ou plateforme sur mesure (120 000 CHF et plus)
 
-Une PME de 30+ personnes qui veut remplacer plusieurs systèmes par une plateforme centrale, ou une entreprise dont les process métier sont trop spécifiques pour un SaaS générique. Périmètre : 30+ écrans, 5+ rôles, intégrations multiples, gestion de stock, logistique, facturation. Délai : 6 à 18 mois.
+Une PME de 30+ personnes qui veut remplacer plusieurs systèmes par une plateforme centrale, ou une entreprise dont les process métier sont trop spécifiques pour un SaaS générique. Périmètre : 30+ écrans, 5+ rôles, intégrations multiples, gestion de stock, logistique, facturation. Délai : 6 à 18 mois.
 
-Exemple terrain : une plateforme de gestion complète pour une PME industrielle romande (commandes, stock, facturation, logistique). Résultat : **180 000 CHF, 12 mois**. La plateforme a remplacé un ERP générique trop rigide pour les spécificités de production.
+Exemple terrain : une plateforme de gestion complète pour une PME industrielle romande (commandes, stock, facturation, logistique). Résultat : **180 000 CHF, 12 mois**. La plateforme a remplacé un ERP générique trop rigide pour les spécificités de production.
 
 À ce niveau, le projet se pilote comme une transformation numérique. Le cahier des charges et la gouvernance sont aussi importants que le code.
 
@@ -117,25 +117,25 @@ Pour structurer cette phase, le guide sur la façon de [rédiger un cahier des c
 
 ---
 
-## Freelance, agence ou offshore : quel impact sur le prix ?
+## Freelance, agence ou offshore : quel impact sur le prix ?
 
-Le choix du prestataire est la variable qui fait le plus varier le prix à périmètre identique. Voici les 3 options avec leur impact sur un projet de **50 000 CHF de référence**.
+Le choix du prestataire est la variable qui fait le plus varier le prix à périmètre identique. Voici les 3 options avec leur impact sur un projet de **50 000 CHF de référence**.
 
-### Freelance senior suisse romand (130–180 CHF/h)
+### Freelance senior suisse romand (130–180 CHF/h)
 
-Pour un projet de 50 000 CHF, ça représente 280 à 385 heures de travail effectif. Interlocuteur unique, réactivité directe, connaissance du tissu économique local. Limite réelle : un seul développeur. Sur des projets qui nécessitent design, backend, frontend et tests en parallèle, il faut séquencer, ce qui allonge les délais. Pour les projets du Profil 3 (120 000 CHF+), un freelance seul n'est souvent pas adapté.
+Pour un projet de 50 000 CHF, ça représente 280 à 385 heures de travail effectif. Interlocuteur unique, réactivité directe, connaissance du tissu économique local. Limite réelle : un seul développeur. Sur des projets qui nécessitent design, backend, frontend et tests en parallèle, il faut séquencer, ce qui allonge les délais. Pour les projets du Profil 3 (120 000 CHF+), un freelance seul n’est souvent pas adapté.
 
-### Agence suisse romande (150–250 CHF/h)
+### Agence suisse romande (150–250 CHF/h)
 
-Surcoût de 20 à 40 % par rapport à un freelance, mais équipe pluridisciplinaire (designer, dev backend, frontend, chef de projet). Ce surcoût se justifie sur les projets complexes : le travail en parallèle réduit les délais, et la coordination est gérée en interne. Sur un projet de 50 000 CHF, compte 10 000 à 20 000 CHF supplémentaires.
+Surcoût de 20 à 40% par rapport à un freelance, mais équipe pluridisciplinaire (designer, dev backend, frontend, chef de projet). Ce surcoût se justifie sur les projets complexes : le travail en parallèle réduit les délais, et la coordination est gérée en interne. Sur un projet de 50 000 CHF, compte 10 000 à 20 000 CHF supplémentaires.
 
-### Nearshore (développeurs offshore + pilotage en Suisse) : 80–120 CHF/h apparent
+### Nearshore (développeurs offshore + pilotage en Suisse) : 80–120 CHF/h apparent
 
-Le coût apparent est attractif. Mais il faut l'ajuster : PM local (20 à 40 CHF/h en plus), risques de qualité, délais allongés par les fuseaux horaires. Adapté uniquement aux projets avec un cahier des charges très précis et un chef de projet expérimenté côté client.
+Le coût apparent est attractif. Mais il faut l’ajuster : PM local (20 à 40 CHF/h en plus), risques de qualité, délais allongés par les fuseaux horaires. Adapté uniquement aux projets avec un cahier des charges très précis et un chef de projet expérimenté côté client.
 
-Pour une PME romande avec un budget de 20 000 à 80 000 CHF, le **freelance senior local est généralement le meilleur rapport qualité/prix/réactivité**. Au-delà de 80 000 CHF, l'agence vaut l'investissement.
+Pour une PME romande avec un budget de 20 000 à 80 000 CHF, le **freelance senior local est généralement le meilleur rapport qualité/prix/réactivité**. Au-delà de 80 000 CHF, l’agence vaut l’investissement.
 
-Si tu envisages de [démarrer par un MVP de ton application](/services/developpement-application-mobile), c'est le format le plus adapté au freelance senior : périmètre réduit, livraison rapide, validation terrain avant l'investissement complet. Et si ton outil vit dans le navigateur plutôt que sur les stores (espace client, outil de gestion, tableau de bord), c'est une [application sur mesure](/services/application-sur-mesure) : même logique de MVP, même devis ferme en CHF.
+Si tu envisages de [démarrer par un MVP de ton application](/services/developpement-application-mobile), c’est le format le plus adapté au freelance senior : périmètre réduit, livraison rapide, validation terrain avant l’investissement complet. Et si ton outil vit dans le navigateur plutôt que sur les stores (espace client, outil de gestion, tableau de bord), c’est une [application sur mesure](/services/application-sur-mesure) : même logique de MVP, même devis ferme en CHF.
 
 ---
 
@@ -163,27 +163,27 @@ C'est le plus coûteux. Une fonctionnalité développée, livrée, puis modifié
 
 ---
 
-## FAQ sur le prix d'un logiciel sur mesure pour PME
+## FAQ sur le prix d’un logiciel sur mesure pour PME
 
-### Quel est le prix moyen d'un logiciel sur mesure pour PME en Suisse ?
+### Quel est le prix moyen d’un logiciel sur mesure pour PME en Suisse ?
 
-En Suisse romande, un **logiciel sur mesure pour une PME** coûte entre 15 000 et 120 000 CHF selon la complexité. Un outil interne simple (5 à 15 utilisateurs, usage mono-tâche) se situe entre 15 000 et 40 000 CHF. Une application métier complète avec intégrations ERP/CRM et plusieurs rôles va de 40 000 à 120 000 CHF. Un ERP sur mesure dépasse 120 000 CHF. Ces fourchettes correspondent à un tarif freelance senior romand (130 à 180 CHF/h). Une agence ajoute 20 à 40 % sur ces montants.
+En Suisse romande, un **logiciel sur mesure pour une PME** coûte entre 15 000 et 120 000 CHF selon la complexité. Un outil interne simple (5 à 15 utilisateurs, usage mono-tâche) se situe entre 15 000 et 40 000 CHF. Une application métier complète avec intégrations ERP/CRM et plusieurs rôles va de 40 000 à 120 000 CHF. Un ERP sur mesure dépasse 120 000 CHF. Ces fourchettes correspondent à un tarif freelance senior romand (130 à 180 CHF/h). Une agence ajoute 20 à 40% sur ces montants.
 
-### Comment estimer le coût d'un développement sur mesure avant de contacter un prestataire ?
+### Comment estimer le coût d’un développement sur mesure avant de contacter un prestataire ?
 
-Réponds à 3 questions : combien d'écrans différents ton app comporte-t-elle ? Combien de systèmes existants faut-il connecter ? Combien de types d'utilisateurs avec des droits différents ? Un projet avec 8 écrans, 0 intégration et 2 rôles se situe clairement dans le Profil 1 (15 000 à 40 000 CHF). Un projet avec 25 écrans, 3 intégrations et 5 rôles tombe dans le Profil 2 (40 000 à 120 000 CHF). Rédige un cahier des charges même sommaire avant de demander un chiffrage : tu obtiendras des estimations 3 fois plus précises.
+Réponds à 3 questions : combien d’écrans différents ton app comporte-t-elle ? Combien de systèmes existants faut-il connecter ? Combien de types d’utilisateurs avec des droits différents ? Un projet avec 8 écrans, 0 intégration et 2 rôles se situe clairement dans le Profil 1 (15 000 à 40 000 CHF). Un projet avec 25 écrans, 3 intégrations et 5 rôles tombe dans le Profil 2 (40 000 à 120 000 CHF). Rédige un cahier des charges même sommaire avant de demander un chiffrage : tu obtiendras des estimations 3 fois plus précises.
 
-### Pourquoi un logiciel sur mesure coûte-t-il plus cher qu'un SaaS ?
+### Pourquoi un logiciel sur mesure coûte-t-il plus cher qu’un SaaS ?
 
-Un SaaS est développé une fois et vendu à des milliers de clients : son coût est mutualisé. Un logiciel sur mesure est développé spécifiquement pour tes besoins : tu en es propriétaire à 100 %, sans frais mensuels récurrents, sans fonctionnalités inutiles. Sur 3 à 5 ans, un SaaS à 500 CHF/mois représente 18 000 à 30 000 CHF sans ownership. Un logiciel sur mesure à 20 000 CHF sur la même période a souvent un coût total inférieur, maintenance annuelle (10 à 15 % du coût de dev) incluse.
+Un SaaS est développé une fois et vendu à des milliers de clients : son coût est mutualisé. Un logiciel sur mesure est développé spécifiquement pour tes besoins : tu en es propriétaire à 100%, sans frais mensuels récurrents, sans fonctionnalités inutiles. Sur 3 à 5 ans, un SaaS à 500 CHF/mois représente 18 000 à 30 000 CHF sans ownership. Un logiciel sur mesure à 20 000 CHF sur la même période a souvent un coût total inférieur, maintenance annuelle (10 à 15% du coût de dev) incluse.
 
-### Quelle est la différence de prix entre un freelance et une agence pour un logiciel sur mesure ?
+### Quelle est la différence de prix entre un freelance et une agence pour un logiciel sur mesure ?
 
-Un freelance senior suisse romand facture 130 à 180 CHF/h. Une agence romande facture 150 à 250 CHF/h. Pour un projet à 50 000 CHF au tarif freelance, le même projet en agence coûtera 60 000 à 70 000 CHF. La différence se justifie par l'équipe pluridisciplinaire et la capacité à travailler en parallèle. Pour des projets sous 80 000 CHF, le freelance senior local offre généralement le meilleur rapport qualité/prix/réactivité.
+Un freelance senior suisse romand facture 130 à 180 CHF/h. Une agence romande facture 150 à 250 CHF/h. Pour un projet à 50 000 CHF au tarif freelance, le même projet en agence coûtera 60 000 à 70 000 CHF. La différence se justifie par l’équipe pluridisciplinaire et la capacité à travailler en parallèle. Pour des projets sous 80 000 CHF, le freelance senior local offre généralement le meilleur rapport qualité/prix/réactivité.
 
-### Y a-t-il des coûts cachés après la livraison d'un logiciel sur mesure ?
+### Y a-t-il des coûts cachés après la livraison d’un logiciel sur mesure ?
 
-Oui, deux principaux : la **maintenance corrective** (bugs, mises à jour de sécurité, compatibilité avec les systèmes tiers) et la **maintenance évolutive** (nouvelles fonctionnalités, évolutions métier). Budget annuel réaliste : 10 à 15 % du coût de développement. Pour un logiciel à 50 000 CHF, prévois 5 000 à 7 500 CHF/an. L'hébergement cloud (serveurs, bases de données) représente en général 50 à 300 CHF/mois selon la charge.
+Oui, deux principaux : la **maintenance corrective** (bugs, mises à jour de sécurité, compatibilité avec les systèmes tiers) et la **maintenance évolutive** (nouvelles fonctionnalités, évolutions métier). Budget annuel réaliste : 10 à 15% du coût de développement. Pour un logiciel à 50 000 CHF, prévois 5 000 à 7 500 CHF/an. L’hébergement cloud (serveurs, bases de données) représente en général 50 à 300 CHF/mois selon la charge.
 
 ---
 
@@ -199,7 +199,7 @@ Première étape concrète avant de contacter un développeur : mettre par écri
 
 ## Sources et Références
 
-- Données terrain Jon Labs : projets PME Suisse romande 2022–2026 (Lausanne, Genève, Neuchâtel, Vaud)
-- Taux horaires freelance et agences : données marché CH, observatoire tarifs développeurs indépendants romands 2025
-- Coût du recodage post-livraison : règle empirique 3–5x issue de la pratique terrain et de la littérature de gestion de projet logiciel (Software Engineering Economics, Boehm)
-- [5 cas concrets d'applications métier livrées pour PME romandes](/blog/application-metier-pme-sur-mesure)
+- Données terrain Jon Labs : projets PME Suisse romande 2022–2026 (Lausanne, Genève, Neuchâtel, Vaud)
+- Taux horaires freelance et agences : données marché CH, observatoire tarifs développeurs indépendants romands 2025
+- Coût du recodage post-livraison : règle empirique 3–5x issue de la pratique terrain et de la littérature de gestion de projet logiciel (Software Engineering Economics, Boehm)
+- [5 cas concrets d’applications métier livrées pour PME romandes](/blog/application-metier-pme-sur-mesure)

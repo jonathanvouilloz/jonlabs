@@ -26,17 +26,17 @@ faqs:
     answer: "C'est même la façon recommandée de procéder. Un MVP bien ciblé (5 à 10 fonctionnalités essentielles, un seul flux utilisateur core) permet de tester le concept avec de vrais utilisateurs avant d'investir dans les fonctionnalités secondaires. D'après mon expérience sur les projets PME romands, les fonctionnalités les plus utilisées sont rarement celles qu'on avait mises en priorité initiale. Mieux vaut découvrir ça à 3 000 CHF qu'à 15 000 CHF."
 ---
 
-Tu te demandes si ton entreprise a vraiment besoin d'une **application mobile**, et ce que ça implique avant de t'engager : combien ça coûte, combien de temps ça prend, et si une solution plus légère ferait le travail pour moins cher.
+Tu te demandes si ton entreprise a vraiment besoin d’une **application mobile**, et ce que ça implique avant de t’engager : combien ça coûte, combien de temps ça prend, et si une solution plus légère ferait le travail pour moins cher.
 
-Ce guide répond à ces questions avec des chiffres en CHF tirés du marché romand et mon expérience sur des projets réels. Pas de promesses marketing, pas de jargon technique inutile. Il explique, il ne vend rien : si tu as déjà tranché et que tu cherches un prestataire, la page [développement d'application mobile pour PME romandes](/services/developpement-application-mobile) dit ce que je fais et à quelles conditions.
+Ce guide répond à ces questions avec des chiffres en CHF tirés du marché romand et mon expérience sur des projets réels. Pas de promesses marketing, pas de jargon technique inutile. Il explique, il ne vend rien : si tu as déjà tranché et que tu cherches un prestataire, la page [développement d’application mobile pour PME romandes](/services/developpement-application-mobile) dit ce que je fais et à quelles conditions.
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - Le budget d'une **application mobile** pour une PME romande va de 2 000 à 15 000 CHF selon la complexité du projet.
-> - Une app native iOS/Android n'est pas toujours la meilleure réponse : pour beaucoup de PME, une PWA ou un site responsive suffit et coûte 60 à 80% moins cher.
-> - Flutter et React Native permettent de cibler iOS et Android avec un seul code, environ 40 à 50% moins cher qu'une app native, pour 80% des fonctionnalités.
+> - Le budget d’une **application mobile** pour une PME romande va de 2 000 à 15 000 CHF selon la complexité du projet.
+> - Une app native iOS/Android n’est pas toujours la meilleure réponse : pour beaucoup de PME, une PWA ou un site responsive suffit et coûte 60 à 80% moins cher.
+> - Flutter et React Native permettent de cibler iOS et Android avec un seul code, environ 40 à 50% moins cher qu’une app native, pour 80% des fonctionnalités.
 > - Un projet mobile réaliste prend de 3 à 6 mois du cadrage au lancement sur les stores.
-> - Avant de choisir un prestataire, pose ces 4 questions : apps publiées sur les stores ? Qui fait le design UX ? Qui gère la publication ? Qui maintient après lancement ?
+> - Avant de choisir un prestataire, pose ces 4 questions : apps publiées sur les stores ? Qui fait le design UX ? Qui gère la publication ? Qui maintient après lancement ?
 
 ---
 
@@ -54,19 +54,19 @@ La vraie différence avec un site web, c'est l'accès au hardware et le fonction
 
 ---
 
-## Quand une PME romande a vraiment besoin d'une application mobile
+## Quand une PME romande a vraiment besoin d’une application mobile
 
-Une **application mobile pour une PME en Suisse romande** se justifie dans quatre cas précis. Si ton cas d'usage n'en coche pas au moins deux, réfléchis à une solution plus légère.
+Une **application mobile pour une PME en Suisse romande** se justifie dans quatre cas précis. Si ton cas d’usage n’en coche pas au moins deux, réfléchis à une solution plus légère.
 
-**Utilisation quotidienne intensive.** Si tes clients ou tes collaborateurs doivent ouvrir l'outil plusieurs fois par jour, une app native offre une expérience plus fluide qu'un site mobile. Un programme de fidélité utilisé à chaque passage en caisse, un outil de suivi de chantier ouvert toutes les heures : ça justifie l'investissement.
+**Utilisation quotidienne intensive.** Si tes clients ou tes collaborateurs doivent ouvrir l’outil plusieurs fois par jour, une app native offre une expérience plus fluide qu’un site mobile. Un programme de fidélité utilisé à chaque passage en caisse, un outil de suivi de chantier ouvert toutes les heures : ça justifie l’investissement.
 
-**Besoin d'accès hors-ligne.** Tes équipes travaillent en zone blanche (sous-sol, chantier rural, entrepôt) ? Une app peut stocker les données localement et synchroniser quand la connexion revient. Un site web ne fait pas ça.
+**Besoin d’accès hors-ligne.** Tes équipes travaillent en zone blanche (sous-sol, chantier rural, entrepôt) ? Une app peut stocker les données localement et synchroniser quand la connexion revient. Un site web ne fait pas ça.
 
-**Accès aux capteurs hardware.** GPS haute précision pour géolocaliser des livraisons, appareil photo pour scanner ou photographier, lecteur de QR code intégré, gyroscope pour une app de réalité augmentée : aucune de ces fonctionnalités n'est vraiment accessible depuis un navigateur mobile.
+**Accès aux capteurs hardware.** GPS haute précision pour géolocaliser des livraisons, appareil photo pour scanner ou photographier, lecteur de QR code intégré, gyroscope pour une app de réalité augmentée : aucune de ces fonctionnalités n’est vraiment accessible depuis un navigateur mobile.
 
-**Notifications push géolocalisées.** Si tu veux envoyer une alerte au moment précis où un client entre dans ta zone de chalandise, ou notifier un technicien quand une intervention se déclenche à 500 mètres de lui, les notifications push natives sont bien plus fiables qu'un email ou un SMS.
+**Notifications push géolocalisées.** Si tu veux envoyer une alerte au moment précis où un client entre dans ta zone de chalandise, ou notifier un technicien quand une intervention se déclenche à 500 mètres de lui, les notifications push natives sont bien plus fiables qu’un email ou un SMS.
 
-**Quand une app n'est PAS la bonne réponse.** Un artisan qui veut présenter ses réalisations et recevoir des demandes de contact : un site responsive suffit. Une PME qui veut permettre à ses clients de consulter leurs factures ou de prendre rendez-vous en ligne : une webapp ou une PWA fait le travail pour beaucoup moins cher. J'observe régulièrement des dirigeants qui commandent une app iOS/Android parce que ça "fait professionnel", alors qu'un site mobile bien conçu répondrait à leur besoin. Ce n'est pas un conseil qui m'arrange financièrement, mais c'est la vérité.
+**Quand une app n’est PAS la bonne réponse.** Un artisan qui veut présenter ses réalisations et recevoir des demandes de contact : un site responsive suffit. Une PME qui veut permettre à ses clients de consulter leurs factures ou de prendre rendez-vous en ligne : une webapp ou une PWA fait le travail pour beaucoup moins cher. J’observe régulièrement des dirigeants qui commandent une app iOS/Android parce que ça « fait professionnel », alors qu’un site mobile bien conçu répondrait à leur besoin. Ce n’est pas un conseil qui m’arrange financièrement, mais c’est la vérité.
 
 Pour une analyse plus détaillée de ton cas spécifique, [voir si une app mobile vaut le coup pour votre PME](/blog/application-mobile-pme-suisse).
 
@@ -103,9 +103,9 @@ La publication est suivie d'un suivi post-lancement de 2 à 4 semaines : correct
 
 ---
 
-## Quelle technologie pour quel besoin : natif, Flutter, React Native ou PWA
+## Quelle technologie pour quel besoin : natif, Flutter, React Native ou PWA
 
-Pour une PME, le choix technologique se résume à une question de budget et de cas d'usage. Voici un tableau lisible sans formation technique.
+Pour une PME, le choix technologique se résume à une question de budget et de cas d’usage. Voici un tableau lisible sans formation technique.
 
 | Critère | Natif iOS + Android | Flutter | React Native | PWA |
 |---|---|---|---|---|
@@ -117,9 +117,9 @@ Pour une PME, le choix technologique se résume à une question de budget et de 
 | **Distribution via stores** | Oui | Oui | Oui | Non |
 | **Idéal pour** | Apps critiques haute performance | PME budget modéré | PME avec équipe React/JS | Vitrine, catalogue, RDV |
 
-**Ma recommandation pour les PME romandes :** Flutter ou **React Native** couvrent 80% des besoins applicatifs pour 40 à 50% du coût d'un développement natif. C'est la technologie que j'utilise par défaut pour les projets PME, sauf cas spécifique justifiant le natif (jeu vidéo, traitement vidéo temps réel, réalité augmentée avancée).
+**Ma recommandation pour les PME romandes :** Flutter ou **React Native** couvrent 80% des besoins applicatifs pour 40 à 50% du coût d’un développement natif. C’est la technologie que j’utilise par défaut pour les projets PME, sauf cas spécifique justifiant le natif (jeu vidéo, traitement vidéo temps réel, réalité augmentée avancée).
 
-Pour comprendre les nuances entre ces approches : [Flutter vs React Native : lequel choisir pour votre projet](/blog/flutter-vs-react-native-pme) et [les différences concrètes entre app native et hybride](/blog/application-native-vs-hybride).
+Pour comprendre les nuances entre ces approches : [Flutter vs React Native : lequel choisir pour votre projet](/blog/flutter-vs-react-native-pme) et [les différences concrètes entre app native et hybride](/blog/application-native-vs-hybride).
 
 ---
 
@@ -146,24 +146,24 @@ Pour le détail des tarifs pratiqués en Suisse et comment les comparer d'un dev
 
 ---
 
-## Choisir son prestataire : freelance, agence ou studio mobile
+## Choisir son prestataire : freelance, agence ou studio mobile
 
-**Un développeur mobile freelance** travaille seul ou avec un réseau de collaborateurs. Budget plus contenu, interlocuteur unique du cadrage à la livraison, décisions rapides. Le risque principal : si le freelance est débordé ou indisponible, le projet ralentit. À éviter pour les projets qui nécessitent une équipe de 4 personnes ou plus en parallèle.
+**Un développeur mobile freelance** travaille seul ou avec un réseau de collaborateurs. Budget plus contenu, interlocuteur unique du cadrage à la livraison, décisions rapides. Le risque principal : si le freelance est débordé ou indisponible, le projet ralentit. À éviter pour les projets qui nécessitent une équipe de 4 personnes ou plus en parallèle.
 
-**Une agence de développement d'applications mobiles** dispose d'une équipe interne (chef de projet, développeurs, designer UX). Plus de ressources mobilisables, mais un coût horaire plus élevé (souvent 150 à 250 CHF/h en Suisse romande) et un risque réel de sous-traitance : l'agence que tu rencontres délègue parfois le développement à des équipes offshore sans te le dire clairement.
+**Une agence de développement d’applications mobiles** dispose d’une équipe interne (chef de projet, développeurs, designer UX). Plus de ressources mobilisables, mais un coût horaire plus élevé (souvent 150 à 250 CHF/h en Suisse romande) et un risque réel de sous-traitance : l’agence que tu rencontres délègue parfois le développement à des équipes offshore sans te le dire clairement.
 
-**Un studio mobile spécialisé** a une expertise forte sur les technologies mobiles spécifiques. Rare en Suisse romande, et coûteux. À considérer pour des apps avec des exigences très particulières (AR/VR, traitement d'image temps réel, jeux).
+**Un studio mobile spécialisé** a une expertise forte sur les technologies mobiles spécifiques. Rare en Suisse romande, et coûteux. À considérer pour des apps avec des exigences très particulières (AR/VR, traitement d’image temps réel, jeux).
 
-Pour les projets d'applications mobiles spécifiquement : [freelance ou agence pour développer votre application mobile](/blog/freelance-ou-agence-application-mobile).
+Pour les projets d’applications mobiles spécifiquement : [freelance ou agence pour développer votre application mobile](/blog/freelance-ou-agence-application-mobile).
 
-**Quatre questions à poser à tout prestataire avant de signer :**
+**Quatre questions à poser à tout prestataire avant de signer :**
 
-1. Montrez-moi des applications que vous avez publiées sur l'App Store et le Play Store. (Pas des maquettes : des apps téléchargeables.)
-2. Qui fait le design UX : vous en interne, un sous-traitant, ou le client fournit les maquettes ?
-3. Qui gère la publication sur les stores ? Est-ce inclus dans le devis ?
-4. Que se passe-t-il après le lancement ? Qui corrige les bugs remontés par les utilisateurs dans les 30 premiers jours ?
+1. Montrez-moi des applications que vous avez publiées sur l’App Store et le Play Store. (Pas des maquettes : des apps téléchargeables.)
+2. Qui fait le design UX : vous en interne, un sous-traitant, ou le client fournit les maquettes ?
+3. Qui gère la publication sur les stores ? Est-ce inclus dans le devis ?
+4. Que se passe-t-il après le lancement ? Qui corrige les bugs remontés par les utilisateurs dans les 30 premiers jours ?
 
-Un prestataire qui ne peut pas répondre clairement à ces quatre points : passe ton tour.
+Un prestataire qui ne peut pas répondre clairement à ces quatre points : passe ton tour.
 
 ---
 
@@ -175,27 +175,27 @@ Un prestataire qui ne peut pas répondre clairement à ces quatre points : passe
 
 ---
 
-## FAQ sur le développement d'applications mobiles en Suisse
+## FAQ sur le développement d’applications mobiles en Suisse
 
-### Combien coûte une application mobile en Suisse ?
+### Combien coûte une application mobile en Suisse ?
 
-Au forfait, entre 2 000 et 15 000 CHF pour la majorité des projets PME. Un MVP fonctionnel (5 à 10 écrans, backend simple) se situe entre 2 000 et 5 000 CHF. Une app métier complète avec backend et intégrations va de 5 000 à 10 000 CHF. Une marketplace ou app complexe démarre à 15 000 CHF. Je travaille à prix fixe annoncé d'avance, pas en régie : le périmètre défini au cadrage fixe le montant.
+Au forfait, entre 2 000 et 15 000 CHF pour la majorité des projets PME. Un MVP fonctionnel (5 à 10 écrans, backend simple) se situe entre 2 000 et 5 000 CHF. Une app métier complète avec backend et intégrations va de 5 000 à 10 000 CHF. Une marketplace ou app complexe démarre à 15 000 CHF. Je travaille à prix fixe annoncé d’avance, pas en régie : le périmètre défini au cadrage fixe le montant.
 
-### Quelle est la différence entre une app native et une PWA ?
+### Quelle est la différence entre une app native et une PWA ?
 
-Une app native est installée sur l'appareil et distribuée via les stores (App Store, Google Play). Elle accède au GPS, à l'appareil photo et aux notifications push. Une PWA est un site web qui s'installe comme une app depuis le navigateur, sans passer par les stores. Pour la majorité des cas d'usage PME (catalogue, prise de rendez-vous, consultation de données), une PWA suffit et coûte beaucoup moins cher.
+Une app native est installée sur l’appareil et distribuée via les stores (App Store, Google Play). Elle accède au GPS, à l’appareil photo et aux notifications push. Une PWA est un site web qui s’installe comme une app depuis le navigateur, sans passer par les stores. Pour la majorité des cas d’usage PME (catalogue, prise de rendez-vous, consultation de données), une PWA suffit et coûte beaucoup moins cher.
 
-### Mon application sera-t-elle disponible sur l'App Store ET le Google Play ?
+### Mon application sera-t-elle disponible sur l’App Store ET le Google Play ?
 
-Oui, si tu développes en Flutter ou React Native : un seul code est déployé sur les deux plateformes. La publication sur chaque store nécessite un compte développeur séparé (99 USD/an pour Apple, 25 USD une seule fois pour Google). Le délai de validation varie : 1 à 7 jours pour Apple, 2 à 3 jours pour Google.
+Oui, si tu développes en Flutter ou React Native : un seul code est déployé sur les deux plateformes. La publication sur chaque store nécessite un compte développeur séparé (99 USD/an pour Apple, 25 USD une seule fois pour Google). Le délai de validation varie : 1 à 7 jours pour Apple, 2 à 3 jours pour Google.
 
-### Combien de temps faut-il pour lancer une application mobile ?
+### Combien de temps faut-il pour lancer une application mobile ?
 
-Entre 3 et 6 mois du cadrage au lancement sur les stores, pour un projet de complexité standard. Un MVP peut être livré en 8 à 10 semaines si le périmètre est bien défini dès le départ. Les projets qui dérapent le font presque toujours à cause d'un cadrage insuffisant en phase 1.
+Entre 3 et 6 mois du cadrage au lancement sur les stores, pour un projet de complexité standard. Un MVP peut être livré en 8 à 10 semaines si le périmètre est bien défini dès le départ. Les projets qui dérapent le font presque toujours à cause d’un cadrage insuffisant en phase 1.
 
-### Est-ce qu'on peut commencer par un MVP et l'enrichir ensuite ?
+### Est-ce qu’on peut commencer par un MVP et l’enrichir ensuite ?
 
-C'est même la façon recommandée de procéder. Un MVP bien ciblé (5 à 10 fonctionnalités essentielles, un seul flux utilisateur core) permet de tester le concept avec de vrais utilisateurs avant d'investir dans les fonctionnalités secondaires. D'après mon expérience sur les projets PME romands, les fonctionnalités les plus utilisées sont rarement celles qu'on avait mises en priorité initiale. Mieux vaut découvrir ça à 3 000 CHF qu'à 15 000 CHF.
+C’est même la façon recommandée de procéder. Un MVP bien ciblé (5 à 10 fonctionnalités essentielles, un seul flux utilisateur core) permet de tester le concept avec de vrais utilisateurs avant d’investir dans les fonctionnalités secondaires. D’après mon expérience sur les projets PME romands, les fonctionnalités les plus utilisées sont rarement celles qu’on avait mises en priorité initiale. Mieux vaut découvrir ça à 3 000 CHF qu’à 15 000 CHF.
 
 ---
 
@@ -211,7 +211,7 @@ Si tu es passé à l'étape d'après et que tu compares des prestataires, le dé
 
 ## Sources et références
 
-- Données terrain Jon Labs : fourchettes CHF des projets mobiles en Suisse romande (2024–2026)
-- Apple Developer Program : compte développeur 99 USD/an, délai de validation App Store 1 à 7 jours. [developer.apple.com](https://developer.apple.com/programs/)
-- Google Play Console : compte développeur 25 USD une seule fois, délai de validation 2 à 3 jours. [play.google.com/console](https://play.google.com/console/about/)
-- Comparatif Flutter vs React Native : avantage coût 40 à 50% vs natif pour 80% des fonctionnalités (estimation marché standard, expérience terrain)
+- Données terrain Jon Labs : fourchettes CHF des projets mobiles en Suisse romande (2024–2026)
+- Apple Developer Program : compte développeur 99 USD/an, délai de validation App Store 1 à 7 jours. [developer.apple.com](https://developer.apple.com/programs/)
+- Google Play Console : compte développeur 25 USD une seule fois, délai de validation 2 à 3 jours. [play.google.com/console](https://play.google.com/console/about/)
+- Comparatif Flutter vs React Native : avantage coût 40 à 50% vs natif pour 80% des fonctionnalités (estimation marché standard, expérience terrain)

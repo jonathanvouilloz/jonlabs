@@ -23,13 +23,13 @@ faqs:
     answer: "Ça dépend de l'usage. OpenClaw est idéal pour un dirigeant solo ou une TPE qui veut un assistant personnel accessible depuis WhatsApp ou Telegram, setup léger, expérience directe. Hermes Agent est plus adapté aux workflows d'entreprise multi-agents et aux tâches complexes nécessitant une mémoire structurée. Les deux sont open source et complémentaires."
 ---
 
-Dans une PME de 8 personnes à Lausanne, j'ai compté 23 heures par semaine perdues sur des tâches que **n8n** peut exécuter en 4 minutes. Facturation manuelle, relances clients, mise à jour du CRM, rapports hebdo, tout ça à la main, chaque semaine, par des collaborateurs qui facturent CHF 80/h.
+Dans une PME de 8 personnes à Lausanne, j’ai compté 23 heures par semaine perdues sur des tâches que **n8n** peut exécuter en 4 minutes. Facturation manuelle, relances clients, mise à jour du CRM, rapports hebdo, tout ça à la main, chaque semaine, par des collaborateurs qui facturent CHF 80/h.
 
-C'est CHF 1 840 par semaine. CHF 7 360 par mois. Pas parce que l'équipe est inefficace, mais parce que personne n'a encore pensé à automatiser.
+C’est CHF 1 840 par semaine. CHF 7 360 par mois. Pas parce que l’équipe est inefficace, mais parce que personne n’a encore pensé à automatiser.
 
-La plupart des dirigeants de PME en Suisse romande entendent "automatisation" et pensent soit "c'est trop cher", soit "c'est trop complexe sans un dev". Les deux idées sont fausses, ou du moins incomplètes.
+La plupart des dirigeants de PME en Suisse romande entendent « automatisation » et pensent soit « c’est trop cher », soit « c’est trop complexe sans un dev ». Les deux idées sont fausses, ou du moins incomplètes.
 
-Ce guide couvre 4 dimensions : pourquoi automatiser (avec les vrais chiffres), quoi automatiser en premier (méthode concrète), quelle stack choisir pour une PME en Suisse romande, et un bilan honnête des limites que personne ne mentionne.
+Ce guide couvre 4 dimensions : pourquoi automatiser (avec les vrais chiffres), quoi automatiser en premier (méthode concrète), quelle stack choisir pour une PME en Suisse romande, et un bilan honnête des limites que personne ne mentionne.
 
 ---
 
@@ -45,122 +45,122 @@ Ce guide couvre 4 dimensions : pourquoi automatiser (avec les vrais chiffres), q
 
 ## Pourquoi automatiser une PME en Suisse, les vrais chiffres
 
-Le problème n'est pas le manque de temps. Le problème, c'est où part ce temps.
+Le problème n’est pas le manque de temps. Le problème, c’est où part ce temps.
 
-Dans les PME de service que j'audite en Suisse romande, les tâches répétitives représentent en moyenne 30 à 40% du temps de travail des collaborateurs. Facturation : 3 à 6h/semaine. Relances clients : 2 à 4h/semaine. Reporting : 2 à 3h/semaine. Saisie dans le CRM : 1 à 2h/jour. Prise de rendez-vous par email : 30 à 60 min/jour.
+Dans les PME de service que j’audite en Suisse romande, les tâches répétitives représentent en moyenne 30 à 40% du temps de travail des collaborateurs. Facturation : 3 à 6h/semaine. Relances clients : 2 à 4h/semaine. Reporting : 2 à 3h/semaine. Saisie dans le CRM : 1 à 2h/jour. Prise de rendez-vous par email : 30 à 60 min/jour.
 
-Ça ne semble pas grand-chose pris séparément. Mis ensemble, sur une équipe de 5 personnes : facilement 20 à 30h/semaine de temps chargé.
+Ça ne semble pas grand-chose pris séparément. Mis ensemble, sur une équipe de 5 personnes : facilement 20 à 30h/semaine de temps chargé.
 
-A CHF 60 à 90/h pour un collaborateur chargé en Suisse romande, on parle de CHF 1 200 à CHF 2 700 par semaine brûlés sur des tâches qu'un outil à CHF 20/mois pourrait traiter.
+A CHF 60 à 90/h pour un collaborateur chargé en Suisse romande, on parle de CHF 1 200 à CHF 2 700 par semaine brûlés sur des tâches qu’un outil à CHF 20/mois pourrait traiter.
 
-Le McKinsey Global Institute estimait en 2017 que 45% des tâches effectuées par les employés sont techniquement automatisables avec les technologies disponibles. En 2026, ce chiffre est largement dépassé. Les agents IA autonomes ouvrent des cas d'usage qui n'existaient pas il y a 18 mois.
+Le McKinsey Global Institute estimait en 2017 que 45% des tâches effectuées par les employés sont techniquement automatisables avec les technologies disponibles. En 2026, ce chiffre est largement dépassé. Les agents IA autonomes ouvrent des cas d’usage qui n’existaient pas il y a 18 mois.
 
-Une fiduciaire lausannoise cliente : 4h/semaine consacrées à envoyer des rappels de paiement manuels. Avec n8n, ce processus tourne seul depuis 8 mois. Gain réel mesuré : CHF 1 280/mois net après amortissement de la configuration. D'autres cas chiffrés avant et après sont dans [ce qu'une PME romande récupère avec l'IA](/blog/avant-apres-automatisation-pme-romande).
+Une fiduciaire lausannoise cliente : 4h/semaine consacrées à envoyer des rappels de paiement manuels. Avec n8n, ce processus tourne seul depuis 8 mois. Gain réel mesuré : CHF 1 280/mois net après amortissement de la configuration. D’autres cas chiffrés avant et après sont dans [ce qu’une PME romande récupère avec l’IA](/blog/avant-apres-automatisation-pme-romande).
 
-Ce n'est pas de la magie, c'est de l'arithmétique. Et le **ROI de l'automatisation** se calcule en moins de 10 minutes avec les données que tu as déjà.
+Ce n’est pas de la magie, c’est de l’arithmétique. Et le **ROI de l’automatisation** se calcule en moins de 10 minutes avec les données que tu as déjà.
 
-## Workflows déterministes vs agents IA autonomes, la distinction que personne n'explique
+## Workflows déterministes vs agents IA autonomes, la distinction que personne n’explique
 
-En 2026, il existe deux catégories d'automatisation qui fonctionnent très différemment. Presque personne n'explique cette différence clairement aux dirigeants de PME, et c'est pourtant là que se joue le choix de l'outil. La distinction entre **workflows déterministes** et **agents IA autonomes** est la décision à prendre en premier.
+En 2026, il existe deux catégories d’automatisation qui fonctionnent très différemment. Presque personne n’explique cette différence clairement aux dirigeants de PME, et c’est pourtant là que se joue le choix de l’outil. La distinction entre **workflows déterministes** et **agents IA autonomes** est la décision à prendre en premier.
 
-### Les workflows déterministes : n8n, Make, Zapier
+### Les workflows déterministes : n8n, Make, Zapier
 
-Un workflow déterministe suit une logique fixe : si A se produit, alors B se déclenche. Tu écris la règle une fois, le système l'applique à l'identique à chaque fois.
+Un workflow déterministe suit une logique fixe : si A se produit, alors B se déclenche. Tu écris la règle une fois, le système l’applique à l’identique à chaque fois.
 
-Exemples concrets pour une PME romande :
+Exemples concrets pour une PME romande :
 - Nouvelle facture créée dans ton outil de compta → email de confirmation envoyé au client + ligne ajoutée dans Google Sheets
 - Formulaire de contact reçu → notification Slack + création de tâche dans Notion + réponse automatique au prospect
-- Fin de mois → rapport extrait du CRM, mis en forme et envoyé à toute l'équipe
+- Fin de mois → rapport extrait du CRM, mis en forme et envoyé à toute l’équipe
 - Nouveau collaborateur enregistré → contrat et attestation préparés depuis un modèle ([automatiser RH et onboarding](/blog/automatiser-rh-onboarding-ia))
 
 Fiable, auditable, reproductible à 100%, peu coûteux.
 
-Coûts réels :
-- n8n : gratuit en self-hosted sur ta propre infrastructure, ~CHF 20/mois en version cloud
-- Make : gratuit en tier limité, plans payants dès CHF 10/mois
-- Zapier : gratuit en tier limité, plans payants dès CHF 20/mois
+Coûts réels :
+- n8n : gratuit en self-hosted sur ta propre infrastructure, ~CHF 20/mois en version cloud
+- Make : gratuit en tier limité, plans payants dès CHF 10/mois
+- Zapier : gratuit en tier limité, plans payants dès CHF 20/mois
 
-Limite : ces outils ne s'adaptent pas si le contexte change. Si ta règle ne prévoit pas un cas, le workflow bloque ou fait une erreur silencieuse.
+Limite : ces outils ne s’adaptent pas si le contexte change. Si ta règle ne prévoit pas un cas, le workflow bloque ou fait une erreur silencieuse.
 
-### Les agents IA autonomes : Hermes Agent, OpenClaw
+### Les agents IA autonomes : Hermes Agent, OpenClaw
 
-Un agent IA autonome reçoit un objectif, pas une règle. Il décide lui-même des étapes pour l'atteindre. Il peut appeler des outils, mémoriser des informations entre deux sessions, déléguer à des sous-agents.
+Un agent IA autonome reçoit un objectif, pas une règle. Il décide lui-même des étapes pour l’atteindre. Il peut appeler des outils, mémoriser des informations entre deux sessions, déléguer à des sous-agents.
 
-Exemple concret : "Identifie les 10 derniers devis sans réponse et envoie à chacun un message de relance personnalisé selon le secteur du prospect." Make ne peut pas faire ça, il ne personnalise pas en contexte. Un agent IA le peut.
+Exemple concret : « Identifie les 10 derniers devis sans réponse et envoie à chacun un message de relance personnalisé selon le secteur du prospect. » Make ne peut pas faire ça, il ne personnalise pas en contexte. Un agent IA le peut.
 
-Pour aller plus loin sur [la différence complète entre workflows déterministes et agents IA autonomes](/blog/workflows-vs-agents-ia-pme), j'y ai consacré un article entier. Et pour voir à quoi ça ressemble une fois en place, secteur par secteur, j'ai documenté [10 cas d'usage d'agents IA observés en PME romande](/blog/agent-ia-entreprise-cas-usage) : fiduciaire, régie immobilière, négoce, cabinet, e-commerce.
+Pour aller plus loin sur [la différence complète entre workflows déterministes et agents IA autonomes](/blog/workflows-vs-agents-ia-pme), j’y ai consacré un article entier. Et pour voir à quoi ça ressemble une fois en place, secteur par secteur, j’ai documenté [10 cas d’usage d’agents IA observés en PME romande](/blog/agent-ia-entreprise-cas-usage) : fiduciaire, régie immobilière, négoce, cabinet, e-commerce.
 
 ## Comment choisir quoi automatiser en premier
 
-C'est la question que tout le monde se pose et à laquelle personne ne répond franchement : par quoi commencer ?
+C’est la question que tout le monde se pose et à laquelle personne ne répond franchement : par quoi commencer ?
 
-La réponse tient en trois questions. La tâche revient-elle plus de 10 fois par mois ? Prend-elle plus de 30 minutes à la main à chaque occurrence ? Le processus est-il identique d'une fois à l'autre ? Trois OUI, tu tiens ton premier chantier. Deux, c'est la file d'attente. Un ou zéro, passe ton tour.
+La réponse tient en trois questions. La tâche revient-elle plus de 10 fois par mois ? Prend-elle plus de 30 minutes à la main à chaque occurrence ? Le processus est-il identique d’une fois à l’autre ? Trois OUI, tu tiens ton premier chantier. Deux, c’est la file d’attente. Un ou zéro, passe ton tour.
 
-Dans les PME romandes que j'audite, ce sont presque toujours les mêmes processus qui remontent en tête : la facturation et les relances clients, les réponses aux demandes standard, le reporting hebdomadaire, la prise de rendez-vous et la mise à jour du CRM.
+Dans les PME romandes que j’audite, ce sont presque toujours les mêmes processus qui remontent en tête : la facturation et les relances clients, les réponses aux demandes standard, le reporting hebdomadaire, la prise de rendez-vous et la mise à jour du CRM.
 
-J'ai rédigé la [méthode complète pour prioriser et calculer le ROI en CHF](/blog/comment-choisir-quoi-automatiser-pme) dans un guide dédié : la grille de scoring, la formule de ROI appliquée à une PME de 8 personnes, et le détail des 5 processus avec les gains constatés.
+J’ai rédigé la [méthode complète pour prioriser et calculer le ROI en CHF](/blog/comment-choisir-quoi-automatiser-pme) dans un guide dédié : la grille de scoring, la formule de ROI appliquée à une PME de 8 personnes, et le détail des 5 processus avec les gains constatés.
 
-Ce qu'il ne faut PAS automatiser en premier : tout processus que tu ne peux pas décrire en 5 étapes précises. Un processus flou automatisé tourne en boucle et amplifie les erreurs.
+Ce qu’il ne faut PAS automatiser en premier : tout processus que tu ne peux pas décrire en 5 étapes précises. Un processus flou automatisé tourne en boucle et amplifie les erreurs.
 
-Pour les praticiens et indépendants, la prise de rendez-vous mérite un traitement spécifique : un système anti no-show avec rappels SMS/WhatsApp et acomptes TWINT sécurise directement les revenus. Les associations et clubs sportifs (un cas d'usage souvent oublié) gagnent autant à sortir d'Excel pour les cotisations et la gestion des membres.
+Pour les praticiens et indépendants, la prise de rendez-vous mérite un traitement spécifique : un système anti no-show avec rappels SMS/WhatsApp et acomptes TWINT sécurise directement les revenus. Les associations et clubs sportifs (un cas d’usage souvent oublié) gagnent autant à sortir d’Excel pour les cotisations et la gestion des membres.
 
-Et si une partie de ton activité se passe sur le terrain, l'automatisation peut aussi passer par une application mobile connectée à tes outils : j'explique [comment connecter une app mobile à ton CRM, ton agenda et ta facturation](/blog/application-mobile-automatisation-pme) pour éliminer la double saisie.
+Et si une partie de ton activité se passe sur le terrain, l’automatisation peut aussi passer par une application mobile connectée à tes outils : j’explique [comment connecter une app mobile à ton CRM, ton agenda et ta facturation](/blog/application-mobile-automatisation-pme) pour éliminer la double saisie.
 
 ## Quelle stack choisir pour ta PME suisse
 
 Selon ton profil, la réponse change du tout au tout.
 
-### Tu n'as pas de dev interne et tu veux aller vite
+### Tu n’as pas de dev interne et tu veux aller vite
 
 Make ou Zapier. Interface visuelle, pas de ligne de code, support accessible. Make est légèrement plus puissant pour les cas complexes, Zapier est plus rapide à prendre en main pour les cas simples.
 
-Budget : CHF 10-30/mois pour un usage PME standard.
+Budget : CHF 10-30/mois pour un usage PME standard.
 
 ### Tu as un dev ou un prestataire technique disponible
 
-n8n en self-hosted. Gratuit, open source, bien plus puissant que Make sur les cas complexes, hébergé sur ta propre infrastructure. Tes données ne quittent pas ton serveur. La courbe d'apprentissage est plus raide mais l'investissement vaut le coup.
+n8n en self-hosted. Gratuit, open source, bien plus puissant que Make sur les cas complexes, hébergé sur ta propre infrastructure. Tes données ne quittent pas ton serveur. La courbe d’apprentissage est plus raide mais l’investissement vaut le coup.
 
 ### Tu as des tâches non-structurées ou qui demandent du jugement contextuel
 
-Hermes Agent ou OpenClaw. Ces agents IA vont au-delà des règles fixes : ils décident, mémorisent, personnalisent. Coût : hébergement + API LLM, soit CHF 20-100/mois selon l'usage. Si tu veux un agent IA sur mesure plutôt que déployer toi-même un outil open source, j'ai détaillé [les vrais prix d'un agent IA en CHF](/blog/prix-agent-ia-automatisation-suisse), sans tarif caché.
+Hermes Agent ou OpenClaw. Ces agents IA vont au-delà des règles fixes : ils décident, mémorisent, personnalisent. Coût : hébergement + API LLM, soit CHF 20-100/mois selon l’usage. Si tu veux un agent IA sur mesure plutôt que déployer toi-même un outil open source, j’ai détaillé [les vrais prix d’un agent IA en CHF](/blog/prix-agent-ia-automatisation-suisse), sans tarif caché.
 
-### Tu veux d'abord apprivoiser l'IA sur tes propres documents avant d'automatiser
+### Tu veux d’abord apprivoiser l’IA sur tes propres documents avant d’automatiser
 
-Avant de te lancer dans n'importe quel workflow, **NotebookLM** de Google est un point d'entrée pragmatique : tu lui donnes tes PDFs, contrats, procédures, et il les rend interrogeables sans halluciner. Aucune config, gratuit, pédagogique.
+Avant de te lancer dans n’importe quel workflow, **NotebookLM** de Google est un point d’entrée pragmatique : tu lui donnes tes PDFs, contrats, procédures, et il les rend interrogeables sans halluciner. Aucune config, gratuit, pédagogique.
 
 ## Hermes Agent et OpenClaw, les agents IA autonomes à connaître en 2026
 
-Deux outils ont émergé en 2025-2026 et changent ce qu'une PME peut déléguer à une machine.
+Deux outils ont émergé en 2025-2026 et changent ce qu’une PME peut déléguer à une machine.
 
-**OpenClaw** a récolté plus de 100 000 étoiles sur GitHub et attiré 2 millions de visiteurs lors de son lancement. Il tourne sur ta propre machine, accessible depuis WhatsApp et Telegram. Fondé par Peter Steinberger (@steipete), créateur de PSPDFKit. Open source. Idéal pour un dirigeant solo ou une TPE qui veut un assistant personnel accessible depuis n'importe quel canal.
+**OpenClaw** a récolté plus de 100 000 étoiles sur GitHub et attiré 2 millions de visiteurs lors de son lancement. Il tourne sur ta propre machine, accessible depuis WhatsApp et Telegram. Fondé par Peter Steinberger (@steipete), créateur de PSPDFKit. Open source. Idéal pour un dirigeant solo ou une TPE qui veut un assistant personnel accessible depuis n’importe quel canal.
 
-**Hermes Agent** est construit par Nous Research, une startup reconnue dans la communauté open source qui a levé 65 millions de dollars. Plus de 61 000 étoiles GitHub, lancé en février 2026, sous licence MIT. Architecture multi-mémoire : l'agent se forge des compétences avec le temps, se souvient du contexte de chaque projet, peut déléguer à des sous-agents spécialisés. Plus adapté aux workflows d'entreprise et aux déploiements multi-utilisateurs.
+**Hermes Agent** est construit par Nous Research, une startup reconnue dans la communauté open source qui a levé 65 millions de dollars. Plus de 61 000 étoiles GitHub, lancé en février 2026, sous licence MIT. Architecture multi-mémoire : l’agent se forge des compétences avec le temps, se souvient du contexte de chaque projet, peut déléguer à des sous-agents spécialisés. Plus adapté aux workflows d’entreprise et aux déploiements multi-utilisateurs.
 
-La question n'est pas "lequel est meilleur" mais "lequel pour quel usage" :
+La question n’est pas « lequel est meilleur » mais « lequel pour quel usage" :
 
-- Assistant personnel pour le dirigeant : OpenClaw
-- Workflows d'entreprise multi-agents, tâches complexes : Hermes Agent
+- Assistant personnel pour le dirigeant : OpenClaw
+- Workflows d’entreprise multi-agents, tâches complexes : Hermes Agent
 - Les deux sont complémentaires dans une PME structurée
 
-Pour tout comprendre : [le guide détaillé sur Hermes Agent](/blog/hermes-agent-ia-pme) et [le guide complet sur OpenClaw](/blog/openclaw-pme-suisse).
+Pour tout comprendre : [le guide détaillé sur Hermes Agent](/blog/hermes-agent-ia-pme) et [le guide complet sur OpenClaw](/blog/openclaw-pme-suisse).
 
-## Bilan honnête, ce que l'automatisation ne peut pas faire
+## Bilan honnête, ce que l’automatisation ne peut pas faire
 
-Les articles marketing ne te diront pas ça. Il y a trois zones où il vaut mieux s'abstenir : un processus que tu ne sais pas décrire en 5 étapes précises, une tâche qui revient moins de 4 fois par mois, et tout ce qui demande du jugement humain : négociation commerciale, conflit client, décision stratégique. L'automatisation rend un bon processus excellent, et un processus médiocre médiocre à grande échelle.
+Les articles marketing ne te diront pas ça. Il y a trois zones où il vaut mieux s’abstenir : un processus que tu ne sais pas décrire en 5 étapes précises, une tâche qui revient moins de 4 fois par mois, et tout ce qui demande du jugement humain : négociation commerciale, conflit client, décision stratégique. L’automatisation rend un bon processus excellent, et un processus médiocre médiocre à grande échelle.
 
-Il y a aussi ce que personne n'annonce dans le devis : la configuration initiale à amortir, la maintenance quand les APIs changent, et la dépendance à un fournisseur qui peut revoir ses tarifs du jour au lendemain.
+Il y a aussi ce que personne n’annonce dans le devis : la configuration initiale à amortir, la maintenance quand les APIs changent, et la dépendance à un fournisseur qui peut revoir ses tarifs du jour au lendemain.
 
-J'ai vu des dirigeants passer plus de temps à maintenir leurs bots qu'à servir leurs clients, parce qu'ils avaient automatisé trop vite, trop large, sans plan de maintenance.
+J’ai vu des dirigeants passer plus de temps à maintenir leurs bots qu’à servir leurs clients, parce qu’ils avaient automatisé trop vite, trop large, sans plan de maintenance.
 
-Pour le bilan complet, avec les coûts cachés chiffrés en CHF et les signaux d'alerte : [avantages et limites réels de l'automatisation pour PME](/blog/avantages-limites-automatisation-pme).
+Pour le bilan complet, avec les coûts cachés chiffrés en CHF et les signaux d’alerte : [avantages et limites réels de l’automatisation pour PME](/blog/avantages-limites-automatisation-pme).
 
 ## Par où commencer concrètement
 
-Le plan tient en trois temps : deux heures d'audit pour lister et scorer tes tâches répétitives, une heure pour choisir celle qui sort en tête, puis une à deux semaines pour l'automatiser et mesurer le temps réellement gagné. Make ou Zapier si tu n'as pas de dev, n8n self-hosted si tu as un prestataire technique et que tu veux garder tes données chez toi.
+Le plan tient en trois temps : deux heures d’audit pour lister et scorer tes tâches répétitives, une heure pour choisir celle qui sort en tête, puis une à deux semaines pour l’automatiser et mesurer le temps réellement gagné. Make ou Zapier si tu n’as pas de dev, n8n self-hosted si tu as un prestataire technique et que tu veux garder tes données chez toi.
 
-Une première automatisation opérationnelle en moins de 2 semaines est réaliste, à condition que le processus soit bien choisi. C'est tout l'enjeu de l'étape 1, que [le guide de priorisation détaille étape par étape](/blog/comment-choisir-quoi-automatiser-pme).
+Une première automatisation opérationnelle en moins de 2 semaines est réaliste, à condition que le processus soit bien choisi. C’est tout l’enjeu de l’étape 1, que [le guide de priorisation détaille étape par étape](/blog/comment-choisir-quoi-automatiser-pme).
 
-Si tu préfères déléguer plutôt que tout configurer toi-même, je t'accompagne comme [consultant IA pour PME romandes](/consultant-ia) : du cadrage des processus jusqu'au déploiement et à la maintenance, c'est le pendant opérationnel de ce guide.
+Si tu préfères déléguer plutôt que tout configurer toi-même, je t’accompagne comme [consultant IA pour PME romandes](/consultant-ia) : du cadrage des processus jusqu’au déploiement et à la maintenance, c’est le pendant opérationnel de ce guide.
 
 Si tu veux valider quels processus ont le meilleur ROI dans ton cas spécifique, un appel de 30 minutes suffit.
 
@@ -170,8 +170,8 @@ Si tu veux valider quels processus ont le meilleur ROI dans ton cas spécifique,
 
 ## Sources et références
 
-- McKinsey Global Institute, *A future that works: Automation, employment, and productivity*
-- Hermes Agent officiel : https://hermes-agent.nousresearch.com
-- OpenClaw officiel : https://openclaw.ai
-- OpenClaw, Introducing OpenClaw : https://openclaw.ai/blog/introducing-openclaw
-- Hermes Agent guide 2026 : https://virtualuncle.com/hermes-agent-complete-guide-2026/
+- McKinsey Global Institute, *A future that works : Automation, employment, and productivity*
+- Hermes Agent officiel : https://hermes-agent.nousresearch.com
+- OpenClaw officiel : https://openclaw.ai
+- OpenClaw, Introducing OpenClaw : https://openclaw.ai/blog/introducing-openclaw
+- Hermes Agent guide 2026 : https://virtualuncle.com/hermes-agent-complete-guide-2026/

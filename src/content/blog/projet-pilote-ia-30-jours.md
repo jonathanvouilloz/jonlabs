@@ -24,19 +24,19 @@ faqs:
     answer: "Ce n'est pas recommandé pour une petite structure. Un seul cas d'usage à la fois garde le référent interne concentré et permet une mesure propre des KPI, sans diluer l'attention sur plusieurs fronts."
 ---
 
-Un **projet pilote IA** se joue en 30 jours, pas en 6 mois de comité : choisir un seul cas d'usage, le cadrer en une ou deux réunions, fixer 2 à 3 KPI avant de démarrer, puis mesurer. Pas de service informatique dédié requis pour suivre cette méthode : c'est justement pensé pour une PME romande de 1 à 15 personnes qui n'en a pas.
+Un **projet pilote IA** se joue en 30 jours, pas en 6 mois de comité : choisir un seul cas d’usage, le cadrer en une ou deux réunions, fixer 2 à 3 KPI avant de démarrer, puis mesurer. Pas de service informatique dédié requis pour suivre cette méthode : c’est justement pensé pour une PME romande de 1 à 15 personnes qui n’en a pas.
 
-La majorité des projets pilotes IA ne passent jamais en production. Pas parce que la technologie ne fonctionne pas, mais parce que le cadrage initial rate l'un de trois points : un cas d'usage mal choisi, des données de test non représentatives, ou l'absence de critères de succès fixés avant le lancement. Le [guide complet pour mettre l'IA en place dans ton entreprise](/guides/mettre-en-place-ia-entreprise-guide) couvre la démarche globale, de la cartographie des processus au déploiement complet ; cet article-ci se concentre sur l'étape charnière : le **POC IA** qui doit prouver que ça vaut le coup avant d'aller plus loin.
+La majorité des projets pilotes IA ne passent jamais en production. Pas parce que la technologie ne fonctionne pas, mais parce que le cadrage initial rate l’un de trois points : un cas d’usage mal choisi, des données de test non représentatives, ou l’absence de critères de succès fixés avant le lancement. Le [guide complet pour mettre l’IA en place dans ton entreprise](/guides/mettre-en-place-ia-entreprise-guide) couvre la démarche globale, de la cartographie des processus au déploiement complet ; cet article-ci se concentre sur l’étape charnière : le **POC IA** qui doit prouver que ça vaut le coup avant d’aller plus loin.
 
-![Cycle d'un projet pilote IA en 30 jours pour PME sans DSI](/images/blog/projet-pilote-ia-30-jours.webp)
+![Cycle d’un projet pilote IA en 30 jours pour PME sans DSI](/images/blog/projet-pilote-ia-30-jours.webp)
 
-> **L'essentiel en bref**
+> **L’essentiel en bref**
 >
-> - Un projet pilote IA tient en 30 jours : choisir le cas, cadrer en 1-2 réunions, fixer les KPI, mesurer.
-> - La majorité des projets pilotes IA échouent faute de cas d'usage bien choisi ou de KPI définis à l'avance.
-> - Pas besoin de DSI : un dirigeant ou un référent interne porte le pilote directement, sans comité de pilotage.
+> - Un projet pilote IA tient en 30 jours : choisir le cas, cadrer en 1-2 réunions, fixer les KPI, mesurer.
+> - La majorité des projets pilotes IA échouent faute de cas d’usage bien choisi ou de KPI définis à l’avance.
+> - Pas besoin de DSI : un dirigeant ou un référent interne porte le pilote directement, sans comité de pilotage.
 > - 2 à 3 KPI simples suffisent, fixés avant le lancement, jamais reconstruits après coup pour justifier le résultat.
-> - Un pilote qui atteint ses KPI se généralise ensuite sur 8 semaines, cas d'usage suivant après cas d'usage suivant.
+> - Un pilote qui atteint ses KPI se généralise ensuite sur 8 semaines, cas d’usage suivant après cas d’usage suivant.
 
 ---
 
@@ -54,11 +54,11 @@ Un projet pilote IA bien construit évite ces trois pièges dès le départ, pas
 
 ## Choisir le bon cas pour un pilote de 30 jours
 
-Le bon cas d'usage pour un pilote de 30 jours combine trois critères : un volume suffisant pour mesurer un gain réel, un risque limité si le résultat n'est pas concluant, et des données réelles disponibles dès le premier jour.
+Le bon cas d’usage pour un pilote de 30 jours combine trois critères : un volume suffisant pour mesurer un gain réel, un risque limité si le résultat n’est pas concluant, et des données réelles disponibles dès le premier jour.
 
-Le **volume** compte parce qu'un pilote sur une tâche qui revient deux fois par mois ne génère jamais assez de données pour juger quoi que ce soit en 30 jours. Vise une tâche qui revient au moins plusieurs fois par semaine : tri d'emails entrants, relance de factures impayées, réponse aux questions récurrentes des clients. Le **risque limité** compte tout autant : si l'agent se trompe sur un cas pilote, la conséquence doit rester gérable, un email mal trié qu'un humain rattrape, pas une erreur de facturation qui part directement chez un client.
+Le **volume** compte parce qu’un pilote sur une tâche qui revient deux fois par mois ne génère jamais assez de données pour juger quoi que ce soit en 30 jours. Vise une tâche qui revient au moins plusieurs fois par semaine : tri d’emails entrants, relance de factures impayées, réponse aux questions récurrentes des clients. Le **risque limité** compte tout autant : si l’agent se trompe sur un cas pilote, la conséquence doit rester gérable, un email mal trié qu’un humain rattrape, pas une erreur de facturation qui part directement chez un client.
 
-Deux erreurs de sélection reviennent souvent à ce stade. La première : viser un cas trop ambitieux dès le départ, un processus qui touche plusieurs services et nécessite une intégration lourde : ce genre de cas prend des mois à cadrer, pas 30 jours. La seconde erreur, moins visible : choisir un cas trop anecdotique, une tâche si rare ou si mineure que même un succès complet du pilote ne convainc personne en interne. Entre les deux, le bon cas d'usage se trouve dans une tâche répétitive, à volume réel, dont l'échec ne coûte rien de grave.
+Deux erreurs de sélection reviennent souvent à ce stade. La première : viser un cas trop ambitieux dès le départ, un processus qui touche plusieurs services et nécessite une intégration lourde : ce genre de cas prend des mois à cadrer, pas 30 jours. La seconde erreur, moins visible : choisir un cas trop anecdotique, une tâche si rare ou si mineure que même un succès complet du pilote ne convainc personne en interne. Entre les deux, le bon cas d’usage se trouve dans une tâche répétitive, à volume réel, dont l’échec ne coûte rien de grave.
 
 ---
 
@@ -74,13 +74,13 @@ Cette absence de comité n'est pas un raccourci risqué, c'est justement ce qui 
 
 ## Les KPI à fixer avant de démarrer
 
-Fixer 2 à 3 **KPI** avant de lancer le pilote, jamais après, garantit une mesure honnête du résultat plutôt qu'une justification a posteriori.
+Fixer 2 à 3 **KPI** avant de lancer le pilote, jamais après, garantit une mesure honnête du résultat plutôt qu’une justification a posteriori.
 
-Trois indicateurs suffisent dans la grande majorité des cas. Le temps gagné, mesuré en heures libérées par semaine sur la tâche concernée. Le taux d'erreur, c'est-à-dire la proportion de cas que l'agent traite mal ou transfère à tort à un humain. La satisfaction de l'équipe qui utilise l'agent au quotidien, souvent négligée alors qu'elle conditionne l'adoption réelle une fois le pilote terminé. Ces trois KPI se mesurent facilement sans outil de suivi complexe : un tableau partagé et un point hebdomadaire de dix minutes suffisent sur 30 jours.
+Trois indicateurs suffisent dans la grande majorité des cas. Le temps gagné, mesuré en heures libérées par semaine sur la tâche concernée. Le taux d’erreur, c’est-à-dire la proportion de cas que l’agent traite mal ou transfère à tort à un humain. La satisfaction de l’équipe qui utilise l’agent au quotidien, souvent négligée alors qu’elle conditionne l’adoption réelle une fois le pilote terminé. Ces trois KPI se mesurent facilement sans outil de suivi complexe : un tableau partagé et un point hebdomadaire de dix minutes suffisent sur 30 jours.
 
-Pour transformer le temps gagné en décision chiffrée, la méthode de [calcul du gain de temps réel d'une automatisation](/blog/calculer-gain-temps-automatisation) applique un **coût horaire suisse chargé**, généralement entre CHF 60 et 120, plutôt qu'un benchmark français sans rapport avec la réalité romande. Un pilote qui libère 5 heures par semaine sur une tâche administrative, à CHF 80 de l'heure, représente déjà **CHF 1'600** par mois de gain mesurable, largement de quoi trancher objectivement à la fin des 30 jours.
+Pour transformer le temps gagné en décision chiffrée, la méthode de [calcul du gain de temps réel d’une automatisation](/blog/calculer-gain-temps-automatisation) applique un **coût horaire suisse chargé**, généralement entre CHF 60 et 120, plutôt qu’un benchmark français sans rapport avec la réalité romande. Un pilote qui libère 5 heures par semaine sur une tâche administrative, à CHF 80 de l’heure, représente déjà **CHF 1'600** par mois de gain mesurable, largement de quoi trancher objectivement à la fin des 30 jours.
 
-L'erreur classique à ce stade : fixer les KPI après avoir vu les premiers résultats, pour coller au chiffre obtenu. Un KPI choisi après coup ne prouve rien à personne, ni au dirigeant, ni à l'équipe qui doit encore adopter l'outil au quotidien.
+L’erreur classique à ce stade : fixer les KPI après avoir vu les premiers résultats, pour coller au chiffre obtenu. Un KPI choisi après coup ne prouve rien à personne, ni au dirigeant, ni à l’équipe qui doit encore adopter l’outil au quotidien.
 
 ---
 
@@ -96,25 +96,25 @@ Une fois ces trois conditions réunies, la généralisation suit une logique dif
 
 ## FAQ sur le projet pilote IA
 
-### Combien de temps doit durer un projet pilote IA ?
+### Combien de temps doit durer un projet pilote IA ?
 
-30 jours suffisent pour la majorité des cas d'usage en PME : assez long pour accumuler un volume de données représentatif, assez court pour garder l'attention de l'équipe et du dirigeant sur le suivi quotidien.
+30 jours suffisent pour la majorité des cas d’usage en PME : assez long pour accumuler un volume de données représentatif, assez court pour garder l’attention de l’équipe et du dirigeant sur le suivi quotidien.
 
-### Faut-il une DSI pour lancer un projet pilote IA ?
+### Faut-il une DSI pour lancer un projet pilote IA ?
 
 Non. Dans une structure de 1 à 15 personnes, le dirigeant ou un référent interne qui connaît le processus concerné suffit à porter le pilote, sans comité de pilotage ni service informatique dédié.
 
-### Combien de KPI faut-il suivre pendant un pilote IA ?
+### Combien de KPI faut-il suivre pendant un pilote IA ?
 
-2 à 3 KPI simples, fixés avant le lancement : le temps gagné, le taux d'erreur, et l'adhésion de l'équipe qui utilise l'agent au quotidien.
+2 à 3 KPI simples, fixés avant le lancement : le temps gagné, le taux d’erreur, et l’adhésion de l’équipe qui utilise l’agent au quotidien.
 
-### Que faire si le pilote IA n'atteint pas ses KPI au bout de 30 jours ?
+### Que faire si le pilote IA n’atteint pas ses KPI au bout de 30 jours ?
 
-Analyser lequel des trois piliers a manqué (cas d'usage, données réelles ou critères de succès) plutôt que d'abandonner l'idée d'automatisation en général. Souvent, un ajustement du périmètre suffit pour relancer un second pilote plus ciblé.
+Analyser lequel des trois piliers a manqué (cas d’usage, données réelles ou critères de succès) plutôt que d’abandonner l’idée d’automatisation en général. Souvent, un ajustement du périmètre suffit pour relancer un second pilote plus ciblé.
 
-### Peut-on lancer plusieurs pilotes IA en même temps ?
+### Peut-on lancer plusieurs pilotes IA en même temps ?
 
-Ce n'est pas recommandé pour une petite structure. Un seul cas d'usage à la fois garde le référent interne concentré et permet une mesure propre des KPI, sans diluer l'attention sur plusieurs fronts.
+Ce n’est pas recommandé pour une petite structure. Un seul cas d’usage à la fois garde le référent interne concentré et permet une mesure propre des KPI, sans diluer l’attention sur plusieurs fronts.
 
 ---
 
@@ -131,5 +131,5 @@ Si tu hésites encore entre te lancer seul ou te faire accompagner sur le cadrag
 ## Sources et Références
 
 - Méthode terrain Jon Labs, observée sur des projets pilotes IA en PME romande (fiduciaire, régie, commerce de détail), aucune source externe utilisée pour cet article.
-- [Calculer le gain de temps réel d'une automatisation](/blog/calculer-gain-temps-automatisation)
-- [Déployer un agent IA : la feuille de route en 8 semaines](/blog/implementer-agent-ia-etapes)
+- [Calculer le gain de temps réel d’une automatisation](/blog/calculer-gain-temps-automatisation)
+- [Déployer un agent IA : la feuille de route en 8 semaines](/blog/implementer-agent-ia-etapes)
