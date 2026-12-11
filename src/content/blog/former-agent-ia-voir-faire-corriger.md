@@ -33,11 +33,11 @@ Je l’applique depuis octobre sur Jerry, l’agent Hermes qui prépare les rép
 
 > **L’essentiel en bref**
 >
-> – Une compétence s’apprend en boucle : voir un exemple, faire soi-même, être corrigé vite. Deux études connues le montrent chez l’humain.
-> – Pour un agent, le plus efficace, ce sont de vraies réponses de ton équipe : elles font disparaître le ton robot.
-> – L’agent doit travailler sur de vrais cas dès le début, en brouillon, avec un humain qui valide chaque envoi.
-> – Le modèle ne change jamais. Une correction qui n’est pas écrite dans sa mémoire ou sa base de connaissances est perdue.
-> – Un chiffre simple, la part des brouillons envoyés sans correction, dit quand lâcher la main, sujet par sujet.
+> - Une compétence s’apprend en boucle : voir un exemple, faire soi-même, être corrigé vite. Deux études connues le montrent chez l’humain.
+> - Pour un agent, le plus efficace, ce sont de vraies réponses de ton équipe : elles font disparaître le ton robot.
+> - L’agent doit travailler sur de vrais cas dès le début, en brouillon, avec un humain qui valide chaque envoi.
+> - Le modèle ne change jamais. Une correction qui n’est pas écrite dans sa mémoire ou sa base de connaissances est perdue.
+> - Un chiffre simple, la part des brouillons envoyés sans correction, dit quand lâcher la main, sujet par sujet.
 
 > **La version courte est sur X.** J’ai résumé cette méthode en petit guide, sans les études ni la FAQ, sur [mon compte X](https://x.com/jonvolio). Ici, je vais au fond : les études, le cas complet, les coûts et les limites.
 
@@ -100,7 +100,7 @@ Ce qui a changé les choses : donner à l’IA de vrais mails envoyés par Mea
 
 Même logique pour les faits. Jerry a parcouru le site de Wildcat et en a tiré un wiki : des fichiers texte courts, une page par sujet, chaque fait avec sa source. Quand un client demande le prix de dix séances, le brouillon dit 3000 bahts parce que ce prix est écrit dans le wiki. Et quand un prix, un créneau ou une promesse n’a pas de source, le brouillon le dit et la question part à Meaw.
 
-**À retenir pour ton agent : ** rassemble une dizaine de vraies réponses de la personne qui répond d’habitude, sur les demandes les plus fréquentes. Choisis les bonnes : l’agent copie aussi les défauts.
+**À retenir pour ton agent :** rassemble une dizaine de vraies réponses de la personne qui répond d’habitude, sur les demandes les plus fréquentes. Choisis les bonnes : l’agent copie aussi les défauts.
 
 ### Faire : des brouillons sur de vrais mails dès le premier jour
 
@@ -110,7 +110,7 @@ Il ne peut rien envoyer seul. C’est voulu, et c’est aussi ce qui rend la pra
 
 Il y a eu une boucle plus courte avant celle-ci, pour choisir le modèle d’IA. J’ai testé plusieurs modèles bon marché sur 10 vraies demandes. GLM 5.3 a gagné : le plus rapide, et aucune réponse cassée. Une boucle courte comme celle-là va vite mais reste artificielle. La vraie formation, ce sont les mails de tous les jours.
 
-**À retenir pour ton agent : ** commence en mode brouillon sur tes vrais cas, avec une validation humaine avant chaque envoi. Prévois au moins deux semaines.
+**À retenir pour ton agent :** commence en mode brouillon sur tes vrais cas, avec une validation humaine avant chaque envoi. Prévois au moins deux semaines.
 
 ### Corriger : trois boutons et une phrase
 
@@ -124,7 +124,7 @@ Et surtout, on peut parler à Jerry dans le groupe. Par exemple : « Jerry, 
 
 Pour que le retour arrive vite, comme le demande Scott, une carte sans clic depuis 24 heures revient chaque matin en bas du groupe, avec le nombre de jours d’attente. Rien ne s’endort.
 
-**Le piège à éviter : ** corriger le brouillon directement dans la boîte mail, sans rien dire à l’agent. La réponse part juste, mais Jerry n’en sait rien et refera la même erreur. C’est corriger une copie sans jamais la rendre à l’élève.
+**Le piège à éviter :** corriger le brouillon directement dans la boîte mail, sans rien dire à l’agent. La réponse part juste, mais Jerry n’en sait rien et refera la même erreur. C’est corriger une copie sans jamais la rendre à l’élève.
 
 ### Mesurer : la note du lundi
 
@@ -134,7 +134,7 @@ Ce chiffre fait deux choses. Il montre si la formation avance. Et il dit quand l
 
 C’est la logique de Scott jusqu’au bout : beaucoup d’aide au début, puis de moins en moins, au rythme des progrès. L’agent gagne son autonomie sujet par sujet.
 
-> **Tu veux un agent formé de cette façon ? ** Les exemples, le wiki, le mode brouillon, les deux semaines de rodage et la note du lundi : c’est la méthode que j’applique quand je mets en place mon [agent IA sur mesure Hermès](/hermes) dans une entreprise. [Discuter de votre projet](/contact ? utm_source=blog&utm_medium=article&utm_campaign=former-agent-ia-voir-faire-corriger-milieu)
+> **Tu veux un agent formé de cette façon ?** Les exemples, le wiki, le mode brouillon, les deux semaines de rodage et la note du lundi : c’est la méthode que j’applique quand je mets en place mon [agent IA sur mesure Hermès](/hermes) dans une entreprise. [Discuter de ton projet →](/contact?utm_source=blog&utm_medium=article&utm_campaign=former-agent-ia-voir-faire-corriger-milieu)
 
 ## Les deux réglages de la boucle
 
@@ -192,7 +192,7 @@ Un agent IA progresse quand on le forme. Montre-lui de vrais exemples. Fais-le t
 
 Si tu te demandes par quel outil commencer, [l’article sur Hermes Agent pour les PME](/blog/hermes-agent-ia-pme) explique ce qu’il fait et ce qu’il coûte, et [le guide d’installation d’Hermes](/blog/installer-hermes-agent) le met en route sur ton serveur. Et si tu préfères qu’on le fasse ensemble, c’est l’objet de [l’offre Hermès](/hermes).
 
-[**Discuter de ton projet →**](/contact ? utm_source=blog&utm_medium=article&utm_campaign=former-agent-ia-voir-faire-corriger)
+[**Discuter de ton projet →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=former-agent-ia-voir-faire-corriger)
 
 ---
 

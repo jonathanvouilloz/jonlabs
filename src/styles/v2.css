@@ -430,7 +430,7 @@
 
 /* Page article B · Magazine centré. Le corps garde .co-prose (blueprint.css) : alias de ses tokens + titres v2. */
 .v2-art-head { padding: clamp(56px, 8vw, 104px) var(--pad); text-align: center; display: grid; justify-items: center; }
-.v2-art-head .v2-h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1; margin: 0 0 22px; max-width: 18ch; }
+.v2-art-head .v2-h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1; margin: 0 0 22px; max-width: 26ch; }
 .v2-art-head .v2-meta { justify-content: center; }
 .v2-art-head .v2-meta a:hover, .v2-art-head .v2-tags a:hover { color: var(--ink); text-decoration: underline; }
 .v2-art-img img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; }
