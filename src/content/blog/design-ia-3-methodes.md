@@ -2,7 +2,7 @@
 title: "Design IA : 3 méthodes pour des interfaces qui ont du style"
 h1: "Design IA : 3 méthodes testées pour un agent de code qui livre des interfaces soignées"
 description: "Test de 5 skills de design (temps, coût), références copiées d'un site, composants Zag.js et Ark UI. Regarde la vidéo et lis la méthode."
-pubDate: 2026-12-14T17:00:00Z
+pubDate: 2026-12-14T16:00:00Z
 author: "Jon"
 image:
   url: "/images/blog/design-ia-3-methodes.webp"
