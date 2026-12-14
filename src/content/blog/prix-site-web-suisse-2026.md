@@ -148,6 +148,8 @@ Les templates (Framer, Webflow, Astro) c'est comme IKEA : c'est bien, c'est beau
 
 Le design custom, c'est l'artisan qui te fait une table en bois massif avec tes dimensions exactes. Ça prend plus de temps, donc ça coûte plus.
 
+Et si tu construis ton site avec un agent de code, j’ai testé [trois méthodes de design IA](/blog/design-ia-3-methodes) pour sortir du rendu générique.
+
 ### 3. Les fonctionnalités spécifiques
 
 - Réservation en ligne ?

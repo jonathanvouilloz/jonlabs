@@ -82,7 +82,7 @@ Les études de Scott portent sur des humains. Un agent IA n’a pas de cerveau, 
 - ses **exemples** (les réponses de référence) ;
 - sa **base de connaissances** (les faits : prix, horaires, conditions) ;
 - sa **mémoire** (les règles apprises en route) ;
-- ses **procédures**, qu’Hermes appelle des skills et qu’il s’écrit lui-même quand il réussit un travail ([documentation Hermes](https://hermes-agent.nousresearch.com/docs)).
+- ses **procédures**, qu’Hermes appelle des skills et qu’il s’écrit lui-même quand il réussit un travail ([documentation Hermes](https://hermes-agent.nousresearch.com/docs)). Le même mot désigne les [skills de design d’un agent de code](/blog/design-ia-3-methodes).
 
 Former un agent, c’est remplir et corriger ces quatre documents. Une correction qui n’arrive dans aucun d’eux est perdue.
 

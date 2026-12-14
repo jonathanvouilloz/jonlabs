@@ -10,7 +10,7 @@ function pendingSlugs() {
   const set = new Set();
   for (const file of readdirSync(DIR).filter((f) => /\.mdx?$/.test(f))) {
     const raw = readFileSync(`${DIR}/${file}`, 'utf-8').slice(0, 3000);
-    const date = raw.match(/^pubDate:\s*['"]?(\d{4}-\d{2}-\d{2})/m)?.[1];
+    const date = raw.match(/^pubDate:\s*['"]?(\d{4}-\d{2}-\d{2}(?:T[\d:.]+Z)?)/m)?.[1];
     const draft = /^draft:\s*true/m.test(raw);
     if (draft || (date && new Date(date).getTime() > now)) set.add(file.replace(/\.mdx?$/, ''));
   }

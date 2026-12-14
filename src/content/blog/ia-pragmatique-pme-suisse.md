@@ -140,7 +140,7 @@ Celui-là est spécifique à mon métier de dev, mais il illustre bien le princi
 L’IA m’aide à :
 
 - **Debugger plus vite** : je colle l’erreur, elle m’explique le problème et propose des solutions
-- **Générer du code « boilerplate"** : les structures répétitives que je fais 100 fois par an, [les skills de Anthropic](https://support.claude.com/en/articles/12512176-what-are-skills) illustrent la puissance de l’IA
+- **Générer du code « boilerplate"** : les structures répétitives que je fais 100 fois par an, [les skills de Anthropic](https://support.claude.com/en/articles/12512176-what-are-skills) illustrent la puissance de l’IA, et j’ai testé ceux qui servent au [design IA](/blog/design-ia-3-methodes)
 - **Explorer des solutions techniques** : « Comment connecter X à Y ? » avec des exemples de code
 
 Ma productivité a clairement augmenté, mais attention à ne pas tomber dans le piège de l’objet brillant. Le code généré brut est rarement utilisable tel quel pour des projets de grande envergue, mais pour du proto, du MVP, c’est LARGEMENT suffisant. On réduit la friction au max.
