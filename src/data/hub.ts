@@ -1,8 +1,10 @@
 // Hub de la home v2 : contenus choisis à la main (pas d'API — X est payant, le flux RSS YouTube répond 404).
 // shortcut: liste manuelle, à remplacer par un fetch au build si la mise à jour devient pénible.
 
-// Toutes les vidéos longues de youtube.com/@jonvolio, la plus récente en premier (relevé yt-dlp du 2026-11-30, shorts exclus).
+// Toutes les vidéos longues de youtube.com/@jonvolio, la plus récente en premier (relevé yt-dlp du 2026-12-15, shorts exclus).
 export const videos = [
+  { id: 'WJg2--e1XVY', date: '2026-12-14', duration: '28:25', title: 'Je copie un site de A à Z grâce à l\'IA' },
+  { id: 'whYaeTE3Qi0', date: '2026-12-07', duration: '35:28', title: 'L\'IA déboussole les développeurs en 2026' },
   { id: 'sQEOCIvJSC0', date: '2026-11-29', duration: '23:38', title: 'Je teste Nod, le concurrent de Hermes, GrokBot et OpenBot ?' },
   { id: 'ruS_zty2qYU', date: '2026-11-21', duration: '32:24', title: 'OpenBot gère mes rendez-vous depuis mon téléphone - Agenda, Gmail et agent IA (Partie 2)' },
   { id: 'mYakiXsKi1o', date: '2026-11-18', duration: '20:49', title: 'On teste OpenBot, l\'agent IA qui révolutionne le game ?' },
