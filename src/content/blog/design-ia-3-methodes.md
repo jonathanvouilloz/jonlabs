@@ -13,7 +13,7 @@ featured: false
 draft: false
 readingTime: 10
 youtubeId: "WJg2--e1XVY"
-youtubeTitle: "Copie n'importe quel site avec ton IA (outil gratuit)"
+youtubeTitle: "Je copie un site de A à Z grâce à l'IA"
 faqs:
   - question: "Quel skill de design choisir pour Claude Code ?"
     answer: "Ça dépend de ce que tu veux. Pour une page propre en 3 minutes, Taste Skill. Pour des interactions soignées, les skills d'Emil Kowalski. Mes mesures portent sur une seule page : prends-les comme un point de départ."
