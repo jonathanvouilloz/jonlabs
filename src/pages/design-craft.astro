@@ -1,0 +1,180 @@
+---
+// Lead magnet « design-craft » : un e-mail contre le lien du skill. Envoi Web3Forms, même clé que ContactSteps.
+// shortcut: les inscrits arrivent par e-mail, sans liste ni désinscription automatique ; brancher un outil d'envoi avant le premier e-mail mensuel.
+// shortcut: le lien est dans le HTML de la page (verrou de principe, le dépôt est public) ; l'envoyer par e-mail s'il doit être vraiment protégé.
+import V2Page from '../layouts/V2Page.astro';
+import YtPlay from '../components/v2/YtPlay.astro';
+import { videos } from '../data/hub';
+
+const repo = 'https://github.com/jonathanvouilloz/jonv-skills/tree/main/skills/design-craft';
+const cmd = 'npx skills add jonathanvouilloz/jonv-skills --skill design-craft';
+const video = videos.find((v) => v.id === 'WJg2--e1XVY')!;
+const shots = [
+  { img: 'produit', t: 'Le produit bouge dès le haut de page', alt: 'Fenêtre de démonstration animée avec un terminal posé devant' },
+  { img: 'capture', t: 'De vraies captures, en grand', alt: 'Gros plan sur une capture : un visage sous des fleurs bleues et le titre Create\\Studio' },
+  { img: 'systeme', t: 'Une police neutre, une seule couleur forte', alt: 'Panneau sombre à onglets, avec un trait vert sous l\'onglet actif' },
+];
+---
+
+<V2Page
+  title="design-craft : mon skill de design pour agents de code"
+  description="Récupère gratuitement design-craft, le skill de design que j'utilise avec Claude Code, et reçois chaque mois mes astuces IA."
+>
+  <section class="r" id="recevoir"><div class="w dc-grid">
+    <div class="dc-txt">
+      <h1 class="v2-h1">Mon skill de design. <span>Gratuit.</span></h1>
+      <p>design-craft, pour ton agent de code.</p>
+    </div>
+
+    <div class="dc-box">
+      <form class="v2-form" data-lead>
+        <input type="hidden" name="access_key" value="3f64c7a1-46b9-4524-8e78-47524896d467" />
+        <input type="hidden" name="subject" value="Lead magnet design-craft : nouvelle inscription" />
+        <input type="hidden" name="from_name" value="Jon Labs Lead magnet" />
+        <input type="hidden" name="Accord" value="Skill design-craft + e-mail mensuel astuces et tips IA" />
+        <input type="checkbox" name="botcheck" class="dc-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="dc-line">
+          <input type="email" name="email" autocomplete="email" placeholder="Ton e-mail" aria-label="Ton e-mail" required />
+          <button class="v2-btn">Recevoir le skill</button>
+        </div>
+        <p class="dc-err" role="alert"></p>
+        <p class="dc-legal">Reçois chaque mois en bonus mes astuces et tips IA. Désinscription quand tu veux. <a href="/mentions-legales#confidentialite">Confidentialité</a></p>
+      </form>
+
+      <div class="dc-done" hidden>
+        <h2 tabindex="-1">C'est débloqué.</h2>
+        <pre><code>{cmd}</code></pre>
+        <div class="dc-acts">
+          <a href={repo} class="v2-btn" target="_blank" rel="noopener"><i class="ri-github-fill" aria-hidden="true"></i> <span>Voir sur GitHub</span></a>
+          <button type="button" class="v2-btn v2-btn-ghost" data-copy={cmd} aria-live="polite">Copier la commande</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="dc-demo">
+      <div class="dc-frame">
+        <video src="/videos/design-craft-demo.mp4" poster="/images/design-craft/poster.webp" width="1200" height="750" muted loop playsinline preload="none" aria-label="Défilement d'une page sombre produite par design-craft"></video>
+        <button type="button" data-toggle aria-label="Lire la démo"><i class="ri-play-fill" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="r" aria-label="La page de démo en détail"><div class="w dc-shots">
+    {shots.map((s) => (
+      <figure>
+        <img src={`/images/design-craft/${s.img}.webp`} alt={s.alt} width="960" height="720" loading="lazy" />
+        <figcaption>{s.t}</figcaption>
+      </figure>
+    ))}
+  </div></section>
+
+  <section class="r"><div class="w dc-video">
+    <YtPlay id={video.id} title={video.title} q="maxresdefault" />
+    <div>
+      <h2 class="v2-h2">Le test complet en vidéo</h2>
+      <p>Je compare cinq skills de design sur la même page, puis je copie un site de A à Z. Le mien est le plus lent et le plus cher&nbsp;: 16&nbsp;minutes et 7,01&nbsp;$ pour la page ci-dessus.</p>
+      <a href="#recevoir" class="v2-btn"><span>Débloquer le skill</span> <i class="ri-arrow-up-line" aria-hidden="true"></i></a>
+    </div>
+  </div></section>
+</V2Page>
+
+<style is:global>
+  .v2 .dc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'txt demo' 'box demo'; align-content: center; column-gap: 56px; min-height: min(720px, calc(100svh - 64px)); padding: 64px var(--pad); overflow: hidden; background: var(--ink); color: #fff; }
+  .v2 .dc-txt { grid-area: txt; align-self: end; }
+  .v2 .dc-txt .v2-h1 { margin: 0; font-size: clamp(2.6rem, 5vw, 4.4rem); line-height: 1; }
+  .v2 .dc-txt .v2-h1 span { color: var(--accent); }
+  .v2 .dc-txt p { margin: 20px 0 0; font-size: 1.15rem; color: #B4B8BC; }
+  .v2 .dc-box { grid-area: box; align-self: start; margin-top: 32px; min-width: 0; }
+  .v2 .dc-line { display: flex; gap: 10px; }
+  .v2 .dc-line input { flex: 1; min-width: 0; font: inherit; color: #fff; background: transparent; padding: 13px 20px; border: 1px solid #7C8186; border-radius: 999px; }
+  .v2 .dc-line input::placeholder { color: #A9ADB1; }
+  .v2 .dc-line input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,217,163,.25); }
+  .v2 .dc-box .v2-btn { margin: 0; border: 1px solid transparent; background: var(--accent); color: var(--ink) !important; }
+  .v2 .dc-box .v2-btn:hover { background: #fff; }
+  .v2 .dc-box .v2-btn-ghost { border-color: #7C8186; background: transparent; color: #fff !important; }
+  .v2 .dc-box .v2-btn-ghost:hover { background: rgba(255,255,255,.1); }
+
+  .v2 .dc-demo { grid-area: demo; align-self: center; perspective: 1600px; }
+  .v2 .dc-frame { position: relative; width: 112%; border-radius: 14px; overflow: hidden; background: #0B0D10; border: 1px solid rgba(255,255,255,.14); box-shadow: 0 0 120px -10px rgba(0,217,163,.28); transform: rotateY(-20deg) rotateX(7deg) rotateZ(3deg); }
+  .v2 .dc-frame video { display: block; width: 100%; height: auto; }
+  .v2 .dc-frame button { position: absolute; left: 14px; bottom: 14px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; color: rgba(255,255,255,.75); font-size: 1.2rem; cursor: pointer; }
+  .v2 .dc-frame button:hover { color: #fff; }
+  .v2 .dc-frame button:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
+
+  .v2 .dc-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding: 48px var(--pad); }
+  .v2 .dc-shots figure { margin: 0; display: grid; gap: 14px; align-content: start; }
+  .v2 .dc-shots img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+  .v2 .dc-shots figcaption { font-family: var(--display); font-weight: 500; font-size: 1.2rem; letter-spacing: -0.03em; line-height: 1.15; }
+
+  .v2 .dc-video { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: 48px var(--pad); }
+  .v2 .dc-video p { margin: 16px 0 26px; color: var(--mut); font-size: 1.1rem; }
+
+  .v2 .dc-box h2 { font-family: var(--display); font-weight: 500; font-size: clamp(1.7rem, 3vw, 2.4rem); letter-spacing: -0.05em; line-height: 1.02; outline: none; }
+  .v2 .dc-hp, .v2 .dc-box [hidden] { display: none !important; }
+  .v2 .dc-legal { font-size: .82rem; line-height: 1.5; color: #A9ADB1; }
+  .v2 .dc-legal a { text-decoration: underline; }
+  .v2 .dc-err { color: #FF9B73; font-size: .95rem; }
+  .v2 .dc-err:empty { display: none; }
+  .v2 .dc-box .v2-btn:disabled { opacity: .6; cursor: progress; }
+  .v2 .dc-box .v2-btn:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 2px; }
+  .v2 .dc-done { display: grid; gap: 18px; min-width: 0; }
+  .v2 .dc-done pre { margin: 0; padding: 16px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: var(--r); font-size: .88rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .v2 .dc-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+  .v2 .dc-acts button { font: inherit; font-weight: 500; cursor: pointer; }
+  @media (max-width: 900px) {
+    .v2 .dc-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'txt' 'box' 'demo'; min-height: 0; padding-block: 48px; }
+    .v2 .dc-demo { margin-top: 48px; }
+    .v2 .dc-frame { width: 100%; }
+    .v2 .dc-shots, .v2 .dc-video { grid-template-columns: minmax(0, 1fr); padding-block: 36px; }
+  }
+  @media (max-width: 480px) {
+    .v2 .dc-line { flex-direction: column; }
+    .v2 .dc-line .v2-btn { justify-self: stretch; justify-content: center; }
+  }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-lead]')!;
+  const done = document.querySelector<HTMLElement>('.dc-done')!;
+  const btn = form.querySelector('button')!;
+  const err = form.querySelector<HTMLElement>('.dc-err')!;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    btn.disabled = true;
+    err.textContent = '';
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form) });
+      if (!(await res.json()).success) throw new Error();
+      form.hidden = true;
+      done.hidden = false;
+      done.querySelector('h2')!.focus();
+    } catch {
+      err.textContent = "L'envoi a échoué. Réessaie, ou écris-moi à contact@jonlabs.ch.";
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  // Démo : lecture automatique sauf si le visiteur demande moins d'animations ; bouton pause dans tous les cas.
+  const demo = document.querySelector<HTMLVideoElement>('.dc-frame video')!;
+  const toggle = document.querySelector<HTMLButtonElement>('[data-toggle]')!;
+  const sync = () => {
+    toggle.setAttribute('aria-label', demo.paused ? 'Lire la démo' : 'Mettre la démo en pause');
+    toggle.querySelector('i')!.className = demo.paused ? 'ri-play-fill' : 'ri-pause-fill';
+  };
+  demo.addEventListener('play', sync);
+  demo.addEventListener('pause', sync);
+  toggle.addEventListener('click', () => (demo.paused ? demo.play() : demo.pause()));
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) demo.play().catch(() => {});
+
+  const copy = done.querySelector<HTMLButtonElement>('[data-copy]')!;
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(copy.dataset.copy!);
+      copy.textContent = 'Copié';
+    } catch {
+      copy.textContent = 'Copie la commande à la main';
+    }
+  });
+</script>

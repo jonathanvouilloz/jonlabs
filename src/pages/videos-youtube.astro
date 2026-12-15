@@ -6,6 +6,7 @@ import Layout from '../layouts/Layout.astro';
 import Nav from '../components/v2/Nav.astro';
 import Dock from '../components/v2/Dock.astro';
 import Footer from '../components/v2/Footer.astro';
+import YtPlay from '../components/v2/YtPlay.astro';
 import '../styles/v2.css';
 import { SITE_URL } from '../data/schema';
 import { videos } from '../data/hub';
@@ -57,10 +58,7 @@ const schemas = [{
       </div></header>
 
       <section class="r" aria-label="Dernière vidéo"><div class="w vy-feat">
-        <button type="button" class="vy-play" data-yt={feat.id} aria-label={`Lire la vidéo : ${feat.title}`}>
-          <img src={thumb(feat.id, 'maxresdefault')} alt="" width="1280" height="720" />
-          <i class="ri-play-fill" aria-hidden="true"></i>
-        </button>
+        <YtPlay id={feat.id} title={feat.title} q="maxresdefault" lazy={false} />
         <div class="vy-feat-txt">
           <p class="v2-meta"><span class="v2-meta-hl">Dernière vidéo</span><time datetime={feat.date}>{formatDate(new Date(feat.date))}</time><span>{feat.duration}</span></p>
           <h2>{feat.title}</h2>
@@ -76,10 +74,7 @@ const schemas = [{
         <div class="vy-grid">
           {rest.map((v) => (
             <article>
-              <button type="button" class="vy-play" data-yt={v.id} aria-label={`Lire la vidéo : ${v.title}`}>
-                <img src={thumb(v.id)} alt="" loading="lazy" width="480" height="360" />
-                <i class="ri-play-fill" aria-hidden="true"></i>
-              </button>
+              <YtPlay id={v.id} title={v.title} />
               <span class="v2-meta"><time datetime={v.date}>{formatDate(new Date(v.date))}</time><span>{v.duration}</span></span>
               <strong>{v.title}</strong>
               <span class="vy-links">
@@ -105,12 +100,6 @@ const schemas = [{
 </Layout>
 
 <style is:global>
-  .v2 .vy-play { all: unset; cursor: pointer; position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--r); background: var(--soft); }
-  .v2 .vy-play img, .v2 .vy-play iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
-  .v2 .vy-play i { position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 1.6rem; transition: background .2s, color .2s, scale .2s; }
-  .v2 .vy-play:hover i { background: var(--accent); color: var(--ink); scale: 1.06; }
-  .v2 .vy-play:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 3px; }
-
   .v2 .vy-feat { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(20px, 3vw, 40px); align-items: end; padding: clamp(16px, 2vw, 24px) var(--pad) 40px; border-bottom: 1px solid var(--line); }
   .v2 .vy-feat-txt { display: grid; gap: 16px; }
   .v2 .vy-feat h2 { margin: 0; font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 2.6vw, 2.2rem); letter-spacing: -0.045em; line-height: 1.05; text-wrap: balance; }
@@ -135,15 +124,4 @@ const schemas = [{
 
 <script>
   import '../scripts/v2-ui';
-  // Au clic, la miniature laisse place au lecteur (sans cookie) qui démarre tout de suite.
-  document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
-    const f = document.createElement('iframe');
-    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1`;
-    f.title = b.getAttribute('aria-label')!.replace('Lire la vidéo : ', '');
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; web-share';
-    f.allowFullscreen = true;
-    b.replaceChildren(f);
-    b.removeAttribute('aria-label');
-    b.style.cursor = 'auto';
-  }, { once: true }));
 </script>

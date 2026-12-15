@@ -37,7 +37,7 @@ L’article suit la vidéo, [à regarder ici](https://youtu.be/WJg2--e1XVY). Il 
 
 ## Design IA : 5 skills de design testés sur la même page, avec leur temps et leur coût
 
-Un skill est un fichier d’instructions que ton agent lit avant de travailler. Pour le design, il en existe beaucoup. J’ai pris quatre skills que j’utilisais déjà : Impeccable, Taste Skill, les skills d’Emil Kowalski et Hallmark. J’y ai ajouté design-craft, un skill à moi, qui fusionne les quatre et que je n’ai pas encore publié.
+Un skill est un fichier d’instructions que ton agent lit avant de travailler. Pour le design, il en existe beaucoup. J’ai pris quatre skills que j’utilisais déjà : Impeccable, Taste Skill, les skills d’Emil Kowalski et Hallmark. J’y ai ajouté design-craft, un skill à moi, qui fusionne les quatre. Tu peux [récupérer design-craft gratuitement](/design-craft).
 
 D’après ce que j’ai observé dans mon test, Impeccable fait choisir une direction avant le code, tire au sort parmi plusieurs pistes et lance un relecteur. Taste Skill règle le résultat avec des curseurs. Les skills d’Emil Kowalski portent sur les micro-interactions, ces petits mouvements qui rendent une interface professionnelle. Hallmark pose des règles dures et tire un thème au sort. Je n’ai pas relu les dépôts : ce n’est pas la documentation des éditeurs.
 
