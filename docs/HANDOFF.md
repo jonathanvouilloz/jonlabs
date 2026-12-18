@@ -1,8 +1,9 @@
-# HANDOFF — 2026-11-30 (main = rebrand-v2, en production)
+# HANDOFF — 2026-12-18 (main = rebrand-v2, en production)
 
 ## Features actives
 | Feature | Fichier | Statut |
 |---------|---------|--------|
+| Lisibilité des articles (liens, boutons, titres) et mise à jour du top VPS Hermes | `src/styles/v2.css` (bloc « Page article »), `src/plugins/rehype-cta-links.mjs`, `src/content/blog/meilleurs-vps-hermes-agent-suisse.md` | **EN LIGNE 18.12** (`458d016`, `3160c12`) — vérifié par `npm run build` (réussi), capture du build local à 1440 et 390 px, puis `curl` en production : la fiche Hikube et le bouton de `/blog/geo-seo-ia` sont servis. Reste : fiche hosttech sans capture (le site bloque le navigateur automatisé, abandonné par Jonathan), animation de survol pas vue en mouvement, prix Hikube relevés une seule fois le 18.12 (les autres datent du 12.10), captures prises depuis une IP hors Suisse (Hetzner, Exoscale, Metanet en anglais ou allemand) |
 | Page vidéos YouTube | `src/pages/videos-youtube.astro` + liste `src/data/hub.ts` | **EN LIGNE 30.11** (`70fc2c9`) — vérifié par `curl` : `https://www.jonlabs.ch/videos-youtube` répond 200 avec 15 `VideoObject`, l'accueil met le Nod en avant. Reste : contrôler le dock mobile à 5 liens sur écran étroit ; descriptions des vidéos = titre (récupérer celles de YouTube si on veut mieux). Nouvelle vidéo = une ligne en tête de `videos` |
 | Plan éditorial fin 2026 (systèmes et agents IA) | docs/features/plan-editorial-fin-2026.md | **EN COURS 19.11** — 15 articles sur 20 écrits (22.11 → 24.12), dont 13 commités et poussés ; `agence-ia-suisse-romande` en brouillon ; `prestataire-ia-suisse-ou-francais`, n8n et les trois OpenClaw attendent Jonathan |
 | Tri contenu « focus IA » | docs/features/tri-contenu-focus-ia.md | **EN COURS** — en ligne 09.11, bilan 23.11 → 09.12 |
@@ -22,7 +23,8 @@
 | Refresh piliers IA (kirako) | mergé dans main (`1cca170`) | **EN LIGNE 21.09** — mesurer vs baseline 428 imp / 0 clic |
 
 ## Reprendre ici
-Plan éditorial fin 2026 — la production du mandat du 19.11 est faite : 13 articles commités (26.11 → 24.12), poussés sur origin/main (`a879f48`, vérifié le 19.11). À chaque date de sortie : relire les prix de l'article du jour sur les pages des éditeurs et poser les liens retour, liste dans le fichier de feature. Attendent Jonathan : relecture de `agence-ia-suisse-romande` (brouillon) et de la charte, sort de `prestataire-ia-suisse-ou-francais`, tests n8n et OpenClaw, contradictions du site (TVA transfrontalière, hébergement, Bexio).
-Commit : [e3eee3d] feat(blog): serveur-mcp-entreprise (24.12) prêt
+Session du 18.12 close, rien en attente d'approbation ; arbre propre hormis `visual/refs/miniatures-youtube/` (non suivi, hors session).
+Plan éditorial fin 2026 — 13 articles commités (26.11 → 24.12). À chaque date de sortie : relire les prix de l'article du jour sur les pages des éditeurs et poser les liens retour, liste dans le fichier de feature. Attendent Jonathan : relecture de `agence-ia-suisse-romande` (brouillon) et de la charte, sort de `prestataire-ia-suisse-ou-francais`, tests n8n et OpenClaw, contradictions du site (TVA transfrontalière, hébergement, Bexio).
+Commit : [3160c12] feat(blog): survol animé des boutons d'article
 
 > Décisions structurantes → `docs/DECISIONS.md`. Tâches côté Jonathan → `cerveau/10-Projets/jonlabs/jonlabs-human.md`.
