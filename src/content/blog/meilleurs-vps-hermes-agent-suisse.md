@@ -3,6 +3,7 @@ title: "Top 10 VPS pour Hermes Agent en Suisse (prix du 12.10)"
 h1: "Quel VPS choisir pour Hermes Agent en Suisse ? Top 10 des hébergeurs, prix relevés et mon retour d'usage"
 description: "Top 10 des VPS pour Hermes Agent, classés par données en Suisse. Prix relevés le 12.10.2026 et mon retour d'usage. Compare avant de choisir."
 pubDate: 2026-10-12
+updatedDate: 2026-12-18
 image:
   url: "/images/blog/meilleurs-vps-hermes-agent-suisse.webp"
   alt: "Illustration éditoriale : buste de statue antique devant une baie de serveurs, croix suisse stylisée, accent vert, direction artistique jonlabs"
@@ -19,27 +20,27 @@ faqs:
   - question: "Peut-on faire tourner Hermes Agent avec un modèle local ?"
     answer: "Oui, mais les sources tierces parlent de 8 Go et plus. Pour la plupart des PME, un modèle appelé par API est plus simple à mettre en place."
   - question: "Hostinger n'a pas de datacenter en Suisse : est-ce un problème ?"
-    answer: "Ça dépend de ton critère. Les datacenters sont en France, en Allemagne, en Lituanie et au Royaume-Uni. Si tes données doivent rester en Suisse, choisis l'un des huit hébergeurs suisses du classement."
+    answer: "Ça dépend de ton critère. Les datacenters sont en France, en Allemagne, en Lituanie et au Royaume-Uni. Si tes données doivent rester en Suisse, choisis l'un des neuf hébergeurs suisses du classement."
   - question: "Hetzner est indisponible : quelle alternative suisse ?"
     answer: "Au 12.10.2026, les offres d'entrée de Hetzner étaient affichées comme indisponibles. En Suisse, regarde Infomaniak VPS Lite pour le prix, ou hosttech vServer pour les sauvegardes incluses."
   - question: "Quel est le VPS suisse le moins cher ?"
     answer: "Au 12.10.2026, c'est l'Infomaniak VPS Lite : CHF 7.20 par mois HT pour 2 vCPU / 4 Go / 60 Go, avec un engagement de 12 mois payé d'avance et sans snapshots."
 ---
 
-Tu cherches un VPS pour Hermes Agent et tu veux savoir où tes données vont atterrir ? En bref : avec un modèle appelé par API, 2 à 4 Go de RAM suffisent pour démarrer, et 8 Go deviennent utiles dès que tu ajoutes d’autres services sur le même serveur. Côté hébergeur, huit des dix noms de ce classement stockent tes données en Suisse. Les deux autres, Hostinger et Hetzner, sont des références du marché, mais leurs serveurs sont à l’étranger.
+Tu cherches un VPS pour Hermes Agent et tu veux savoir où tes données vont atterrir ? En bref : avec un modèle appelé par API, 2 à 4 Go de RAM suffisent pour démarrer, et 8 Go deviennent utiles dès que tu ajoutes d’autres services sur le même serveur. Côté hébergeur, neuf des dix noms de ce classement stockent tes données en Suisse. Le dixième, Hostinger, est une référence du marché, mais ses serveurs sont à l’étranger.
 
-> **Prix à vérifier avant de commander.** Tous les prix de cet article ont été relevés le **12.10.2026** sur les pages officielles des fournisseurs. Les tarifs bougent vite (promos, hausses, ruptures de stock). Vérifie toujours sur la page du fournisseur avant de payer.
+> **Prix à vérifier avant de commander.** Tous les prix de cet article ont été relevés le **12.10.2026** sur les pages officielles des fournisseurs, sauf ceux de Hidora (Hikube), ajouté le **18.12.2026**. Les tarifs bougent vite (promos, hausses, ruptures de stock). Vérifie toujours sur la page du fournisseur avant de payer.
 
-Ce comparatif est classé d’abord par localisation des données, puis par prix réel, puis par garanties. J’héberge moi-même Hermes sur un Hostinger, hors Suisse et placé 9e : je t’explique pourquoi, et je te dis que je touche une commission sur ce lien.
+Ce comparatif est classé d’abord par localisation des données, puis par prix réel, puis par garanties. J’héberge moi-même Hermes sur un Hostinger, hors Suisse et placé 10e : je t’explique pourquoi, et je te dis que je touche une commission sur ce lien.
 
 ---
 
 > **L'essentiel en bref**
 >
 > - La documentation officielle de Hermes Agent ne donne **aucune configuration minimale**. Les repères 2 / 4 / 8 Go viennent de sources tierces.
-> - **Infomaniak VPS Lite** est le moins cher en Suisse (CHF 7.20 par mois HT pour 4 Go), avec des limites réelles : pas de snapshots, disponibilité non garantie.
+> - **Infomaniak VPS Lite** est le moins cher en Suisse (CHF 7.20 par mois HT pour 4 Go), avec des limites réelles : pas de snapshots, disponibilité non garantie.
 > - **hosttech vServer** est celui que je prendrais si tu veux des sauvegardes incluses et aucune durée minimale.
-> - Un VPS suisse ne rend pas ton agent suisse : le **modèle de langage** que tu appelles peut tourner aux États-Unis.
+> - Un VPS suisse ne rend pas ton agent suisse : le **modèle de langage** que tu appelles peut tourner aux États-Unis.
 > - Hetzner affichait ses offres d'entrée comme indisponibles le 12.10.2026.
 
 ---
@@ -66,32 +67,33 @@ Mon propre cas : je fais tourner sur le même serveur Hermes, un système de m
 
 ## Comment j'ai classé ces dix hébergeurs (et pourquoi les prix bougent)
 
-Pour choisir **un hébergeur de VPS suisse**, j'ai appliqué cinq critères, dans cet ordre :
+Pour choisir **un hébergeur de VPS suisse**, j'ai appliqué cinq critères, dans cet ordre :
 
-1. **Données stockées en Suisse** : c'est le critère qui compte pour la confidentialité de tes clients et pour **un VPS en Suisse pour la nLPD**. Attention, aucun hébergeur ne te garantit la conformité à ta place : l'hébergement en Suisse est un atout, pas un certificat.
-2. **Prix réel, renouvellement compris** : le prix d'appel ne compte pas s'il grimpe au renouvellement.
-3. **Disponibilité** : l'offre est-elle commandable aujourd'hui, et avec quel engagement ?
-4. **Sauvegardes et SLA** : que se passe-t-il le jour où tu casses ton serveur ?
-5. **Facilité d'installation** : accès root, catalogue d'applications, page dédiée à Hermes.
+1. **Données stockées en Suisse** : c'est le critère qui compte pour la confidentialité de tes clients et pour **un VPS en Suisse pour la nLPD**. Attention, aucun hébergeur ne te garantit la conformité à ta place : l'hébergement en Suisse est un atout, pas un certificat.
+2. **Prix réel, renouvellement compris** : le prix d'appel ne compte pas s'il grimpe au renouvellement.
+3. **Disponibilité** : l'offre est-elle commandable aujourd'hui, et avec quel engagement ?
+4. **Sauvegardes et SLA** : que se passe-t-il le jour où tu casses ton serveur ?
+5. **Facilité d'installation** : accès root, catalogue d'applications, page dédiée à Hermes.
 
-Prix affichés au 12.10.2026, HT ou TTC quand c'est connu. Vérifie la périodicité (mensuelle, horaire, journalière) sur la page avant de commander.
+Prix affichés au 12.10.2026 (18.12.2026 pour Hidora), HT ou TTC quand c'est connu. Vérifie la périodicité (mensuelle, horaire, journalière) sur la page avant de commander.
 
-| # | Hébergeur | Données | Offre autour de 4 Go | Prix relevé le 12.10.2026 | Point d'attention |
+| # | Hébergeur | Données | Offre autour de 4 Go | Prix relevé | Point d'attention |
 |---|---|---|---|---|---|
 | 1 | Infomaniak VPS Lite | Suisse | 2 vCPU / 4 Go / 60 Go | CHF 7.20 par mois HT | Engagement 12 mois payé d'avance, pas de snapshots |
 | 2 | hosttech vServer | Suisse | 4 CPU / 4 Go / 100 Go (Foggy) | dès CHF 19.90 | Sauvegarde 24 h incluse, sans durée minimale |
 | 3 | Exoscale | Genève, Zurich | 2 vCPU / 4 Go (Medium) | CHF 0.04666 par heure, environ CHF 34 par mois | Disque en plus |
 | 4 | cloudscale.ch | Suisse | 1 vCPU / 4 Go (Flex-4-1) | CHF 1.10 par 24 h, environ CHF 33 par mois | 10 Go de disque inclus |
 | 5 | AlpineDC | Lausanne | 1 vCPU / 4 Go / 50 Go | CHF 24.90 | Sauvegarde en option |
-| 6 | OVHcloud Local Zones | Zurich, Genève | VPS-2 : 4 vCores / 8 Go | dès environ 8.50 dollars | Prix en CHF non confirmé |
-| 7 | Metanet | Suisse | Cloud Server S : 1 vCPU / 2 Go / 50 Go | dès CHF 24.00 | Backups en option |
+| 6 | OVHcloud Local Zones | Zurich, Genève | VPS-2 : 4 vCores / 8 Go | dès environ 8.50 dollars | Prix en CHF non confirmé |
+| 7 | Metanet | Suisse | Cloud Server S : 1 vCPU / 2 Go / 50 Go | dès CHF 24.00 | Backups en option |
 | 8 | Kreativmedia | Zurich | 2 vCPU / 4 Go / 100 Go | CHF 47.- par mois | Support payant |
-| 9 | Hostinger | France, Allemagne, Lituanie, Royaume-Uni | KVM 1 : 1 vCPU / 4 Go / 50 Go | 5.49 euros en promo, puis 11.99 euros | Pas de Suisse |
-| 10 | Hetzner | Allemagne, Finlande | CX23 : 2 vCPU / 4 Go | 5.49 euros HT | Indisponible au 12.10.2026 |
+| 9 | Hidora (Hikube) | Genève, Gland, Lucerne | s1.medium : 2 vCPU / 4 Go | CHF 48.00 par mois HT, environ CHF 61 avec 50 Go et une IPv4 (relevé le 18.12.2026) | Disque, IPv4 et sauvegardes en plus |
+| 10 | Hostinger | France, Allemagne, Lituanie, Royaume-Uni | KVM 1 : 1 vCPU / 4 Go / 50 Go | 5.49 euros en promo, puis 11.99 euros | Pas de Suisse |
+| hors top | Hetzner | Allemagne, Finlande | CX23 : 2 vCPU / 4 Go | 5.49 euros HT | Indisponible au 12.10.2026 |
 
-Sur l'ordre : les hébergeurs suisses sont classés par prix réel, puis par garanties. Infomaniak est le moins cher mais sans SLA ni snapshots. hosttech inclut les sauvegardes sans engagement. Exoscale et cloudscale coûtent plus mais facturent à l'usage, avec API et un SLA annoncé chez cloudscale, d'où leur place devant AlpineDC, Metanet et Kreativmedia (sauvegardes en option ou prix plus élevé).
+Sur l'ordre : les hébergeurs suisses sont classés par prix réel, puis par garanties. Infomaniak est le moins cher mais sans SLA ni snapshots. hosttech inclut les sauvegardes sans engagement. Exoscale et cloudscale coûtent plus mais facturent à l'usage, avec API et un SLA annoncé chez cloudscale, d'où leur place devant AlpineDC, Metanet et Kreativmedia (sauvegardes en option ou prix plus élevé). Hidora, avec son cloud Hikube, ferme la marche des suisses : c'est le plus cher pour 4 Go.
 
-Hostinger et Hetzner sont en bas parce que le critère n°1 est la Suisse. Ce classement ne doit rien à l'affiliation : je touche une commission sur le lien Hostinger, et il est pourtant 9e.
+Hostinger est en bas parce que le critère n°1 est la Suisse. Ce classement ne doit rien à l'affiliation : je touche une commission sur le lien Hostinger, et il est pourtant 10e. Hetzner, 10e en octobre, est sorti du top à la mise à jour du 18.12.2026 : pas de Suisse, et des offres d'entrée indisponibles le jour du relevé.
 
 ---
 
@@ -100,6 +102,8 @@ Hostinger et Hetzner sont en bas parce que le critère n°1 est la Suisse. Ce cl
 Pour **le meilleur VPS en Suisse** avec Hermes, regarde d’abord les deux premières fiches.
 
 ### 1. Infomaniak VPS Lite : le moins cher des VPS suisses
+
+![Page d’accueil du site de Infomaniak, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-infomaniak.webp)
 
 Infomaniak VPS Lite est le **VPS suisse pas cher** de ce classement : au 12.10.2026, l’offre 2 vCPU / 4 Go / 60 Go coûte CHF 7.20 par mois HT, et la gamme 4 vCPU / 8 Go / 160 Go CHF 18.00.
 
@@ -121,6 +125,8 @@ hosttech héberge ses serveurs en Suisse et propose deux gammes qui nous intére
 
 ### 3. Exoscale : une infrastructure pro, facturée à la seconde
 
+![Page d’accueil du site de Exoscale, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-exoscale.webp)
+
 Exoscale est un cloud avec API, avec des datacenters à Genève et à Zurich.
 
 - **Pour qui** : toi si tu es à l’aise avec l’infrastructure et veux payer à l’usage, avec API et facturation à la seconde.
@@ -129,6 +135,8 @@ Exoscale est un cloud avec API, avec des datacenters à Genève et à Zurich.
 - **Verdict** : plus cher que les deux premiers, mais utile si tu veux piloter ton serveur par API.
 
 ### 4. cloudscale.ch : un SLA annoncé à 99.99%
+
+![Page d’accueil du site de cloudscale.ch, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-cloudscale.webp)
 
 cloudscale.ch est un hébergeur cloud suisse.
 
@@ -139,6 +147,8 @@ cloudscale.ch est un hébergeur cloud suisse.
 
 ### 5. AlpineDC : un acteur lausannois avec son propre réseau
 
+![Page d’accueil du site de AlpineDC, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-alpinedc.webp)
+
 AlpineDC est basé à Lausanne et dispose de son propre numéro de système autonome (ASN).
 
 - **Points forts** : la proximité, un réseau maîtrisé, une offre 8 Go.
@@ -148,6 +158,8 @@ AlpineDC est basé à Lausanne et dispose de son propre numéro de système auto
 
 ### 6. OVHcloud Local Zones : à vérifier avant de commander
 
+![Page d’accueil du site de OVHcloud, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-ovhcloud.webp)
+
 OVHcloud propose des Local Zones à Zurich et à Genève, qui permettent de garder des données en Suisse.
 
 - **Points forts** : le VPS-2 (4 vCores / 8 Go) est affiché dès environ 8.50 dollars.
@@ -156,6 +168,8 @@ OVHcloud propose des Local Zones à Zurich et à Genève, qui permettent de gard
 - **Verdict** : intéressant sur le papier, mais je ne le monte pas tant que le prix en CHF et les sauvegardes restent flous. Vérifie avant de commander.
 
 ### 7. Metanet : une page dédiée à Hermes Agent
+
+![Page d’accueil du site de Metanet, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-metanet.webp)
 
 Metanet est un hébergeur suisse qui a mis en ligne une page dédiée à Hermes Agent.
 
@@ -167,6 +181,8 @@ Metanet est un hébergeur suisse qui a mis en ligne une page dédiée à Hermes 
 
 ### 8. Kreativmedia : un Root Cloud zurichois avec backups quotidiens
 
+![Page d’accueil du site de Kreativmedia, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-kreativmedia.webp)
+
 Kreativmedia est basé à Zurich et propose un serveur Root Cloud.
 
 - **Points forts** : 100 Go de disque, backups quotidiens.
@@ -174,26 +190,42 @@ Kreativmedia est basé à Zurich et propose un serveur Root Cloud.
 - **Prix relevé** : Root Cloud 2 vCPU / 4 Go / 100 Go à CHF 47.- par mois (CHF 37.60 pendant les 6 premiers mois).
 - **Verdict** : solide mais cher, pour ceux qui tiennent à Zurich et aux backups quotidiens.
 
-### 9. Hostinger : le choix de l’auteur, mais pas de Suisse
+### 9. Hidora (Hikube) : un cloud souverain romand, taillé pour les entreprises
 
-Hostinger a des datacenters VPS en France, en Allemagne, en Lituanie et au Royaume-Uni. **Il n’y en a pas en Suisse.** C’est la raison pour laquelle il n’est que 9e, alors que c’est l’hébergeur que j’utilise.
+![Page d’accueil du site de Hikube, le cloud de Hidora, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-hikube.webp)
+
+Hidora est une société genevoise. Elle ne vend plus de VPS sous son nom : ses machines virtuelles passent par Hikube, son cloud lancé en 2023, réparti sur trois datacenters à Genève, Gland et Lucerne.
+
+- **Pour qui** : toi si tu es une PME avec des exigences de disponibilité, et que tu veux un interlocuteur romand.
+- **Points forts** : trois datacenters suisses, certification ISO 27001, objectif de SLA publié à 99.99%, disque répliqué sur les trois sites, trafic non facturé, aucun engagement de durée, essai de 14 jours sans carte.
+- **Limites** : c’est le plus cher des suisses pour 4 Go. Le prix d’une instance ne couvre que le processeur et la mémoire : le disque (CHF 0.18 par Go et par mois), l’IPv4 publique (CHF 4 par mois) et les sauvegardes (CHF 0.02 par Go et par mois) s’ajoutent. L’essai n’est pas immédiat : un ingénieur ouvre ton compte sous 24 heures ouvrées. L’offre vise les entreprises, pas le particulier qui veut tester un soir.
+- **Prix relevé** : s1.medium (2 vCPU / 4 Go) à CHF 48.00 par mois HT, u1.large (2 vCPU / 8 Go) à CHF 80.00 HT, le 18.12.2026. Avec 50 Go de disque et une IPv4, compte environ CHF 61 par mois HT pour 4 Go (mon calcul à partir des prix unitaires).
+- **Verdict** : solide et local, mais surdimensionné pour un seul agent. À regarder si Hermes n’est qu’une brique d’une infrastructure plus large.
+
+### 10. Hostinger : le choix de l’auteur, mais pas de Suisse
+
+![Page d’accueil du site de Hostinger, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-hostinger.webp)
+
+Hostinger a des datacenters VPS en France, en Allemagne, en Lituanie et au Royaume-Uni. **Il n’y en a pas en Suisse.** C’est la raison pour laquelle il n’est que 10e, alors que c’est l’hébergeur que j’utilise.
 
 - **Points forts** : Hermes Agent figure dans le catalogue d’applications Hostinger (selon leur support), ce qui devrait simplifier l’installation. Le KVM 2 offre 2 vCPU / 8 Go / 100 Go NVMe, avec des backups hebdomadaires gratuits.
 - **Limites** : pas de Suisse, et le prix promo augmente fortement au renouvellement. La promo suppose aussi un paiement d’avance.
 - **Prix relevé** : KVM 1 (1 vCPU / 4 Go / 50 Go) à 5.49 euros par mois en promo puis 11.99 euros ; KVM 2 (2 vCPU / 8 Go / 100 Go NVMe) à 7.99 euros par mois en promo puis 14.99 euros au renouvellement, soit presque le double.
 - **Verdict** : très bon rapport RAM/prix si les données hors Suisse ne te dérangent pas. <a href="https://www.hostinger.com/ch-de?REFERRALCODE=KOBJONATHYLM" rel="sponsored noopener">Voir l’offre Hostinger</a> (lien affilié : je touche une commission si tu commandes, sans surcoût pour toi).
 
-### 10. Hetzner : une référence, mais indisponible le jour du relevé
+### Hors top : Hetzner, une référence indisponible le jour du relevé
+
+![Page d’accueil du site de Hetzner, capture d’écran du 18.12.2026](/images/blog/meilleurs-vps-hermes-agent-suisse-hetzner.webp)
 
 Hetzner est un classique des VPS en Europe, avec des datacenters en Allemagne et en Finlande, mais pas en Suisse.
 
-- **Limites** : au 12.10.2026, les offres Cost-Optimized et Regular Performance étaient affichées « currently unavailable » sur la page officielle. Cette indisponibilité vaut pour la date du relevé uniquement. Selon Hostmath (source tierce), Hetzner a aussi relevé ses prix le 01.04 et le 15.06.2026, par exemple le CPX22 qui passe de 7.99 à 19.49 euros.
+- **Limites** : au 12.10.2026, les offres Cost-Optimized et Regular Performance étaient affichées « currently unavailable » sur la page officielle. Cette indisponibilité vaut pour la date du relevé uniquement. Selon Hostmath (source tierce), Hetzner a aussi relevé ses prix le 01.04 et le 15.06.2026, par exemple le CPX22 qui passe de 7.99 à 19.49 euros.
 - **Prix relevé** : CX23 (2 vCPU / 4 Go) à 5.49 euros HT.
 - **Verdict** : ne compte pas dessus tant que le stock est vide. Si tu cherches **une alternative suisse à Hetzner**, regarde Infomaniak ou hosttech.
 
 ### Autres noms croisés, hors du top
 
-- **Swizzonic** : marque suisse, mais son VPS est listé en « Site VPS Pays-Bas ». Pas de données en Suisse. Le VPS X4 (4 vCPU / 4 Go) était à CHF 17.77 TTC en promo de 20%, au lieu de CHF 22.20.
+- **Swizzonic** : marque suisse, mais son VPS est listé en « Site VPS Pays-Bas ». Pas de données en Suisse. Le VPS X4 (4 vCPU / 4 Go) était à CHF 17.77 TTC en promo de 20%, au lieu de CHF 22.20.
 - **Contabo, DigitalOcean, Scaleway** : des acteurs connus, mais hors Suisse. Je ne chiffre pas leurs offres ici.
 - **Hostpoint, nine, cyon** : des offres gérées, plus chères, hors cible pour un agent qui tourne seul.
 
@@ -201,13 +233,13 @@ Hetzner est un classique des VPS en Europe, avec des datacenters en Allemagne et
 
 ## Un VPS suisse ne rend pas ton agent suisse
 
-Hermes Agent tourne sur ton VPS, mais pour raisonner il appelle un **modèle de langage par API** : OpenRouter, Anthropic, OpenAI et d'autres. Ce que tu fais traiter à l'agent, par exemple un mail client, part chez le fournisseur du modèle. Ce fournisseur est souvent aux États-Unis, quel que soit l'hébergeur de ton VPS.
+Hermes Agent tourne sur ton VPS, mais pour raisonner il appelle un **modèle de langage par API** : OpenRouter, Anthropic, OpenAI et d'autres. Ce que tu fais traiter à l'agent, par exemple un mail client, part chez le fournisseur du modèle. Ce fournisseur est souvent aux États-Unis, quel que soit l'hébergeur de ton VPS.
 
 Un **VPS pour un agent IA** en Suisse protège l'endroit où sont stockés ta base, tes fichiers et la mémoire de l'agent, pas l'endroit où le texte est traité. Pour la partie légale, lis [IA et nLPD en Suisse](/blog/ia-nlpd-conformite-suisse).
 
-Une piste existe si tu veux garder le traitement en Suisse : **Infomaniak AI Services**. Selon Infomaniak, le traitement a lieu en Suisse, les requêtes ne sont ni stockées ni utilisées pour l'entraînement, les modèles sont open source, et 1 million de crédits sont offerts avant le passage au pay-as-you-go. Mais je n'ai pas vérifié si ce service fonctionne avec Hermes Agent, ni s'il est compatible avec l'API OpenAI. Je ne l'affirme donc pas : teste-le avant de bâtir un projet dessus. L'autre voie, un modèle qui tourne sur ta machine ou ton serveur, est comparée dans [IA locale en entreprise](/blog/ia-locale-entreprise).
+Une piste existe si tu veux garder le traitement en Suisse : **Infomaniak AI Services**. Selon Infomaniak, le traitement a lieu en Suisse, les requêtes ne sont ni stockées ni utilisées pour l'entraînement, les modèles sont open source, et 1 million de crédits sont offerts avant le passage au pay-as-you-go. Mais je n'ai pas vérifié si ce service fonctionne avec Hermes Agent, ni s'il est compatible avec l'API OpenAI. Je ne l'affirme donc pas : teste-le avant de bâtir un projet dessus. L'autre voie, un modèle qui tourne sur ta machine ou ton serveur, est comparée dans [IA locale en entreprise](/blog/ia-locale-entreprise).
 
-Enfin, quel que soit l'hébergeur, garde un humain dans la boucle pour les actions sensibles : mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit) expliquent comment, et [l'intégration d'un agent à tes outils existants](/blog/integrer-agent-ia-outils-existants) montre où brancher ce serveur.
+Enfin, quel que soit l'hébergeur, garde un humain dans la boucle pour les actions sensibles : mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit) expliquent comment, et [l'intégration d'un agent à tes outils existants](/blog/integrer-agent-ia-outils-existants) montre où brancher ce serveur.
 
 ---
 
@@ -219,7 +251,7 @@ Je ne donne ni le prix payé, ni la durée d’usage, ni de mesure de performanc
 
 Ce que je peux te dire, ce sont les limites de ce choix :
 
-- **Pas de datacenter en Suisse.** Les serveurs Hostinger sont en France, en Allemagne, en Lituanie ou au Royaume-Uni. Si ton critère est « mes données restent en Suisse », ce n’est pas le bon choix.
+- **Pas de datacenter en Suisse.** Les serveurs Hostinger sont en France, en Allemagne, en Lituanie ou au Royaume-Uni. Si ton critère est « mes données restent en Suisse », ce n’est pas le bon choix.
 - **Le prix promo double presque au renouvellement.** Le KVM 2 est à 7.99 euros par mois en promo, puis 14.99 euros.
 - **La promo suppose un paiement d’avance.**
 - **Les backups sont hebdomadaires.** Ils sont gratuits, mais un serveur qui héberge une base de données mérite une vraie politique de sauvegarde en plus.
@@ -234,12 +266,12 @@ Si Hostinger te convient malgré tout : <a href="https://www.hostinger.com/ch-
 
 Un verdict par profil. Si tu te reconnais dans plusieurs cas, prends celui où l'erreur coûte le plus cher.
 
-- **Je teste Hermes avec un petit budget** (voir aussi les [cas d'usage d'agent IA en entreprise](/blog/agent-ia-entreprise-cas-usage)) : Infomaniak VPS Lite (2 vCPU / 4 Go, CHF 7.20 par mois HT). Tu acceptes l'engagement de 12 mois et tu gères tes sauvegardes.
-- **J'ai des données clients et je pense à la nLPD, avec un petit budget** : Infomaniak VPS Lite aussi, avec tes propres sauvegardes, ou hosttech si tu préfères qu'elles soient incluses. Aucun hébergeur ne garantit la conformité à ta place.
-- **Je veux la Suisse avec sauvegardes incluses** : hosttech vServer (Foggy dès CHF 19.90), sans durée minimale.
-- **Je veux une infrastructure pro facturée à l'usage** : Exoscale ou cloudscale.ch, avec le disque à calculer.
-- **Je veux être accompagné** : Metanet pour sa page dédiée et son test de 30 jours, ou un intégrateur. Je propose moi-même des [agents IA sur mesure](/hermes) pour les PME romandes.
-- **Je veux plusieurs services sur un seul VPS (mon cas)** : prends 8 Go. En Suisse, c'est l'Infomaniak VPS Lite à CHF 18.00 HT ; hors Suisse, le Hostinger KVM 2.
+- **Je teste Hermes avec un petit budget** (voir aussi les [cas d'usage d'agent IA en entreprise](/blog/agent-ia-entreprise-cas-usage)) : Infomaniak VPS Lite (2 vCPU / 4 Go, CHF 7.20 par mois HT). Tu acceptes l'engagement de 12 mois et tu gères tes sauvegardes.
+- **J'ai des données clients et je pense à la nLPD, avec un petit budget** : Infomaniak VPS Lite aussi, avec tes propres sauvegardes, ou hosttech si tu préfères qu'elles soient incluses. Aucun hébergeur ne garantit la conformité à ta place.
+- **Je veux la Suisse avec sauvegardes incluses** : hosttech vServer (Foggy dès CHF 19.90), sans durée minimale.
+- **Je veux une infrastructure pro facturée à l'usage** : Exoscale ou cloudscale.ch, avec le disque à calculer.
+- **Je veux être accompagné** : Metanet pour sa page dédiée et son test de 30 jours, ou un intégrateur. Je propose moi-même des [agents IA sur mesure](/hermes) pour les PME romandes.
+- **Je veux plusieurs services sur un seul VPS (mon cas)** : prends 8 Go. En Suisse, c'est l'Infomaniak VPS Lite à CHF 18.00 HT ; hors Suisse, le Hostinger KVM 2.
 
 Un VPS n'est qu'une ligne du budget. Les [coûts récurrents d'un agent IA](/blog/prix-agent-ia-automatisation-suisse) incluent aussi les appels au modèle et la maintenance, et l'[implémentation d'un agent IA](/blog/implementer-agent-ia-etapes) prend plus de temps que l'installation du serveur. Et un VPS non géré veut dire que les sauvegardes et les mises à jour sont à ta charge.
 
@@ -269,7 +301,7 @@ Oui, mais les sources tierces parlent de 8 Go et plus. Pour la plupart des PME, 
 
 ### Hostinger n’a pas de datacenter en Suisse : est-ce un problème ?
 
-Ça dépend de ton critère. Les datacenters sont en France, en Allemagne, en Lituanie et au Royaume-Uni. Si tes données doivent rester en Suisse, choisis l’un des huit hébergeurs suisses du classement.
+Ça dépend de ton critère. Les datacenters sont en France, en Allemagne, en Lituanie et au Royaume-Uni. Si tes données doivent rester en Suisse, choisis l’un des neuf hébergeurs suisses du classement.
 
 ### Hetzner est indisponible : quelle alternative suisse ?
 
@@ -283,13 +315,13 @@ Au 12.10.2026, c’est l’Infomaniak VPS Lite : CHF 7.20 par mois HT pour 2 v
 
 ## Conclusion
 
-Mon verdict : **Infomaniak VPS Lite** si ton budget est serré et que tu t'occupes de tes sauvegardes, **hosttech vServer** si tu veux des backups inclus et pas d'engagement. Reste sur les huit hébergeurs suisses si tes données doivent y rester, et souviens-toi que le modèle de langage est un autre maillon de la chaîne. Pour le cadre général, lis [l'IA pragmatique pour PME suisse](/blog/ia-pragmatique-pme-suisse).
+Mon verdict : **Infomaniak VPS Lite** si ton budget est serré et que tu t'occupes de tes sauvegardes, **hosttech vServer** si tu veux des backups inclus et pas d'engagement. Reste sur les neuf hébergeurs suisses si tes données doivent y rester, et souviens-toi que le modèle de langage est un autre maillon de la chaîne. Pour le cadre général, lis [l'IA pragmatique pour PME suisse](/blog/ia-pragmatique-pme-suisse).
 
-Rappel : tous les prix datent du **12.10.2026** et bougent vite. Vérifie-les chez le fournisseur.
+Rappel : tous les prix datent du **12.10.2026** et bougent vite. Vérifie-les chez le fournisseur.
 
-Transparence : je touche une commission si tu commandes Hostinger via mon lien affilié, sans surcoût pour toi. Hostinger reste 9e, faute de datacenter en Suisse.
+Transparence : je touche une commission si tu commandes Hostinger via mon lien affilié, sans surcoût pour toi. Hostinger reste 10e, faute de datacenter en Suisse.
 
-Tu veux un avis sur ton cas avant de choisir ? On en parle.
+Tu veux un avis sur ton cas avant de choisir ? On en parle.
 
 [**Réserver un appel découverte →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=meilleurs-vps-hermes-agent-suisse)
 
@@ -297,7 +329,7 @@ Tu veux un avis sur ton cas avant de choisir ? On en parle.
 
 ## Sources
 
-Tous les accès sont datés du 12.10.2026.
+Tous les accès sont datés du 12.10.2026, sauf Hidora et Hikube (18.12.2026).
 
 - Nous Research, installation Hermes Agent : https://hermes-agent.nousresearch.com/docs/getting-started/installation
 - FindStack, coût d’un VPS Hermes (source tierce) : https://findstack.com/resources/hermes-agent-vps-cost
@@ -311,6 +343,8 @@ Tous les accès sont datés du 12.10.2026.
 - OVHcloud VPS : https://www.ovhcloud.com/fr/vps/ et Local Zones Suisse : https://www.ovhcloud.com/en/vps/vps-switzerland/
 - Metanet, Hermes Agent : https://www.metanet.ch/de/server/hermes-agent
 - Kreativmedia Root Cloud : https://www.kreativmedia.ch/de/produkte/cloud-server/root/
+- Hikube (opéré par Hidora SA), tarifs : https://hikube.cloud/pricing, instances : https://hikube.cloud/products/cloud-instances, stockage : https://hikube.cloud/products/block-storage, réseau : https://hikube.cloud/products/vpc et sauvegardes : https://hikube.cloud/products/backup
+- Hidora : https://hidora.io/fr/hikube
 - Hostinger VPS : https://www.hostinger.com/fr/vps-hosting et support : https://support.hostinger.com/en/articles/1583267
 - Hetzner Cloud : https://www.hetzner.com/cloud/
 - Hostmath, hausses de prix Hetzner 2026 (source tierce) : https://hostmath.dev/guides/hetzner-price-increase-2026

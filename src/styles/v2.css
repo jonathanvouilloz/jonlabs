@@ -445,10 +445,20 @@
 .v2-art-toc a:hover { color: var(--ink); }
 .v2-art-video { background: none; max-width: none; padding: 0; margin: 0 0 32px; }
 .v2 .v2-art-prose { max-width: none; font-size: 1.06rem; }
-.v2 .v2-art-prose h2 { font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 2.6vw, 2.1rem); letter-spacing: -0.045em; line-height: 1.05; scroll-margin-top: 90px; }
-.v2 .v2-art-prose h3 { font-family: var(--display); font-weight: 500; letter-spacing: -0.03em; scroll-margin-top: 90px; }
+.v2 .v2-art-prose h2 { font-family: var(--display); font-weight: 500; font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.045em; line-height: 1.05; margin-top: 2.2em; scroll-margin-top: 90px; }
+.v2 .v2-art-prose h3 { font-family: var(--display); font-weight: 500; font-size: clamp(1.4rem, 2.2vw, 1.7rem); letter-spacing: -0.03em; line-height: 1.15; margin-top: 1.8em; scroll-margin-top: 90px; }
+/* Liens du corps : `.v2 a` (reset) écrasait le souligné de .co-prose a, d'où des liens invisibles. */
+.v2 .v2-art-prose a:not(.v2-btn) { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent-strong); text-decoration-thickness: 2px; text-underline-offset: 3px; transition: color .16s ease-out, background-color .16s ease-out; }
+.v2 .v2-art-prose a:not(.v2-btn):hover { color: var(--accent-strong); background-color: color-mix(in srgb, var(--accent) 14%, transparent); }
+/* Lien seul sur sa ligne = bouton (classe posée par rehype-cta-links). */
+.v2 .v2-art-prose .v2-art-cta { margin: 1.6em 0; }
+.v2 .v2-art-prose a.v2-btn { white-space: normal; text-decoration: none; padding: 12px 22px; }
+.v2 .v2-art-prose a.v2-btn-ghost { border-color: var(--ink); }
+.v2 .v2-art-prose a.v2-btn-ghost:hover { background: var(--ink); color: #fff !important; }
+.v2 .v2-art-prose a.v2-btn:not(.v2-btn-ghost):hover { background: var(--accent-strong); }
+.v2 .v2-art-prose a.v2-btn strong { font-weight: 500; }
 .v2 .v2-art-prose > p:first-child::first-letter { font-family: var(--display); font-weight: 500; font-size: 3.4em; float: left; line-height: .85; margin: .06em .08em 0 0; }
-.v2 .v2-art-prose img { border-radius: var(--r); }
+.v2 .v2-art-prose img { border-radius: var(--r); border: 1px solid var(--line); }
 /* .v2 p/ul/ol { margin: 0 } (0,1,1) écrase .co-prose : on redonne les marges de lecture. */
 .v2 .v2-art-prose p, .v2 .v2-art-prose ul, .v2 .v2-art-prose ol { margin: 0 0 1.35em; }
 .v2 .v2-art-prose li ul, .v2 .v2-art-prose li ol { margin: .5em 0 0; }

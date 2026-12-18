@@ -7,6 +7,7 @@ import mdx from '@astrojs/mdx';
 import rehypeExternalLinks from 'rehype-external-links';
 import remarkTldr from './src/plugins/remark-tldr.mjs';
 import rehypePendingLinks from './src/plugins/rehype-pending-links.mjs';
+import rehypeCtaLinks from './src/plugins/rehype-cta-links.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
 
 // lastmod réel par URL, lu depuis les frontmatter (updatedDate > pubDate).
@@ -73,6 +74,7 @@ export default defineConfig({
     rehypePlugins: [
       [rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }],
       rehypePendingLinks,
+      rehypeCtaLinks,
     ]
   },
   vite: {
