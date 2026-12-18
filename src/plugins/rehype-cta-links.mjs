@@ -15,6 +15,11 @@ function walk(node) {
       if (a) {
         const primary = !!strongOut || only(a)?.tagName === 'strong';
         a.properties.className = ['v2-btn', ...(primary ? [] : ['v2-btn-ghost'])];
+        // La flèche sort du texte (s'il y en avait une) pour glisser seule au survol.
+        let last = a;
+        while (last.children?.length) last = last.children[last.children.length - 1];
+        if (last.type === 'text') last.value = last.value.replace(/\s*→\s*$/, '');
+        a.children.push({ type: 'element', tagName: 'span', properties: { className: ['v2-art-arrow'], ariaHidden: 'true' }, children: [{ type: 'text', value: '→' }] });
         child.properties.className = ['v2-art-cta'];
       }
     } else walk(child);

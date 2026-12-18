@@ -452,7 +452,9 @@
 .v2 .v2-art-prose a:not(.v2-btn):hover { color: var(--accent-strong); background-color: color-mix(in srgb, var(--accent) 14%, transparent); }
 /* Lien seul sur sa ligne = bouton (classe posée par rehype-cta-links). */
 .v2 .v2-art-prose .v2-art-cta { margin: 1.6em 0; }
-.v2 .v2-art-prose a.v2-btn { white-space: normal; text-decoration: none; padding: 12px 22px; }
+.v2 .v2-art-prose a.v2-btn { white-space: normal; text-decoration: none; padding: 12px 22px; transition: background-color .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease), transform .16s ease-out; }
+.v2 .v2-art-arrow { transition: translate .3s var(--ease); }
+.v2 .v2-art-prose a.v2-btn:hover .v2-art-arrow { translate: 5px 0; }
 .v2 .v2-art-prose a.v2-btn-ghost { border-color: var(--ink); }
 .v2 .v2-art-prose a.v2-btn-ghost:hover { background: var(--ink); color: #fff !important; }
 .v2 .v2-art-prose a.v2-btn:not(.v2-btn-ghost):hover { background: var(--accent-strong); }
