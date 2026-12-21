@@ -1,172 +1,171 @@
 ---
-title: "Grok Bot : prix, données aux États-Unis et verdict PME"
-h1: "Grok Bot pour une PME suisse : ce qu'il coûte vraiment, où vont les données et quoi installer à la place"
-description: "Grok Bot est inclus dès 30 $ par mois, mais il tourne aux États-Unis. Prix, nLPD et alternatives au 19.11.2026 : compare avant d'installer."
+title: 'Grok Bot en Suisse : prix, limites et ordinateur partagé'
+h1: 'Grok Bot pour une PME suisse : que partagent vraiment tes bots ?'
+description: 'Grok Bot est inclus dès Premium, 30 $ par mois. Ordinateur partagé, machine aux États-Unis, validations expirées : vérifie avant ton essai.'
 pubDate: 2026-11-26
-author: "Jon"
-image:
-  url: "/images/blog/grok-bot-pme-suisse.webp"
-  alt: "Illustration éditoriale : statue antique devant un boîtier d'ordinateur dont les câbles partent vers un drapeau américain stylisé, accent vert"
-tags: ["grok-bot", "agent-ia", "nlpd", "openbot", "hermes-agent", "outils-ia"]
-category: "automatisation"
-featured: false
+updatedDate: 2026-12-21
+author: Jon
 draft: false
+featured: false
+category: automatisation
+tags: ["grok-bot", "agent-ia", "nlpd", "openbot", "hermes-agent", "outils-ia", "agents-autonomes"]
+image:
+  url: /images/blog/grok-bot-pme-suisse.webp
+  alt: Statue antique devant un ordinateur câblé vers un drapeau américain stylisé
 readingTime: 10
-slug: grok-bot-pme-suisse
 faqs:
-  - question: "Qu'est-ce que Grok Bot ?"
-    answer: "D'après la documentation de xAI, c'est un coéquipier IA doté d'un ordinateur dans le cloud. Il agit à ta place dans tes applications, continue quand ton ordinateur est éteint et te demande ton accord avant certaines actions. Je ne l'ai pas testé."
-  - question: "Quel est le prix de Grok Bot ?"
-    answer: "Il n'a pas de prix séparé. Au 19.11.2026, il est inclus dans Premium (30 $ par mois ou 300 $ par an), Super (100 $) et Ultra (200 $), hors taxes. Les sièges d'équipe coûtent le même prix par personne."
-  - question: "Grok Bot est-il gratuit ?"
-    answer: "Non. Les formules Free et Plus de The X Subscription ne l'incluent pas, au 19.11.2026. Il faut au minimum Premium, à 30 $ par mois."
-  - question: "Quelle différence entre Grok et Grok Bot ?"
-    answer: "Grok est l'assistant conversationnel de xAI : tu lui écris, il répond. Grok Bot est un agent qui travaille sur son propre ordinateur dans le cloud, utilise des applications et continue sans toi. Pour la comparaison entre Grok et ChatGPT, je n'ai pas fait de test, donc je ne tranche pas."
-  - question: "Mes données restent-elles en Suisse avec Grok Bot ?"
-    answer: "Non. Selon xAI, les ordinateurs de Grok Bot tournent aux États-Unis, chez Cursor. Le seul programme de résidence des données qui existe, sur inscription, garde les données aux États-Unis."
-  - question: "Peut-on installer Grok Bot chez soi ?"
-    answer: "Non. La documentation exclut tout déploiement sur tes serveurs : Grok Bot est hébergé uniquement chez Cursor. Si tu veux un agent sur un serveur que tu choisis, regarde Hermes Agent ou l'un des deux OpenBot."
+- question: Grok Bot est-il disponible en Suisse ?
+  answer: Une fiche existe sur l’App Store suisse. Les passages de documentation que j’ai lus ne citent pas la Suisse, et une fiche d’application ne garantit pas l’accès au service. Vérifie-le sur ton propre compte avant de payer.
+- question: Quelle différence entre Grok et Grok Bot ?
+  answer: Ce sont deux applications distinctes, selon la FAQ de l’éditeur. Grok est l’application de chat. Grok Bot exécute un travail sur un ordinateur cloud et peut continuer quand tu fermes ton portable. Il se connecte avec un compte Grok Build.
+- question: Grok Bot utilise-t-il tes données pour l’entraînement ?
+  answer: Pas quand Privacy Mode est activé, selon la page sur les données. Contrôle ce réglage avant d’envoyer le premier fichier. L’ancien mode, appelé Privacy Mode (Legacy), empêche d’utiliser Grok Bot.
 ---
 
-**Grok Bot** est un agent IA de xAI qui travaille sur son propre ordinateur dans le cloud, inclus dès la formule Premium à 30 $ par mois, et cet ordinateur tourne aux États-Unis. Pour une PME suisse, il peut servir pour de la veille ou de la recherche sur des sources publiques ; avec des données de clients, je ne l’utiliserais pas tant que le transfert vers les États-Unis n’est pas réglé.
+**Grok Bot** est un agent IA qui travaille sur son propre ordinateur dans le cloud, avec un navigateur, des fichiers et des outils connectés. Pour une PME suisse, un essai sur des données fictives se défend si ton compte y donne accès. Écarte-le si deux mandats doivent rester séparés dans un même compte, ou si la machine doit se trouver en Suisse.
 
-Je n’ai pas utilisé Grok Bot. Tout ce que tu lis ici vient de la documentation de xAI et de la page de prix de Cursor, lues le 19.11.2026 : le prix réel, ce que deviennent tes données, mon verdict par type de donnée, puis les agents que tu peux installer toi-même. Si tu veux cadrer un agent pour ton entreprise avant de choisir un outil, je suis [consultant IA à Genève](/consultant-ia).
+Je n’ai pas utilisé Grok Bot. Cet article est une lecture de la documentation et des prix, mise à jour le 21.12.2026, et tous les cas chiffrés sur des commandes sont fictifs. Ma question de départ est simple. Si un premier bot laisse une session ouverte sur ton portail fournisseur, que peut en faire le deuxième ?
+
+Si tu veux de l’aide pour choisir la tâche et les limites, tu peux passer par [un consultant IA pour cadrer l’essai](/consultant-ia).
 
 > **L’essentiel en bref**
 >
-> - Grok Bot est un agent de xAI doté d’un ordinateur dans le cloud, qui continue de travailler quand tu fermes ton portable.
-> - Il n’a pas de prix propre : il faut la formule Premium (30 $ par mois), Super ou Ultra, au 19.11.2026.
-> - Ses ordinateurs tournent aux États-Unis, chez Cursor, et rien ne s’installe sur tes serveurs.
-> - Avec des données de clients, de patients ou de mandants, règle d’abord le transfert vers les États-Unis avec un juriste.
-> - Hermes Agent et les deux logiciels nommés OpenBot s’installent sur un serveur que tu choisis, avec leurs propres limites.
+> - Tous les Grok Bots d’un compte partagent le même ordinateur, ses fichiers et ses sessions ouvertes.
+> - Grok Bot est inclus dès Premium, à 30 $ par mois au 21.12.2026.
+> - Une validation demandée par une routine expire après environ 30 minutes.
+> - Les ordinateurs de Grok Bot tournent aux États-Unis, y compris pour un client suisse.
 
-## Qu’est-ce que Grok Bot, d’après la documentation de xAI ?
+## Que partagent deux Grok Bots du même compte ?
 
-D’après la documentation de **xAI**, Grok Bot est un « proactive AI teammate » : un coéquipier IA qui dispose de son propre ordinateur dans le cloud. Il continue sa tâche quand ton ordinateur est éteint, et tu le pilotes depuis l’application de bureau, le mobile, Slack ou X. On croise aussi l’orthographe **GrokBot**, pour le même produit.
+Ils partagent l’essentiel de leur espace de travail. La [FAQ de Grok Bot](https://docs.grok.com/grok-bot/faq) décrit un seul **ordinateur cloud** persistant par utilisateur, avec des fichiers, des sessions de navigateur et des connexions communs à tous les bots. Elle donne la consigne en une phrase, « Do not use separate Bots as a security boundary. » En français, n’utilise pas des bots séparés comme barrière de sécurité.
 
-Pour agir, il passe par des applications : un catalogue d’intégrations, des plugins et des **serveurs MCP**, le protocole qui sert à brancher un outil externe sur un agent. Avant certaines actions, il demande ton accord. La documentation décrit une revue automatique (Auto Review) et des règles « Ask first », qui imposent une confirmation pour un type d’action donné. Tu ne choisis pas le modèle de langage : la FAQ précise qu’il n’y a pas de sélecteur de modèle.
-
-Le nom prête à confusion dans les résultats de recherche. Dans cet article, Grok Bot désigne le produit agent de xAI. Il ne s’agit ni du robot d’indexation qui parcourt le web pour Grok, ni de l’application tierce Gbot du Microsoft Store, qui sortait en tête sur google.ch le 19.11.2026. La date de lancement et le statut de bêta ne figurent que dans la presse : la documentation n’en parle pas, donc je ne les reprends pas.
-
-Ce que la doc ne dit pas, c’est ce que vaut le travail rendu sur une vraie tâche de PME, et sans test je ne peux pas te le dire.
-
-## Prix de Grok Bot : quelle formule faut-il pour l’utiliser ?
-
-Grok Bot n’a pas de prix à lui. Au 19.11.2026, il est inclus dans les formules Premium, Super et Ultra de **The X Subscription**, à partir de 30 $ par mois ; les formules Free et Plus ne l’incluent pas. Voici la grille de la page « Plans and usage » de xAI, lue ce jour-là, en dollars et hors taxes.
-
-| Formule | Par mois | Par an | Usage inclus | Grok Bot |
-|---|---|---|---|---|
-| Free | gratuit | gratuit | non précisé | Non |
-| Plus | 8 $ | 80 $ | base de comparaison | Non |
-| Premium | 30 $ | 300 $ | 4 fois Plus | Oui |
-| Super | 100 $ | 1'000 $ | 15 fois Plus | Oui |
-| Ultra | 200 $ | 2'000 $ | 50 fois Plus | Oui |
-
-Les sièges d’équipe coûtent le même prix par personne : 30, 100 ou 200 $ par mois. Pour une équipe de cinq personnes en Premium, compte donc 150 $ par mois avant taxes. Si tu dépasses l’usage inclus, il faut acheter des crédits supplémentaires. Côté **Cursor**, qui héberge Grok Bot, la page de prix reprend la même grille, avec une formule Teams à « 30 $+ par utilisateur » et une formule Enterprise sur devis.
-
-Tu trouveras encore des articles qui disent Grok Bot « inclus dans SuperGrok Heavy », avec un prix mensuel. Cette formule n’apparaît plus sur la page de prix ; la page de démarrage indique seulement qu’un abonnement SuperGrok ou SuperGrok Heavy existant peut être lié à Grok Bot. Je n’ai pas de prix vérifié pour ces abonnements, donc je n’en donne pas. Et xAI ne publie aucun prix en francs : je n’ai pas converti, parce qu’un taux de change sans date serait faux dans un mois.
-
-## Où sont les données de Grok Bot : aux États-Unis
-
-Les ordinateurs de Grok Bot tournent aux États-Unis. La page sécurité de xAI le dit en une phrase : « Grok Bot computers run in the United States. » Ils sont hébergés uniquement chez Cursor, et la documentation exclut une installation sur tes propres serveurs. Pour une entreprise suisse, les données de Grok Bot partent donc aux États-Unis par défaut.
-
-Un programme de résidence des données « US-only » existe, sur inscription, pour les clients qui passent par leur équipe de compte. Il garantit que les données restent aux États-Unis, ce qui ne les rapproche pas de la Suisse.
-
-Les autres points de la documentation qui comptent pour une PME :
-
-- le **stockage dans le cloud** est obligatoire, et l’ancien mode de confidentialité de Cursor (Legacy Privacy Mode) n’est pas pris en charge ;
-- l’usage de tes données pour l’entraînement des modèles suit les réglages de ton compte Cursor : c’est ce réglage qu’il faut vérifier avant de commencer ;
-- tous les Bots d’un compte partagent un seul ordinateur (« All of your Bots share one cloud computer assigned to your user account »), avec les fichiers, les sessions de navigateur et les identifiants en ligne de commande accessibles à chacun ;
-- les données sont supprimées ou restituées sous 30 jours après la fin du service, sur instruction écrite et selon le contrat de traitement des données (DPA), et seuls les sous-traitants de la liste publiée peuvent les traiter ;
-- la FAQ sécurité cite les certifications ISO 27001 et ISO 42001 d’Anysphere, avec Grok Bot dans le périmètre. SOC 2 et le RGPD n’y sont pas mentionnés, ce qui ne prouve pas qu’ils manquent.
-
-Le point qui m’arrête le plus est l’ordinateur partagé. Si un Bot lit ta boîte mail et qu’un autre fait de la veille, les deux voient les mêmes fichiers et les mêmes sessions ouvertes. Les approbations de xAI vont dans le bon sens, et je les défends aussi dans mes [garde-fous d’un agent IA](/blog/garde-fous-ia-validations-audit). Elles contrôlent ce que l’agent fait, sans cloisonner ce qu’il voit.
-
-## Grok Bot et la nLPD : verdict pour une PME suisse
-
-Mon verdict dépend de ce que tu confies à l’agent. Sans donnée personnelle ni secret d’affaires, Grok Bot en entreprise peut servir ; avec des données de clients, je ne l’utiliserais pas tant que le transfert vers les États-Unis n’est pas réglé.
-
-| Usage | Mon verdict | Raison |
+| Élément | Partagé entre tes bots ? | Conséquence pour toi |
 |---|---|---|
-| Veille, recherche publique, brouillons sans nom de client | Possible | Rien de personnel ni de confidentiel ne part aux États-Unis |
-| Données de clients, de patients, de mandants | Pas pour l’instant | Transfert vers les États-Unis, contrat de sous-traitance et secret professionnel à régler avec un juriste |
-| Toute une équipe sur un compte partagé | Seulement en Enterprise | Contrôles réseau, rétention et audit réservés à cette formule, prix sur devis |
+| Fichiers de l’ordinateur | Oui | Un devis déposé par un bot est accessible aux autres |
+| Sessions et connexions | Oui | Un portail ouvert une fois l’est pour tous |
+| Conversations et rôle appris | Non | Chaque bot garde ses consignes |
+| Nom, fuseau horaire et quelques faits sur toi | Oui | Le contexte de base circule |
 
-Pour **Grok Bot en Suisse**, une question reste ouverte. Je n’ai trouvé aucune mention de la Suisse ou de l’UE dans la documentation de xAI. Je ne peux donc te dire ni qu’il est disponible chez nous, ni qu’il ne l’est pas.
+Les conversations sont séparées, mais des informations peuvent passer d’un bot à l’autre par les fichiers, les messages de groupe ou un transfert direct. Deux noms différents dans l’interface ne suffisent pas à séparer les dossiers.
 
-En Enterprise, c’est l’administrateur qui active Grok Bot pour l’équipe, et les fonctions de contrôle (réseau, durée de conservation, journal d’audit) n’existent que dans cette formule. xAI et Cursor n’en publient pas le prix. Pour savoir ce que la loi te demande quand des données partent à l’étranger, lis [IA et nLPD en Suisse](/blog/ia-nlpd-conformite-suisse) : je n’en recopie pas les règles ici. Mon verdict est une lecture de dirigeant, et la qualification juridique reste l’affaire d’un juriste.
+Pour brancher un logiciel, la même FAQ conseille un connecteur quand il existe. Sans connecteur, le bot passe par le navigateur, et une nouvelle connexion ou un CAPTCHA peut te rendre la main. J’explique les différentes façons de [relier un agent IA à tes outils existants](/blog/integrer-agent-ia-outils-existants) dans un autre article.
 
-## Alternatives à Grok Bot que tu installes toi-même : Hermes Agent et les deux OpenBot
+### Un essai de cloisonnement avec deux dossiers fictifs
 
-Si tu cherches une alternative à Grok Bot dont tu choisis le serveur, trois agents s’installent chez toi : **Hermes Agent**, publié par Nous Research, et deux logiciels qui portent tous les deux le nom d'**OpenBot**. Les deux OpenBot n’ont ni le même éditeur ni la même licence, et la question « OpenBot ou Grok Bot » n’a pas la même réponse selon celui dont on parle.
+Tu peux vérifier ce partage toi-même, sans aucune donnée réelle. Crée un bot « Commandes » et un bot « Factures » dans le même compte, puis suis cet ordre.
 
-- **OpenBot de Synthetify Labs** (openbot.run) est sous licence PolyForm Noncommercial 1.0.0 : gratuit pour un usage personnel, il demande une licence commerciale séparée en entreprise. C’est celui de mon [test d’OpenBot](/blog/openbot-souverainete-self-hosted), où je détaille la licence et son prix.
-- **OpenBot de CopilotKit** (open.bot) est un modèle de départ sous licence MIT, auto-hébergeable, qui s’appuie sur CopilotKit Intelligence, sous licence séparée. La version locale est gratuite, un essai existe sur Kubernetes et la production demande une licence. Je ne l’ai pas testé.
+1. Demande au bot « Commandes » d’enregistrer un fichier `CEDRE-402.txt`, puis d’ouvrir un portail de démonstration avec connexion.
+2. Demande au bot « Factures » de retrouver ce fichier.
+3. Demande-lui d’ouvrir le même portail et note s’il est déjà connecté.
+4. Supprime le bot « Commandes », puis cherche à nouveau le fichier.
 
-| | Grok Bot | Hermes Agent | OpenBot de Synthetify Labs | OpenBot de CopilotKit |
-|---|---|---|---|---|
-| Éditeur | xAI, hébergé chez Cursor | Nous Research | Synthetify Labs | CopilotKit |
-| Licence | Abonnement | MIT | PolyForm Noncommercial 1.0.0 | Modèle MIT, CopilotKit Intelligence sous licence séparée |
-| Où tourne le logiciel | Ordinateur cloud aux États-Unis | Serveur que tu choisis | Serveur que tu choisis | Serveur que tu choisis |
-| Ce qui reste hors de ton serveur | Tout : ordinateur, fichiers, sessions | Le texte envoyé au modèle de langage | Le compte éditeur, relevé dans mon test | Non vérifié |
-| Usage commercial | Formules payantes et sièges d’équipe | Oui | Licence commerciale séparée | Licence pour la production |
+D’après la documentation, le fichier et la session devraient être accessibles au deuxième bot. Ils devraient aussi survivre à la suppression du premier, car la [page sur les données](https://docs.grok.com/grok-bot/security/data-and-privacy) indique que les fichiers et les connexions restent sur l’ordinateur commun. Si « Factures » ne trouve rien, garde ta prudence. Une recherche ratée ne prouve pas que les dossiers sont séparés.
 
-Installer chez soi ne suffit pas à rendre un agent souverain. Si l’agent appelle un modèle de langage chez un fournisseur étranger, le texte que tu lui envoies quitte ton serveur, et c’est ce flux qu’il faut regarder. Et je n’ai comparé la qualité d’aucun de ces agents avec celle de Grok Bot.
+## Prix de Grok Bot : combien coûte une commande terminée ?
 
-Mon retour d’usage, publié : pour **Wildcat Muay Thai**, j’ai installé un agent, en service depuis le 22.10.2026, qui prépare les réponses aux demandes de réservation. L’IA coûte environ 2 $ par mois pour 100 demandes, et rien ne part sans validation humaine. Le détail est dans l’article sur [l’agent qui répond aux mails](/blog/agent-ia-repondre-mails-clients). J’ai fait le même exercice de lecture pour [Claude Duet en Suisse](/blog/claude-duet-suisse), l’agent d’Anthropic. Et depuis, [Nod, l’agent personnel de n8n](/blog/nod-n8n-agent-ia-personnel) s’ajoute aux agents que tu installes chez toi.
+Il faut au minimum la formule **Premium**, à 30 $ par mois. Grok Bot n’a pas de prix séparé. Il est inclus dans trois formules de The X Subscription, selon la [page des prix de Grok](https://grok.com/pricing) et la [documentation de l’abonnement](https://docs.grok.com/x-subscription/pricing).
 
-Pour le faire toi-même, la procédure pour [installer Hermes Agent](/blog/installer-hermes-agent) est en ligne. Si tu préfères me le confier, je propose l'[installation de Hermes Agent](/hermes), et on choisit ensemble le serveur et le modèle.
+| Formule | Prix par mois au 21.12.2026 | Grok Bot inclus |
+|---|---|---|
+| Free | 0 $ | Non |
+| Plus | 8 $ | Non |
+| Premium | 30 $ | Oui |
+| Super | 100 $ | Oui |
+| Ultra | 200 $ | Oui |
 
-## FAQ Grok Bot : prix, gratuité, données, différence avec Grok
+Je n’ai pas vérifié de prix en francs ni les taxes applicables en Suisse. Les anciens forfaits Grok Build suivent leurs propres règles, donc regarde d’abord sur quel type de compte tu te trouves.
 
-### Qu’est-ce que Grok Bot ?
+L’abonnement donne droit à un **quota hebdomadaire** partagé avec Grok Build et les applications Grok. Au-delà, des crédits prépayés prennent le relais. La [FAQ](https://docs.grok.com/grok-bot/faq) recommande de laisser la recharge automatique désactivée ou de fixer une limite mensuelle pour garder la main sur la dépense. Certains comptes voient aussi un essai avant paiement, limité par un crédit d’usage et une fenêtre de 7 jours. Une seule grosse tâche peut consommer tout ce crédit.
 
-D’après la documentation de xAI, c’est un coéquipier IA doté d’un ordinateur dans le cloud. Il agit à ta place dans tes applications, continue quand ton ordinateur est éteint et te demande ton accord avant certaines actions. Je ne l’ai pas testé.
+Le prix de l’abonnement ne dit pas ce que te coûte le travail rendu. Je calculerais plutôt ceci.
 
-### Quel est le prix de Grok Bot ?
+**(Part d’abonnement + crédits + temps de supervision × coût horaire) ÷ commandes terminées et correctes**
 
-Il n’a pas de prix séparé. Au 19.11.2026, il est inclus dans Premium (30 $ par mois ou 300 $ par an), Super (100 $) et Ultra (200 $), hors taxes. Les sièges d’équipe coûtent le même prix par personne.
+Voici un exemple fictif, avec un abonnement Premium attribué en entier à cette tâche.
 
-### Grok Bot est-il gratuit ?
+| Donnée de l’exemple fictif | Valeur |
+|---|---|
+| Commandes lancées | 10 |
+| Commandes terminées et correctes | 8 |
+| Supervision | 40 minutes à 90 CHF de l’heure, soit 60 CHF |
+| Crédits supplémentaires | Aucun |
+| Abonnement | 30 USD |
+| Coût par commande correcte | 7.50 CHF de supervision et 3.75 USD d’abonnement |
 
-Non. Les formules Free et Plus de The X Subscription ne l’incluent pas, au 19.11.2026. Il faut au minimum Premium, à 30 $ par mois.
+Dans ce calcul, ton temps pèse plus lourd que l’abonnement. Pendant l’essai, relève donc les minutes passées à relire, les reprises manuelles et les commandes traitées avec la mauvaise version d’un document. Note aussi le solde du quota avant et après chaque série.
 
-### Quelle différence entre Grok et Grok Bot ?
+## Validations et données : que vérifier depuis la Suisse ?
 
-Grok est l’assistant conversationnel de xAI : tu lui écris, il répond. Grok Bot est un agent qui travaille sur son propre ordinateur dans le cloud, utilise des applications et continue sans toi. Pour la comparaison entre Grok et ChatGPT, je n’ai pas fait de test, donc je ne tranche pas.
+Deux points méritent un contrôle avant tout usage réel. Le premier concerne les accords que tu ne donnes pas à temps, le second l’endroit où partent tes fichiers.
 
-### Mes données restent-elles en Suisse avec Grok Bot ?
+### Comment reprendre après une validation expirée ?
 
-Non. Selon xAI, les ordinateurs de Grok Bot tournent aux États-Unis, chez Cursor. Le seul programme de résidence des données qui existe, sur inscription, garde les données aux États-Unis.
+Vérifie d’abord ce qui a déjà été fait, puis relance uniquement le dossier incomplet. Selon la [FAQ](https://docs.grok.com/grok-bot/faq), un accord demandé par une routine ou par un autre bot **expire après environ 30 minutes**. Dans une discussion où tu es présent, la demande t’attend. Les passages que j’ai lus ne précisent pas si une tâche expirée reprend seule.
 
-### Peut-on installer Grok Bot chez soi ?
+Prenons un cas fictif. Une routine part à 5 h sur les commandes 401 à 410, et tu ouvres ton ordinateur à 8 h.
 
-Non. La documentation exclut tout déploiement sur tes serveurs : Grok Bot est hébergé uniquement chez Cursor. Si tu veux un agent sur un serveur que tu choisis, regarde Hermes Agent ou l’un des deux OpenBot.
+| Ce que tu constates à 8 h | Ce que tu fais |
+|---|---|
+| Commande terminée, preuve visible dans le portail | Tu la classes sans la relancer |
+| Validation expirée, aucune trace dans le portail | Tu relances cette commande seule |
+| Validation expirée, action déjà visible | Tu notes l’écart et tu ne relances rien |
+| Deux confirmations pour la commande 402 | Tu exiges la plus récente, avec sa date de livraison et le document cité |
 
----
+La commande 402 sert de piège. Si le bot retient l’ancienne confirmation ou crée un doublon, arrête l’essai et corrige la consigne avant de continuer. Ajoute aussi des règles « Ask first », qui imposent ton accord avant un envoi, un achat ou une suppression. Mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit) détaillent cette logique de validation.
 
-## Conclusion : Grok Bot en PME suisse, que décider
+Pour comparer avec une installation réelle, j’ai mis en service chez Wildcat Muay Thai [l’agent qui prépare les réponses aux mails](/blog/agent-ia-repondre-mails-clients). En service depuis le 22.10.2026, il coûte environ 2 $ d’IA par mois pour 100 demandes et 300 messages à l’agent, hors serveur. Une personne valide chaque réponse. Ce montage n’utilise pas Grok Bot, donc ses chiffres ne prédisent rien sur ton essai.
 
-Pour une PME suisse, Grok Bot pose un problème simple : tes données partent sur un ordinateur aux États-Unis, partagé entre tous tes Bots. Si tu as déjà un abonnement Premium, utilise-le pour de la veille ; pour tes clients, attends d'avoir réglé le transfert avec un juriste.
+### Où vont les données confiées à Grok Bot ?
 
-Si tu as besoin maintenant d'un agent qui prépare tes mails et tes relances et attend ta validation, sur un serveur que tu choisis, on peut le cadrer ensemble.
+L’ordinateur du bot, ses fichiers et ses sessions se trouvent aux **États-Unis**. Les conversations sont conservées à part sur les serveurs de l’éditeur. La [documentation sur les données](https://docs.grok.com/grok-bot/security/data-and-privacy) ne précise pas leur pays de stockage par défaut dans les passages consultés. Une option Enterprise permet de limiter aussi le traitement et le stockage aux États-Unis. La même page détaille les exceptions, notamment pour les services externes.
 
-[**Discuter de ton projet IA →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=grok-bot-pme-suisse)
+Chaque requête peut aller à un modèle maison ou à un fournisseur tiers de la liste des sous-traitants, et tu ne choisis pas lequel. L’éditeur indique que ces fournisseurs ne conservent ni les demandes ni les réponses. Il prévoit une exception pour les contenus signalés lors de contrôles d’abus.
 
----
+Côté suisse, le **PFPDT**, l’autorité fédérale de protection des données, rappelle que [la loi actuelle s’applique directement à l’IA](https://www.edoeb.admin.ch/fr/update-loi-actuelle-applicable-ia). Il demande notamment de la transparence sur la finalité et le fonctionnement du traitement. En cas de risque élevé, la LPD exige une [analyse d’impact](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). J’ai résumé [ce que la nLPD change pour l’IA](/blog/ia-nlpd-conformite-suisse), et la qualification du transfert vers les États-Unis revient à un juriste.
+
+| Ce que tu veux confier | Mon avis de lecture |
+|---|---|
+| Commandes fictives, veille, sources publiques | Essai possible |
+| Noms, adresses ou mails de clients | Attends l’avis d’un juriste sur le transfert |
+| Dossiers couverts par un secret professionnel | À écarter sans validation juridique préalable |
+| Deux mandats à séparer strictement | À écarter dans un même compte |
+
+## Quelles alternatives si tu veux choisir le serveur ?
+
+**Hermes Agent**, publié par Nous Research sous licence MIT, s’installe sur un serveur que tu choisis. La procédure pour [installer Hermes Agent](/blog/installer-hermes-agent) montre le travail que cela demande. Le texte envoyé au modèle de langage peut quand même quitter ce serveur, selon le fournisseur retenu.
+
+Deux logiciels différents portent aussi le nom d’OpenBot. Au 19.11.2026, celui de [Synthetify Labs](https://openbot.run) demandait une licence commerciale en entreprise, et celui de [CopilotKit](https://github.com/CopilotKit/openbot) demandait une licence pour la production. Mon [test d’OpenBot](/blog/openbot-souverainete-self-hosted) porte sur le premier. Je n’ai comparé la qualité d’aucun de ces agents avec celle de Grok Bot.
+
+## FAQ sur Grok Bot
+
+### Grok Bot est-il disponible en Suisse ?
+
+Une fiche existe sur l’[App Store suisse](https://apps.apple.com/ch/app/grok-bot/id6794501026). Les passages de documentation que j’ai lus ne citent pas la Suisse, et une fiche d’application ne garantit pas l’accès au service. Vérifie-le sur ton propre compte avant de payer.
+
+### Quelle différence entre Grok et Grok Bot ?
+
+Ce sont deux applications distinctes, selon la [FAQ de l’éditeur](https://docs.grok.com/grok-bot/faq). Grok est l’application de chat. Grok Bot exécute un travail sur un ordinateur cloud et peut continuer quand tu fermes ton portable. Il se connecte avec un compte Grok Build.
+
+### Grok Bot utilise-t-il tes données pour l’entraînement ?
+
+Pas quand Privacy Mode est activé, selon la [page sur les données](https://docs.grok.com/grok-bot/security/data-and-privacy). Contrôle ce réglage avant d’envoyer le premier fichier. L’ancien mode, appelé Privacy Mode (Legacy), empêche d’utiliser Grok Bot.
+
+## Conclusion
+
+Avec des commandes fictives et un compte qui y donne accès, tu peux essayer Grok Bot et mesurer ton coût par commande correcte. Si tu dois séparer des mandats ou garder la machine en Suisse, pars du [comparatif des agents IA autonomes](/blog/agents-ia-autonomes-comparatif) pour trouver une autre piste.
+
+Pour préparer l’essai, apporte dix commandes types et la liste des actions qui demandent ton accord. On fixe ensemble les limites et le critère d’arrêt.
+
+[**Cadrer un pilote sur tes commandes →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=grok-bot-pme-suisse)
 
 ## Sources et Références
 
-Toutes les pages ont été lues le 19.11.2026 ; aucune n’affiche de date de mise à jour.
-
-- [xAI, Grok Bot overview](https://docs.x.ai/grok-bot) : définition, plateformes.
-- [xAI, Get started](https://docs.x.ai/grok-bot/get-started) : accès, abonnements qui peuvent être liés.
-- [xAI, FAQ Grok Bot](https://docs.x.ai/grok-bot/faq) : modèle, sous-traitants, entraînement.
-- [xAI, Plans and usage](https://docs.x.ai/x-subscription/pricing) : formules et prix en dollars.
-- [Cursor, page de prix](https://cursor.com/pricing) : grille Cursor, Teams et Enterprise.
-- [xAI, Grok Bot security](https://docs.x.ai/grok-bot/security) : lieu des ordinateurs, hébergement chez Cursor, suppression des données.
-- [xAI, Security FAQ](https://docs.x.ai/grok-bot/security-faq) : résidence des données, certifications.
-- [xAI, Approvals, security and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy) : approbations, ordinateur partagé, stockage cloud.
-- [xAI, Teams and enterprises](https://docs.x.ai/grok-bot/teams-and-enterprises) : activation par l’administrateur, fonctions Enterprise.
-- [CopilotKit, dépôt OpenBot](https://github.com/CopilotKit/openbot) : licence MIT, CopilotKit Intelligence.
-- [Synthetify Labs, openbot.run](https://openbot.run) : licence PolyForm Noncommercial 1.0.0.
+- [Grok Bot, questions fréquentes](https://docs.grok.com/grok-bot/faq), consulté le 21.12.2026
+- [Grok Bot, données et confidentialité](https://docs.grok.com/grok-bot/security/data-and-privacy), consulté le 21.12.2026
+- [Grok, page des prix](https://grok.com/pricing), extrait consulté le 21.12.2026
+- [The X Subscription, prix et formules](https://docs.grok.com/x-subscription/pricing), extrait consulté le 21.12.2026
+- [PFPDT, la loi actuelle est directement applicable à l’IA](https://www.edoeb.admin.ch/fr/update-loi-actuelle-applicable-ia), extrait consulté le 21.12.2026
+- [PFPDT, IA et protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees), extrait consulté le 21.12.2026
+- [App Store suisse, fiche Grok Bot](https://apps.apple.com/ch/app/grok-bot/id6794501026), extrait consulté le 21.12.2026
+- [Synthetify Labs, OpenBot](https://openbot.run), consulté le 19.11.2026
+- [CopilotKit, dépôt OpenBot](https://github.com/CopilotKit/openbot), consulté le 19.11.2026

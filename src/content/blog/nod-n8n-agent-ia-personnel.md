@@ -3,6 +3,7 @@ title: "Nod (n8n) : que confier à l'agent IA, et avec quels droits"
 h1: "Nod, l'agent IA personnel de n8n : ce qu'on peut vraiment lui confier"
 description: "Nod, l'agent IA de n8n, en pratique : 7 cas d'usage avec les accès et le verrou de chacun, son vrai fonctionnement, ses limites, et pour qui."
 pubDate: 2026-11-29
+updatedDate: 2026-12-21
 author: "Jon"
 image:
   url: "/images/blog/nod-n8n-agent-ia-personnel.webp"
@@ -195,7 +196,7 @@ Chaque duel mérite son propre article, et ils arrivent. En attendant, pose-toi 
 - **Hermes** convient à qui veut plusieurs profils, ses propres skills et un serveur léger, et accepte d’assembler plus de choses soi-même. [Le guide d’installation](/blog/installer-hermes-agent) montre ce que ça demande.
 - **[OpenBot](/blog/openbot-souverainete-self-hosted)** est plus automatisé et plus fluide sur mobile, avec une licence et un compte éditeur à regarder de près.
 - **[OpenClaw](/blog/openclaw-pme-suisse)**, le projet communautaire d’origine, je ne l’ai pas testé de première main.
-- **[Grok Bot](/blog/grok-bot-pme-suisse)** et **[Claude Duet](/blog/claude-duet-suisse)** jouent dans une autre catégorie : des agents hébergés par leur éditeur aux États-Unis, que tu ne peux pas installer chez toi.
+- [Grok Bot](/blog/grok-bot-pme-suisse) et [Claude Duet](/blog/claude-duet-suisse) sont hébergés par leurs éditeurs. Pour partir d’une conversation sur ton téléphone, regarde aussi [ce que Muse peut faire depuis WhatsApp](/blog/meta-muse-suisse).
 
 ## FAQ sur Nod
 

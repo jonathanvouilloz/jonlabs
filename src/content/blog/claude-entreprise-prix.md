@@ -3,6 +3,7 @@ title: "Claude Entreprise et Team : prix par poste et données"
 h1: "Claude Entreprise et Team : prix par poste, données et ce qu'une PME suisse peut utiliser"
 description: "Claude Team et Entreprise : prix par siège, lieu des données, nLPD. Chiffres au 19.11.2026. Compare avant d'acheter."
 pubDate: 2026-12-04
+updatedDate: 2026-12-21
 author: "Jon"
 image:
   url: "/images/blog/claude-entreprise-prix.webp"
@@ -87,7 +88,7 @@ Selon Anthropic, Cowork « consomme davantage de jetons que Chat ». Un jeto
 
 La page précise aussi que « toute suppression nécessite votre approbation ». Utile, sans remplacer une règle d’équipe sur ce que l’outil peut toucher (voir mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit)). La page ne dit rien de la conservation des données, de l’entraînement ni des régions.
 
-Claude Duet, un autre produit d’Anthropic, n’est pas encore inclus dans Team ni dans Enterprise, comme je l’indiquais dans mon article sur [Claude Duet en Suisse](/blog/claude-duet-suisse).
+Depuis le 10 décembre, [Anthropic inclut Duet dans Team](https://claude.com/changelog/claude-duet-out-of-research-preview) dans les pays pris en charge. Le [pays de facturation reste décisif pour Claude Duet en Suisse](/blog/claude-duet-suisse). Sur Enterprise, Anthropic propose une bêta privée sur demande.
 
 ## Où vont les données de Claude Team et Entreprise : entraînement, conservation, région
 

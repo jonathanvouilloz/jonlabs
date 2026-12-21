@@ -3,6 +3,7 @@ title: "Agent Hermes : un agent IA qui répond aux mails clients"
 h1: "Agent Hermes : l'architecture complète d'un agent IA qui répond aux mails de tes clients"
 description: "Réponds à tes clients en quelques minutes au lieu de quelques heures : un agent IA prépare chaque réponse, tu valides d'un clic. Plus de devis, pour 2 $/mois."
 pubDate: 2026-10-23
+updatedDate: 2026-12-21
 author: "Jon"
 image:
   url: "/images/blog/agent-ia-repondre-mails-clients.webp"
@@ -96,6 +97,8 @@ Une IA qui lit les mails d’inconnus peut recevoir un **mail piégé**, avec un
 C’est aussi le programme qui range la boîte, selon des règles fixes. Un mail piégé ne peut donc pas faire vider les dossiers à Jerry. Le sujet plus large est traité dans [les garde-fous d’un agent IA](/blog/garde-fous-ia-validations-audit).
 
 ## Le tri automatique de la boîte mail et le suivi des demandes
+
+Si tes mails sont déjà reliés à ChatGPT, commence par [vérifier les permissions de Dots](/blog/openai-dots-suisse). Dans Workspace, la question est aussi de savoir [quels fils partager avec un mini d’équipe](/blog/google-minis-workspace) lorsque cette fonction sera accessible.
 
 La boîte de réception ne contient plus que ce qui attend une réponse. Une demande ouverte porte une étoile. Une fois traitée, elle part dans Archives. Les pubs et notifications vont dans un dossier « Automated ». Rien n’est jamais supprimé.
 

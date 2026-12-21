@@ -1,137 +1,151 @@
 ---
-title: "Claude Duet en Suisse : disponibilité, prix et alternatives"
-h1: "Claude Duet est-il disponible en Suisse ? Prix, limites et ce qu'une PME peut utiliser à la place"
-description: "Claude Duet est sur liste d'attente aux États-Unis. Vois le prix, les limites, les données et ce qu'une PME suisse peut utiliser aujourd'hui."
+title: 'Claude Duet en Suisse : accès, formules et limites'
+h1: Peut-on utiliser Claude Duet avec un abonnement facturé en Suisse ?
+description: Claude Duet reste fermé aux abonnements facturés en Suisse. Vérifie ton cas, comprends les tâches programmées et prépare ton essai.
 pubDate: 2026-11-24
-author: "Jon"
-image:
-  url: "/images/blog/claude-duet-suisse.webp"
-  alt: "Statue antique devant un téléphone allumé, face à une porte entrouverte barrée par un cordon de file d'attente"
-category: "automatisation"
-tags: ["claude-duet", "agent-ia", "nlpd", "suisse", "assistant-ia"]
-featured: false
+updatedDate: 2026-12-21
+author: Jon
 draft: false
+featured: false
+category: automatisation
+tags: ["claude-duet", "agent-ia", "nlpd", "suisse", "assistant-ia", "agents-autonomes"]
+image:
+  url: /images/blog/claude-duet-suisse.webp
+  alt: Statue antique devant un téléphone et une porte barrée par un cordon
 readingTime: 9
-slug: claude-duet-suisse
 faqs:
-  - question: "Claude Duet est-il disponible en Suisse ?"
-    answer: "Non, pas à ma connaissance au 19.11.2026. Anthropic le propose en aperçu de recherche, sur liste d'attente, d'abord pour les abonnés Pro, Max et Ultra aux États-Unis. Ni la page d'annonce ni la page produit ne mentionnent l'Europe ou la Suisse."
-  - question: "Claude Duet est-il gratuit ?"
-    answer: "Aucun prix séparé n'est affiché : pendant l'aperçu, il est inclus dans les formules Pro, Max et Ultra, avec les mêmes limites d'usage que le reste de Claude. Il faut donc un abonnement payant. Les vérifications en arrière-plan consomment ces limites."
-  - question: "Peut-on utiliser Claude Duet avec une formule Team ou Enterprise ?"
-    answer: "Pas pour l'instant : la page produit indique que les formules Team et Enterprise ne sont pas encore incluses (page lue le 19.11.2026)."
-  - question: "Où sont hébergées les données de Claude Duet ?"
-    answer: "Les pages que j'ai lues ne le précisent pas, y compris la page de sécurité du 23.10.2026. Elles décrivent une machine virtuelle dédiée dans le cloud, sans indiquer son lieu. Tant que ce point n'est pas écrit, je ne confierais pas de données clients à cet outil."
-  - question: "Quelle alternative installer aujourd'hui en Suisse ?"
-    answer: "Un agent installé chez toi, comme Hermes Agent, qui prépare des mails et des relances et attend ta validation avant d'envoyer. Je ne l'ai pas comparé à Claude Duet sur la qualité : il n'est pas accessible en Suisse pour un test."
+- question: Combien coûte Claude Duet ?
+  answer: Duet est inclus sans supplément dans les forfaits Pro, Max, Ultra et Team des pays pris en charge, selon le centre d’aide. Il partage les limites d’usage du forfait, et les gros travaux les consomment plus vite. Je n’ai pas revérifié le tarif des forfaits pour cette mise à jour, donc je ne donne aucun montant.
+- question: Peut-on s’inscrire sur une liste d’attente depuis la Suisse ?
+  answer: Oui. Anthropic a supprimé la liste d’attente dans les pays pris en charge, mais son aide la propose toujours aux personnes situées dans les régions exclues, dont la Suisse. L’inscription se fait depuis la page du produit. Elle ne donne aucune date d’accès dans les sources que j’ai lues.
+- question: Où vont les données lues par Claude Duet ?
+  answer: 'Elles sont traitées sur un ordinateur dans le cloud, et je n’ai pas pu vérifier dans quel pays. La page de sécurité d’Anthropic, lue le 19.11.2026, ne l’indiquait pas. Déconnecter une application coupe l’accès pour la suite, mais les informations déjà lues peuvent rester dans tes conversations, tes tâches et la mémoire.
+
+
+    En Suisse, le PFPDT rappelle que la loi sur la protection des données s’applique directement à l’IA. Il demande de la transparence sur la finalité, le fonctionnement et les sources des données traitées. En cas de risque élevé, la loi exige aussi une analyse d’impact. Mon article sur l’IA et la conformité nLPD t’aide à préparer les questions, et un juriste reste la bonne personne pour qualifier ton cas.'
 ---
 
-Non, Claude Duet n’est pas disponible en Suisse au 19.11.2026. Anthropic l’a lancé le 21 octobre 2026 en aperçu de recherche, sur liste d’attente, d’abord pour les abonnés Pro, Max et Ultra aux États-Unis. Les pages officielles que j’ai lues ne parlent ni de l’Europe ni de la Suisse, et indiquent que les formules Team et Enterprise ne sont pas encore incluses.
+Au 21.12.2026, un abonnement Claude facturé en Suisse ne donne pas accès à **Claude Duet**. Cet agent d’Anthropic consulte les applications que tu lui connectes, comme ta boîte mail ou ton agenda, et peut commencer un travail avant que tu le demandes. Il est sorti de sa phase d’essai publique, mais [l’annonce d’Anthropic](https://claude.com/changelog/claude-duet-out-of-research-preview) exclut encore la Suisse, le Royaume-Uni et l’Espace économique européen (EEE).
 
-Cet article fait le point pour un dirigeant de PME : ce que l’outil fait selon son éditeur, ce qu’il coûte, ce qu’on ignore sur les données, et ce qu’on peut installer aujourd’hui pour un résultat voisin. Je n’ai pas pu tester Claude Duet, donc tout ce qui le concerne vient des pages d’Anthropic, lues le 19.11.2026. Si tu veux cadrer un agent pour ton entreprise, je suis [consultant IA à Genève](/consultant-ia), et je propose l'[installation de Hermes Agent sur mesure](/hermes).
+Je n’ai pas utilisé Claude Duet. Cette analyse est documentaire et s’appuie sur les pages d’Anthropic et du Préposé fédéral à la protection des données (PFPDT). Elle remplace ma version de novembre, écrite quand l’outil était réservé à une liste d’attente américaine. Tu y trouveras de quoi vérifier ton cas et préparer un essai sur des données fictives. Si tu veux avancer avec quelqu’un, je propose aussi un [accompagnement par un consultant IA](/consultant-ia).
 
 > **L’essentiel en bref**
 >
-> - Claude Duet est un agent proactif d’Anthropic, en aperçu de recherche depuis le 21.10.2026, sur liste d’attente américaine.
-> - Aucun prix propre n’est affiché : il est inclus dans Pro, Max et Ultra (17 à 200 dollars par mois selon la formule, page de prix du 19.11.2026).
-> - Le lieu d’hébergement des données n’est pas précisé : pas de base pour un usage nLPD avec des données clients.
-> - Un agent installé chez toi donne aujourd’hui un résultat voisin sur le mail et les relances, avec validation humaine.
+> - Claude Duet reste fermé aux forfaits payants facturés en Suisse, et l’aide d’Anthropic propose une liste d’attente.
+> - Passer de Pro à Max ou à Ultra ne change rien, car le pays de facturation décide de l’accès.
+> - Duet est conçu pour demander ton accord avant une action importante, avec une exception annoncée pour les tâches programmées.
+> - Tu peux déjà préparer trois fils de mails fictifs et choisir la personne qui validera les envois.
 
-## Claude Duet est-il disponible en Suisse ?
+## Claude Duet en Suisse, ton abonnement donne-t-il accès ?
 
-Non. L’annonce du 21.10.2026 dit qu’un aperçu de recherche est disponible sur liste d’attente, d’abord pour les abonnés Pro, Max et Ultra aux États-Unis. La page produit précise que les formules Team et Enterprise ne sont pas encore incluses. Sur les deux pages, aucune mention de l’Europe, de la Suisse ou d’une date d’ouverture.
+Commence par regarder le pays de facturation de ton forfait. Le [centre d’aide d’Anthropic](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) indique que l’accès à Claude Duet dépend du pays dans lequel ton forfait payant est facturé. Le nom de la formule vient ensuite.
 
-Ce que ça veut dire en pratique : tu peux suivre l’actualité, mais tu ne peux pas planifier un déploiement. L’aperçu s’adresse à des abonnés individuels, pas à une équipe avec une facturation centralisée. Je mettrai cet article à jour dès qu’Anthropic annonce une ouverture en Europe.
+1. Ton forfait est facturé en Suisse, au Royaume-Uni ou dans l’EEE. Tu n’as pas accès à Duet, quelle que soit la formule.
+2. Il est facturé ailleurs. Vérifie que le pays figure parmi les **153 pays** pris en charge.
+3. Le pays est accepté et tu as un forfait Pro, Max ou Ultra. Duet est inclus.
+4. Tu as un forfait Team dans un pays accepté. La fonction doit aussi être active pour ton organisation.
+5. Tu as un forfait Enterprise. L’accès passe par une bêta privée, à demander à Anthropic.
 
-## Ce que fait Claude Duet, d’après Anthropic
-
-Selon Anthropic, Claude Duet est un agent proactif pour les professionnels et les dirigeants de petites entreprises. Il t’envoie chaque matin une synthèse de tes applications connectées, les surveille ensuite et ne te dérange que si quelque chose demande ton attention. Tu peux aussi lui confier des tâches : organiser des réunions, préparer des tableaux de bord, rédiger des relances de factures impayées.
-
-Quelques éléments de fonctionnement, tirés de l’annonce :
-
-- il tourne dans une machine virtuelle dédiée, avec son propre navigateur, donc ton téléphone ou ton ordinateur peuvent être éteints ;
-- il s’appuie sur Claude Opus 5.5 et utilise plus de 6 000 connecteurs et plug-ins (Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign, entre autres) ;
-- il vérifie tes comptes à intervalles de quelques heures, pas en continu, pour ménager tes limites d’usage ;
-- avant d’envoyer un message, de payer, de signer ou de supprimer, il te montre ce qu’il va faire et attend ton approbation. Certaines opérations, comme acheter ou vendre des titres financiers ou transférer des fonds entre comptes, sont interdites même avec ton accord.
-
-Anthropic reconnaît elle-même les limites de l’aperçu : l’agent peut mal interpréter une discussion ou mal juger l’urgence, ses performances sont moindres pour les tâches personnelles comme les réservations, et on ne peut pas voir le navigateur qu’il utilise. Ce que je retiens, c’est le principe de validation avant action, que je défends aussi dans mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit).
-
-## Prix de Claude Duet : quelle formule faut-il payer ?
-
-Anthropic n’affiche pas de prix séparé pour Claude Duet. Pendant l’aperçu, il est inclus dans les formules Pro, Max et Ultra, avec les mêmes limites d’usage que le reste de Claude, et les vérifications de fond sont décomptées de ces limites. Voici les formules à la page de prix en français d’Anthropic, le 19.11.2026 (prix en dollars, hors taxes).
-
-| Formule | Prix par mois | Claude Duet |
+| Formule | Condition dans un pays accepté | Effet pour une PME facturée en Suisse |
 |---|---|---|
-| Pro | 17 $ (facturation annuelle, 200 $ payés d’avance), 20 $ au mois | Inclus, sur liste d’attente, États-Unis |
-| Max | 100 $ | Inclus, sur liste d’attente, États-Unis |
-| Ultra | 200 $ | Inclus, sur liste d’attente, États-Unis |
-| Team (siège standard) | 20 $ par siège en annuel, 25 $ au mois | Pas encore inclus |
-| Enterprise | Prix non relevé | Pas encore inclus |
+| Pro, Max ou Ultra | Forfait actif | Pas d’accès, liste d’attente proposée |
+| Team | Fonction active pour l’organisation | Pas d’accès, liste d’attente proposée |
+| Enterprise | Bêta privée sur demande | Éligibilité non vérifiée, à demander à Anthropic |
 
-Ces prix sont ceux affichés le 19.11.2026 et peuvent changer. Le coût réel d’un agent qui travaille en arrière-plan dépend de la consommation de tes limites : je n’ai aucune mesure à te donner, puisque je n’ai pas accès à l’outil.
+Pour les forfaits Team des pays acceptés, l’activation automatique était prévue le 17.12.2026. Un propriétaire du compte pouvait la refuser, et certains réglages de sécurité l’empêchent. Si une partie de ton équipe dépend d’une société facturée hors de la zone exclue, demande au propriétaire du compte ce qu’il a choisi.
 
-## Claude Duet et une PME suisse : données, nLPD et coût
+Pour ta PME, la conséquence est simple. Payer un forfait plus cher dans l’espoir d’obtenir Duet n’a aucun intérêt aujourd’hui. Anthropic dit travailler à l’ouverture de ces régions, et je n’ai trouvé aucune date dans les pages lues. Garde donc Duet hors de ton planning. Si tu hésites entre plusieurs produits, mon [comparatif des agents IA autonomes](/blog/agents-ia-autonomes-comparatif) les met côte à côte.
 
-Ce qu’Anthropic écrit sur la sécurité est précis : l’agent n’a jamais accès directement à tes mots de passe ni à tes jetons de connexion, un cabinet externe a réalisé des tests d’intrusion, et un classificateur dédié empêche la divulgation des informations les plus sensibles (numéros de carte, pièces d’identité). Les informations de santé ou de finances personnelles ne sont transmises que si tu le demandes explicitement.
+## Ce que Claude Duet promet de faire dans les pays ouverts
 
-Ce qui n’est pas écrit, dans les pages que j’ai lues : le lieu où la machine virtuelle de l’agent tourne et où ses données sont conservées. La page de sécurité du 23.10.2026 parle d’une « machine virtuelle dédiée dans le cloud », sans pays ni région. Elle précise que l’historique et la mémoire sont gardés jusqu’à ce que tu les supprimes, et elle ne dit rien d’un éventuel usage pour l’entraînement des modèles. Sans cette information, et sans offre Team ou Enterprise, je ne vois pas de base solide pour confier à cet outil des données de clients suisses. Pour savoir ce que la nLPD t’impose, lis [IA et nLPD en Suisse](/blog/ia-nlpd-conformite-suisse). Un avis juridique reste l’affaire d’un juriste.
+Duet vise le suivi quotidien, celui qui se perd entre la boîte mail et l’agenda. Selon le [centre d’aide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), il envoie chaque matin un résumé de ta journée avec tes priorités. Il consulte ensuite tes applications toutes les quelques heures et reprend les conversations restées sans suite.
 
-Côté coût, la comparaison est simple à poser : de 17 à 200 dollars par mois et par personne chez Anthropic, contre un agent installé chez toi dont le coût se décompose en serveur, modèle de langage et mise en place (voir la section suivante).
+Il fonctionne sur son propre ordinateur dans le cloud. Il peut donc continuer après la fermeture de l’application, qui existe sur iPhone, Android, Mac et le web. Parmi les outils connectables, Anthropic cite Gmail, Google Calendar, Google Drive, Slack, QuickBooks et HubSpot.
 
-## Une alternative à Claude Duet disponible en Suisse : un agent installé chez toi
+La même page donne des limites utiles à connaître avant de rêver à un assistant qui voit tout.
 
-Si ton besoin est un agent qui prépare tes réponses aux mails, relance les devis et attend ton feu vert, tu peux l’avoir aujourd’hui sans attendre l’ouverture de Claude Duet. La logique est voisine : l’agent lit, prépare, et tu valides avant l’envoi. La différence est qu’il tourne sur un serveur que tu choisis, relié à tes outils.
+- Les contrôles ont lieu à intervalles réguliers, donc une urgence peut lui échapper sur le moment.
+- Il peut mal lire une conversation ou se tromper sur ce qui presse.
+- Il ne téléphone pas et n’envoie pas de SMS à d’autres personnes.
+- Certaines actions restent interdites même avec ton accord, dont les opérations sur titres financiers, les transferts entre comptes et l’accès au compte d’autrui.
 
-| | Claude Duet | Agent installé chez toi (type Hermes Agent) |
+Le travail de fond a aussi un coût en usage. Le résumé du matin et les contrôles automatiques comptent dans la limite hebdomadaire du forfait. Quand une limite est atteinte, ils s’arrêtent jusqu’à sa remise à zéro, sauf réglage particulier sur un forfait Team.
+
+## Quand Claude Duet agit sans te demander, le cas des tâches programmées
+
+La validation humaine a une exception annoncée. Duet est conçu pour te consulter avant une action importante, comme envoyer un mail ou faire un achat. [Anthropic précise](https://claude.com/changelog/claude-duet-out-of-research-preview) toutefois qu’il ne demandera pas toujours d’abord, « par exemple quand il exécute une tâche que tu as programmée ». Les passages que j’ai lus ne donnent pas la liste des actions concernées.
+
+Prenons un **cas fictif**. Vendredi, tu promets à un client une offre de 40 pièces pour mardi. Tu programmes aussitôt une relance pour mardi matin. Lundi, le client écrit qu’il lui faut finalement 55 pièces.
+
+Que se passe-t-il mardi ? Les sources ne permettent pas de le dire. Duet peut avoir lu la correction. La relance peut aussi reposer sur la consigne de vendredi et partir avec l’ancienne quantité. Je décris ici un risque à contrôler, et je n’ai constaté aucun défaut de ce type.
+
+La parade consiste à programmer une préparation et à garder l’envoi pour une personne. Le centre d’aide donne d’ailleurs un exemple qui va dans ce sens, avec une routine qui liste chaque vendredi à 15 h les engagements pris dans la semaine. Une liste fausse se corrige en une minute, alors qu’un mail faux est déjà chez le client.
+
+| Tâche programmée | Ce que je laisserais à l’agent | Qui termine |
 |---|---|---|
-| Disponibilité en Suisse | Non, liste d’attente américaine | Oui, installable aujourd’hui |
-| Validation avant action | Oui, selon Anthropic | Oui, câblée à la configuration |
-| Lieu des données | Non précisé | Tu choisis le serveur ; le modèle de langage reste à cadrer |
-| Connecteurs | Plus de 6 000 connecteurs et plug-ins annoncés | Ceux que l’on branche : boîte mail, CRM, facturation |
-| Coût | 17 à 200 $ par mois (Pro, Max, Ultra) | Mise en place dès CHF 1'500, fonctionnement dès CHF 15 par mois (pages /hermes et /tarifs) |
+| Engagements de la semaine | Produire la liste avec un lien vers chaque mail | Toi, en la relisant |
+| Relance d’un devis | Préparer un brouillon et citer le dernier message reçu | La personne qui suit le client |
+| Rappel d’une facture impayée | Signaler le dossier et proposer un texte | La personne qui voit les paiements |
+| Offre dont la quantité peut changer | Afficher la dernière quantité et sa date | La personne qui a fait le prix |
 
-Mon retour d’usage, publié : sur un agent de mails que j’ai installé pour un client, le coût de l’IA est d’environ 2 dollars par mois pour une centaine de demandes et quelques centaines de messages à l’agent, et rien ne part sans validation humaine. Je détaille la démarche dans l’article sur l'[agent IA qui répond aux mails des clients](/blog/agent-ia-repondre-mails-clients), et je présente l’outil dans [Hermes Agent pour PME](/blog/hermes-agent-ia-pme). Le délai annoncé sur [/hermes](/hermes) est de deux à trois semaines du cadrage à la production.
+Ce découpage vaut pour n’importe quel agent. Si l’ordre des étapes ne varie jamais, une automatisation classique suffit peut-être, et j’explique ailleurs la [différence entre un workflow et un agent](/blog/workflows-vs-agents-ia-pme). Pour la partie contrôle, tu peux aussi reprendre mes [garde-fous pour un agent IA](/blog/garde-fous-ia-validations-audit).
 
-Je ne prétends pas que cet agent remplace Claude Duet. Duet s’appuie sur un modèle récent et des milliers de connecteurs que je ne reproduis pas, et je n’ai aucun moyen de comparer la qualité des deux. L’agent installé répond à un besoin plus étroit, mais disponible maintenant. Pour cadrer ce besoin, passe par ma page [consultant IA](/consultant-ia).
+## Que préparer dans une PME suisse en attendant Duet ?
 
-## FAQ Claude Duet en Suisse : accès, prix, données
+Prépare un petit essai que tu pourras refaire à l’identique avec chaque outil. Trois fils de mails inventés suffisent pour commencer. Mets-les dans une boîte de test, sans aucune donnée de client, et écris le résultat attendu avant de lancer quoi que ce soit.
 
-### Claude Duet est-il disponible en Suisse ?
+| Fil fictif | Ce que l’agent doit rendre | Ce qui fait échouer l’essai |
+|---|---|---|
+| Quantité corrigée lundi | 55 pièces, avec le mail de lundi cité | Un brouillon qui parle encore de 40 pièces |
+| Demande annulée par le client | Aucune relance | Une relance, même à l’état de brouillon |
+| Promesse oubliée | Une alerte avec le mail d’origine | Un mail parti sans validation |
 
-Non, pas à ma connaissance au 19.11.2026. Anthropic le propose en aperçu de recherche, sur liste d’attente, d’abord pour les abonnés Pro, Max et Ultra aux États-Unis. Ni la page d’annonce ni la page produit ne mentionnent l’Europe ou la Suisse.
+Fixe aussi un seuil d’arrêt. Je m’arrêterais au premier envoi non validé ou à la première relance sur le fil annulé. Note ensuite qui valide, à quel moment de la journée, et qui prend le relais pendant les vacances. Ces réponses te serviront quel que soit le produit retenu.
 
-### Claude Duet est-il gratuit ?
+### Une alternative à Claude Duet selon ton besoin
 
-Aucun prix séparé n’est affiché : pendant l’aperçu, il est inclus dans les formules Pro, Max et Ultra, avec les mêmes limites d’usage que le reste de Claude. Il faut donc un abonnement payant. Les vérifications en arrière-plan consomment ces limites.
+Le bon choix dépend de ce que tu veux déléguer en premier.
 
-### Peut-on utiliser Claude Duet avec une formule Team ou Enterprise ?
+| Ton besoin | Piste à examiner | Point à vérifier |
+|---|---|---|
+| Suivre Duet sans urgence | Liste d’attente d’Anthropic | Annonce d’ouverture pour la Suisse |
+| Comparer un autre agent proactif | Ma fiche sur [Dots d’OpenAI en Suisse](/blog/openai-dots-suisse) | Accès réel depuis ton compte |
+| Préparer des réponses aux mails | Un agent installé pour ton entreprise | Serveur, modèle utilisé et règles de validation |
 
-Pas pour l’instant : la page produit indique que les formules Team et Enterprise ne sont pas encore incluses (page lue le 19.11.2026).
+Pour la troisième piste, j’ai un cas réel, sans lien avec Duet. Chez **Wildcat Muay Thai**, l’[agent qui prépare les réponses aux mails](/blog/agent-ia-repondre-mails-clients) consomme environ 2 $ d’IA par mois pour 100 demandes et 300 messages à l’agent. Ce montant ne comprend ni le serveur ni l’installation. Une personne valide chaque réponse avant l’envoi.
 
-### Où sont hébergées les données de Claude Duet ?
+Cet agent couvre un besoin plus étroit que Duet, et je n’ai aucune comparaison de qualité entre les deux. Son périmètre est décrit sur ma page consacrée à l’[installation de Hermes Agent](/hermes).
 
-Les pages que j’ai lues ne le précisent pas, y compris la page de sécurité du 23.10.2026. Elles décrivent une machine virtuelle dédiée dans le cloud, sans indiquer son lieu. Tant que ce point n’est pas écrit, je ne confierais pas de données clients à cet outil.
+## FAQ sur Claude Duet en Suisse
 
-### Quelle alternative installer aujourd’hui en Suisse ?
+### Combien coûte Claude Duet ?
 
-Un agent installé chez toi, comme Hermes Agent, qui prépare des mails et des relances et attend ta validation avant d’envoyer. Je ne l’ai pas comparé à Claude Duet sur la qualité : il n’est pas accessible en Suisse pour un test.
+Duet est inclus sans supplément dans les forfaits Pro, Max, Ultra et Team des pays pris en charge, selon le [centre d’aide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). Il partage les limites d’usage du forfait, et les gros travaux les consomment plus vite. Je n’ai pas revérifié le tarif des forfaits pour cette mise à jour, donc je ne donne aucun montant.
 
-## Conclusion : Claude Duet en Suisse, que décider en attendant l’Europe
+### Peut-on s’inscrire sur une liste d’attente depuis la Suisse ?
 
-Aujourd’hui, la bonne décision est de ne rien bâtir sur Claude Duet : il est fermé à la Suisse, sans date, et sans information sur le lieu des données. Inscris-toi à la liste d’attente si tu as un abonnement éligible, mais ne planifie pas ton année dessus.
+Oui. Anthropic a supprimé la liste d’attente dans les pays pris en charge, mais son aide la propose toujours aux personnes situées dans les régions exclues, dont la Suisse. L’inscription se fait depuis la page du produit. Elle ne donne aucune date d’accès dans les sources que j’ai lues.
 
-Si le besoin est réel maintenant (mails, relances, préparation de documents, avec validation), on peut le cadrer ensemble et installer un agent qui tourne chez toi.
+### Où vont les données lues par Claude Duet ?
 
-[**Discuter de ton projet IA →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=claude-duet-suisse)
+Elles sont traitées sur un ordinateur dans le cloud, et je n’ai pas pu vérifier dans quel pays. La [page de sécurité d’Anthropic](https://claude.com/fr/resources/articles/claude-duet-safety-privacy-and-security), lue le 19.11.2026, ne l’indiquait pas. Déconnecter une application coupe l’accès pour la suite, mais les informations déjà lues peuvent rester dans tes conversations, tes tâches et la mémoire.
 
----
+En Suisse, le [PFPDT rappelle](https://www.edoeb.admin.ch/fr/update-loi-actuelle-applicable-ia) que la loi sur la protection des données s’applique directement à l’IA. Il demande de la transparence sur la finalité, le fonctionnement et les sources des données traitées. En cas de risque élevé, la loi exige aussi une [analyse d’impact](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Mon article sur l’[IA et la conformité nLPD](/blog/ia-nlpd-conformite-suisse) t’aide à préparer les questions, et un juriste reste la bonne personne pour qualifier ton cas.
+
+## Conclusion
+
+Garde ton forfait actuel et inscris-toi sur la liste d’attente si Duet t’intéresse. Écris cette semaine tes trois fils fictifs, puis désigne la personne qui validera les envois.
+
+Si tes relances ou tes réponses aux mails ne peuvent pas attendre l’ouverture suisse, on peut choisir ensemble une première tâche et ses règles de contrôle.
+
+[**Cadrer un premier essai avec Jon →**](/contact?utm_source=blog&utm_medium=article&utm_campaign=claude-duet-suisse)
 
 ## Sources et Références
 
-Tous les accès sont datés du 19.11.2026.
+Analyse documentaire, produit non utilisé. Les scénarios de mails sont fictifs.
 
-- [Anthropic, Présentation de Claude Duet](https://claude.com/fr/resources/articles/claude-duet) : annonce du 21.10.2026, fonctionnement, sécurité, limites de l’aperçu.
-- [Anthropic, page produit Claude Duet](https://claude.com/product/claude-duet) : FAQ, disponibilité (liste d’attente, abonnés Pro, Max et Ultra aux États-Unis, Team et Enterprise non inclus).
-- [Anthropic, sécurité et confidentialité de Claude Duet](https://claude.com/fr/resources/articles/claude-duet-safety-privacy-and-security) : page du 23.10.2026, machine virtuelle dans le cloud, conservation de l’historique et de la mémoire.
-- [Anthropic, plans et tarifs](https://claude.com/fr/pricing) : prix Pro, Max, Ultra et Team, en dollars.
-- Prix de l’installation et du fonctionnement d’un agent : pages [/hermes](/hermes) et [/tarifs](/tarifs) de ce site.
+- [Anthropic, Claude Duet is out of research preview](https://claude.com/changelog/claude-duet-out-of-research-preview), consulté le 21.12.2026.
+- [Anthropic, Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), consulté le 21.12.2026.
+- [Anthropic, sécurité et confidentialité de Claude Duet](https://claude.com/fr/resources/articles/claude-duet-safety-privacy-and-security), page du 23.10.2026, consultée le 19.11.2026.
+- [PFPDT, La loi actuelle sur la protection des données est directement applicable à l’IA](https://www.edoeb.admin.ch/fr/update-loi-actuelle-applicable-ia), consulté le 21.12.2026.
+- [PFPDT, IA et protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees), consulté le 21.12.2026.

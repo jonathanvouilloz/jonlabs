@@ -3,6 +3,7 @@ title: "IA suisse pour PME : comparatif Euria, Swisscom, Apertus"
 h1: "IA suisse pour une PME : comparatif des assistants, de leurs prix et du lieu des données"
 description: "Euria, Swisscom, Apertus, ChatGPT, Claude, Copilot : prix et lieu des données au 19.11.2026, sur doc. Compare, puis cadre ton besoin."
 pubDate: 2026-12-02
+updatedDate: 2026-12-21
 author: "Jon"
 image:
   url: "/images/blog/assistant-ia-suisse-comparatif.webp"
@@ -49,7 +50,7 @@ Aucun **assistant IA suisse** ou étranger ne règle les trois critères à la f
 | Claude (Anthropic) | Assistant étranger | Team dès 20 $ par siège et par mois en annuel | Non précisé sur les pages lues | Non relevé |
 | Copilot Business (Microsoft) | Module de Microsoft 365 | CHF 14.57 HT par utilisateur et par mois en annuel, prix promotionnel de première année jusqu’au 31.12.2026 | Non précisé sur les pages lues | Dans Microsoft 365 |
 | Grok Bot (xAI) | Agent étranger | Inclus dès Premium, 30 $ par mois | États-Unis, selon xAI | Agit dans des applications, selon xAI |
-| Claude Duet (Anthropic) | Agent étranger | Inclus dans Pro, Max et Ultra ; liste d’attente aux États-Unis | Non précisé sur les pages lues | Connecteurs annoncés par Anthropic |
+| Claude Duet (Anthropic) | Agent étranger | Pro, Max, Ultra et Team dans les pays admis, facturation suisse exclue | À vérifier selon contrat | Peut commencer une tâche de sa propre initiative |
 | Agent sur mesure | Agent installé | Mise en place dès CHF 1'500, fonctionnement dès CHF 15 par mois | Tu choisis le serveur ; le modèle reste à cadrer | Ta boîte mail, ton CRM, ta facturation |
 
 Chaque prix reste dans la devise de l’éditeur : sans taux de change daté, je n’ai rien converti.
@@ -106,7 +107,7 @@ Pour **Claude en entreprise**, les prix sont en dollars et hors taxes ; Team v
 
 **Copilot pour l’entreprise** prend la forme de Copilot Business, un module complémentaire réservé aux clients Microsoft 365 Business éligibles. Microsoft indique que les requêtes restent dans les limites du service Microsoft 365, sans nommer de pays sur sa page de prix.
 
-Deux agents étrangers reviennent dans la même recherche. Grok Bot, de xAI, est inclus dans les formules Premium (30 $ par mois), Super (100 $) et Ultra (200 $) de The X Subscription, et ses ordinateurs tournent aux États-Unis selon xAI : voir [Grok Bot pour une PME suisse](/blog/grok-bot-pme-suisse). Claude Duet, l’agent d’Anthropic, est sur liste d’attente aux États-Unis, pas encore inclus dans Team ni Enterprise, et le lieu de ses données n’est pas précisé : voir [Claude Duet en Suisse](/blog/claude-duet-suisse).
+Mise à jour du 21 décembre 2026. [Grok Bot](/blog/grok-bot-pme-suisse) utilise un ordinateur aux États-Unis. [Claude Duet](/blog/claude-duet-suisse) reste inaccessible avec une facturation suisse, y compris sur Team. En revanche, tu peux essayer [Dots dans ChatGPT](/blog/openai-dots-suisse) avec un abonnement compatible ou [Muse depuis WhatsApp](/blog/meta-muse-suisse). Pour distinguer une réponse dans le chat d’une action dans tes applications, consulte le [comparatif des cinq agents autonomes](/blog/agents-ia-autonomes-comparatif).
 
 Sans test, je ne compare pas la qualité des réponses. Un article consacré aux offres de Claude suivra.
 

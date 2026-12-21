@@ -3,6 +3,7 @@ title: "Intégrer un agent IA à tes outils existants"
 h1: "Intégrer un agent IA à tes outils existants : API, MCP ou no-code, comment choisir"
 description: "Intégrer un agent IA à ton CRM ou ERP existant : no-code (n8n/Make), MCP ou API sur mesure. Coûts et sécurité en CHF."
 pubDate: 2026-08-31
+updatedDate: 2026-12-21
 image:
   url: "/images/blog/integrer-agent-ia-outils-existants.webp"
   alt: "Comparatif no-code, MCP et API pour intégrer un agent IA à ses outils existants"
@@ -91,6 +92,8 @@ Un seul outil, un cas d’usage simple et bien délimité (trier des emails, cr�
 Dans la pratique, une intégration mélange souvent les trois : du no-code pour les connexions simples, un morceau d’API sur mesure pour le système propriétaire qui bloque, parfois un serveur MCP pour standardiser l’accès une fois que plusieurs agents sont en jeu. Ce n’est pas un choix exclusif, c’est une combinaison à ajuster selon le terrain.
 
 ## Sécurité des données pendant l’intégration
+
+Si ton équipe travaille dans Drive, décide d’abord à qui appartiendra la connexion. Le cas des [minis annoncés pour Google Workspace](/blog/google-minis-workspace) montre comment l’accès change entre ton propre compte et un compte d’équipe.
 
 La sécurité d’une intégration d’agent IA repose sur un principe simple : donner uniquement les permissions minimales nécessaires, jamais un accès total au système connecté. Un agent qui n’a besoin de lire que les dossiers clients d’une seule équipe ne doit pas recevoir un accès administrateur à l’ensemble du CRM.
 
