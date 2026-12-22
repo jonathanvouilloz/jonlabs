@@ -1,7 +1,7 @@
 ---
-title: "Parler à Claude Code : appel vocal, limites et rangement"
-h1: "Parler à Claude Code et l'entendre répondre : lancer un appel vocal et ranger ses fichiers pour qu'il réponde juste"
-description: "Lancer un appel vocal dans Claude Code, ce qui est documenté ou non, et ranger tes fichiers pour que l'agent réponde juste. Modèles à copier."
+title: "Mode vocal Claude Code : test de Voice Call en bêta"
+h1: "Le mode vocal « Voice Call » de Claude Code est disponible en bêta : mon test"
+description: "J'ai testé Voice Call, le mode vocal de Claude Code en bêta : lancer un appel, ses limites, et ranger tes fichiers pour que l'agent réponde juste."
 pubDate: 2026-12-22
 author: "Jon"
 image:
