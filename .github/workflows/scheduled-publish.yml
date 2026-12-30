@@ -7,29 +7,29 @@ name: Scheduled publish (quotidien)
 # chaque matin pour faire passer en ligne les articles
 # dont le pubDate est arrivé à échéance.
 #
-# Pré-requis : créer un Deploy Hook côté Vercel
-#   Vercel → Project → Settings → Git → Deploy Hooks (branche main)
+# Pré-requis : un deploy hook Cloudflare sur le Worker « jonlabs »
+#   Workers & Pages → jonlabs → Settings → Builds → Deploy Hooks (branche main)
 # puis l'enregistrer en secret GitHub :
 #   Repo → Settings → Secrets and variables → Actions → New secret
-#   Name: VERCEL_DEPLOY_HOOK_URL
+#   Name: DEPLOY_HOOK
 
 on:
   schedule:
     # 05:00 UTC = 06:00 en hiver, 07:00 en été. Tous les jours.
     - cron: '0 5 * * *'
-    # Ponctuel : design-ia-3-methodes sort le 14.12.2026 à 18:00 (17:00 UTC). À retirer ensuite.
-    - cron: '0 17 14 12 *'
   workflow_dispatch: {}
 
 jobs:
   trigger-rebuild:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Vercel Deploy Hook
+      - name: Trigger Cloudflare deploy hook
+        env:
+          DEPLOY_HOOK: ${{ secrets.DEPLOY_HOOK }}
         run: |
-          if [ -z "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}" ]; then
-            echo "::error::Secret VERCEL_DEPLOY_HOOK_URL manquant. Voir l'en-tête de ce workflow."
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "::error::Secret DEPLOY_HOOK manquant. Voir l'en-tête de ce workflow."
             exit 1
           fi
-          curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"
-          echo "Rebuild Vercel déclenché."
+          curl -fsS -o /dev/null -X POST "$DEPLOY_HOOK"
+          echo "Rebuild Cloudflare déclenché."
