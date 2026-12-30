@@ -1,0 +1,16 @@
+// Cloudflare Workers, fichiers statiques. Build : npm run build ; déploiement : npx wrangler deploy.
+// Worker de test : npx wrangler deploy --name jonlabs-test. Détail : docs/features/hosting-cloudflare.md.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jonlabs",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash"
+  },
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": { "enabled": true }
+}

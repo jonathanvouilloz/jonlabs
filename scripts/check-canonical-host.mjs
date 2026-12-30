@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Garde-fou d'hôte canonique — branché en `prebuild`, tourne donc aussi sur Vercel.
+// Garde-fou d'hôte canonique — branché en `prebuild`, tourne donc aussi chez l'hébergeur.
 //
 // Pourquoi : le 308 non-www → www et le <link rel="canonical"> sont corrects, mais tant que
 // le repo PUBLIE des URLs `https://jonlabs.ch` (sans www), Google garde l'hôte vivant comme

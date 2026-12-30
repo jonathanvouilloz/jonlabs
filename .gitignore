@@ -83,3 +83,6 @@ src/assets/illustrations/_masters/
 # sorties de pipeline visuel (bannieres, exports) — hors repo
 /outputs/
 .project-cache/
+
+# état local de wrangler
+.wrangler/
