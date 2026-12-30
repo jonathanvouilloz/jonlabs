@@ -74,6 +74,7 @@ await run('fichiers', files.filter(({ path }) => !sources.has(path)), async ({ f
   expect('fichiers', path, 'contenu identique', Buffer.from(await res.arrayBuffer()).equals(readFileSync(`dist${file}`)), true);
   expect('fichiers', path, 'HSTS', res.headers.get('strict-transport-security'), 'max-age=63072000');
   expect('fichiers', path, 'noindex', /noindex/.test(res.headers.get('x-robots-tag') ?? ''), noindexHost || path.startsWith('/tools/'));
+  if (path.endsWith('.txt')) expect('fichiers', path, 'type', res.headers.get('content-type'), 'text/plain; charset=utf-8');
   const cache = path.startsWith('/_astro/') ? 'public, max-age=31536000, immutable' : 'public, max-age=0, must-revalidate';
   expect('fichiers', path, 'cache', res.headers.get('cache-control'), cache);
 });
@@ -81,12 +82,23 @@ await run('fichiers', files.filter(({ path }) => !sources.has(path)), async ({ f
 await run('410', ['/jonvolio', '/jonvolio/blog', '/jonvolio/blog/a?b=1'], async (path) =>
   expect('410', path, 'statut', (await get(path)).status, 410),
 );
-await run('404', ['/inconnu', '/blog/inconnu', '/_astro/inconnu.js', '/About', '/jonvolio-x'], async (path) => {
+await run('404', ['/inconnu', '/blog/inconnu', '/_astro/inconnu.js', '/videos/inconnu.mp4', '/About', '/jonvolio-x'], async (path) => {
   const res = await get(path);
   expect('404', path, 'statut', res.status, 404);
   expect('404', path, 'page 404', (await res.text()).includes('Page introuvable'), true);
   expect('404', path, 'cache', /immutable/.test(res.headers.get('cache-control') ?? ''), false);
 });
+const video = files.find(({ path }) => path.endsWith('.mp4'));
+const content = readFileSync(`dist${video.file}`);
+const size = content.length;
+await run('vidéo par morceaux', [['0-1', 0, 2], ['100-', 100, size], ['-500', size - 500, size], [`0-${size * 2}`, 0, size]], async ([range, from, to]) => {
+  const res = await fetch(base + video.path, { headers: { Range: `bytes=${range}` } });
+  expect('vidéo par morceaux', range, 'statut', res.status, 206);
+  expect('vidéo par morceaux', range, 'content-range', res.headers.get('content-range'), `bytes ${from}-${to - 1}/${size}`);
+  expect('vidéo par morceaux', range, 'contenu', Buffer.from(await res.arrayBuffer()).equals(content.subarray(from, to)), true);
+});
+const outside = await fetch(base + video.path, { headers: { Range: `bytes=${size}-` } });
+expect('vidéo par morceaux', 'hors fichier', 'statut', outside.status, 416);
 // Une barre finale ne doit jamais envoyer vers un autre site.
 await run('redirection ouverte', ['//example.com/', '/%5Cexample.com/'], async (path) => {
   const target = (await get(path)).headers.get('location') ?? '/';

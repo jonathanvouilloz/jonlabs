@@ -25,6 +25,9 @@ const headerRules = headers.map(({ source, headers: list }) => {
 headerRules.push(
   '/_astro/*\n  Cache-Control: public, max-age=31536000, immutable',
   '/*\n  Strict-Transport-Security: max-age=63072000',
+  // Cloudflare n'annonce pas l'encodage des fichiers texte : sans lui, le navigateur casse les accents de llms.txt.
+  '/*.txt\n  Content-Type: text/plain; charset=utf-8',
+  '/*.md\n  Content-Type: text/markdown; charset=utf-8',
   // Adresses de test et de préversion seulement : la règle porte sur l'hôte, elle ne peut pas toucher www.jonlabs.ch.
   'https://:worker.:account.workers.dev/*\n  X-Robots-Tag: noindex',
 );

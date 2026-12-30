@@ -3,7 +3,7 @@
 > **Statut** : PRÊT, bascule du domaine à faire · **Préparé** : 2026-12-30 · branche `cloudflare-migration`
 
 ## Ce que ça fait
-Le site est servi par un Worker Cloudflare `jonlabs` (compte qui détient déjà la zone `jonlabs.ch`) à la place de Vercel. Tout est en fichiers statiques ; le code du Worker ne tourne que pour les adresses sans fichier ni redirection (404 et 410).
+Le site est servi par un Worker Cloudflare `jonlabs` (compte qui détient déjà la zone `jonlabs.ch`) à la place de Vercel. Tout est en fichiers statiques ; le code du Worker ne tourne que pour les vidéos et pour les adresses sans fichier ni redirection (404 et 410).
 
 ## Comment ça marche
 ```
@@ -12,7 +12,8 @@ npm run build
   postbuild   ─► og-images.mjs, puis cloudflare-assets.mjs (vercel.json ─► dist/_redirects et dist/_headers)
 npx wrangler deploy ─► Worker « jonlabs »
 
-requête ─► _redirects (308) ─► fichier de dist/ ─► sinon worker/index.js : 410 sur /jonvolio, 404 ailleurs
+/videos/* ─► worker/index.js (réponses partielles 206)
+autre requête ─► _redirects (308) ─► fichier de dist/ ─► sinon worker/index.js : 410 sur /jonvolio, 404 ailleurs
 ```
 
 ## Carte du code
@@ -20,7 +21,7 @@ requête ─► _redirects (308) ─► fichier de dist/ ─► sinon worker/ind
 |---|---|
 | `vercel.json` | **Source unique des redirections**, lue par Vercel et par le script ci-dessous |
 | `scripts/cloudflare-assets.mjs` | Traduit `vercel.json` ; le build échoue sur une règle non traduisible (motif, `has`, non permanente) |
-| `worker/index.js` | 404 et 410 (la page 410 vient de `api/gone.js`, partagée avec Vercel) |
+| `worker/index.js` | Vidéos lues par morceaux (en-tête Range, exigé par Safari, ignoré par les fichiers statiques Cloudflare), 404 et 410 (la page 410 vient de `api/gone.js`, partagée avec Vercel) |
 | `src/pages/404.astro` | Page 404 (Vercel affichait la sienne, Cloudflare n'en a pas) |
 | `wrangler.jsonc` | Nom du Worker, dossier servi, barre finale |
 | `scripts/check-parity.mjs` | Contrôle d'un déploiement : redirections, sitemap, fichiers, en-têtes, 404, 410 |
@@ -46,7 +47,7 @@ En local : `npx wrangler dev`, puis le même script sur `http://localhost:8787`.
 - Secret GitHub `DEPLOY_HOOK` : URL du deploy hook Workers Builds. Remplace `VERCEL_DEPLOY_HOOK_URL`.
 
 ## Bascule
-1. Relier le dépôt au Worker `jonlabs` (Workers Builds) et fusionner la branche dans `main` : le Worker se déploie sur son adresse `workers.dev`. Y lancer `check-parity.mjs`.
+1. Fusionner la branche dans `main`, puis importer le dépôt dans Workers & Pages (Workers Builds) : le Worker `jonlabs` se crée et se déploie sur son adresse `workers.dev`. Y lancer `check-parity.mjs`.
 2. Créer le deploy hook (branche `main`) et le secret GitHub `DEPLOY_HOOK`.
 3. Créer la Redirect Rule de la zone, avant de toucher au DNS. Condition : `(http.host eq "jonlabs.ch") or (http.host eq "www.jonlabs.ch" and not ssl)`. Cible dynamique : `concat("https://www.jonlabs.ch", http.request.uri.path)`, statut 308, query string conservée.
 4. Noter les enregistrements DNS actuels : A `jonlabs.ch` → `216.150.1.1` ; CNAME `www` → `632f875444654ce9.vercel-dns-017.com`.

@@ -8,7 +8,9 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "html_handling": "drop-trailing-slash"
+    "html_handling": "drop-trailing-slash",
+    // Lecture par morceaux des vidéos (Safari), voir worker/index.js.
+    "run_worker_first": ["/videos/*"]
   },
   "workers_dev": true,
   "preview_urls": true,
