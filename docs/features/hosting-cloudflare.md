@@ -1,6 +1,6 @@
 # Hébergement Cloudflare Workers
 
-> **Statut** : PRÊT, bascule du domaine à faire · **Préparé** : 2026-12-30
+> **Statut** : EN PRODUCTION depuis le 2026-12-30
 
 ## Ce que ça fait
 Le site est servi par un Worker Cloudflare `jonlabs` (compte qui détient déjà la zone `jonlabs.ch`) à la place de Vercel. Tout est en fichiers statiques ; le code du Worker ne tourne que pour les vidéos et pour les adresses sans fichier ni redirection (404 et 410).
@@ -43,16 +43,12 @@ En local : `npx wrangler dev`, puis le même script sur `http://localhost:8787`.
 
 ## Configuration
 - Aucune variable d'environnement ni secret de build ou d'exécution : la clé Web3Forms est publique et dans le code.
-- Workers Builds (branche `main`) : build `npm run build`, déploiement `npx wrangler deploy`.
+- Workers Builds (branche `main` seulement, pas d'aperçu des autres branches) : build `npm run build`, déploiement `npx wrangler deploy`, jeton `jonlabs build token`.
 - Secret GitHub `DEPLOY_HOOK` : URL du deploy hook Workers Builds. Remplace `VERCEL_DEPLOY_HOOK_URL`.
 
-## Bascule
-1. Le Worker `jonlabs` est déployé à la main depuis `main`. Le relier au dépôt : Workers & Pages → jonlabs → Settings → Builds → Connect (branche `main`, build `npm run build`, déploiement `npx wrangler deploy`).
-2. Créer le deploy hook (branche `main`) et le secret GitHub `DEPLOY_HOOK`.
-3. Créer la Redirect Rule de la zone, avant de toucher au DNS. Condition : `(http.host eq "jonlabs.ch") or (http.host eq "www.jonlabs.ch" and not ssl)`. Cible dynamique : `concat("https://www.jonlabs.ch", http.request.uri.path)`, statut 308, query string conservée.
-4. Noter les enregistrements DNS actuels : A `jonlabs.ch` → `216.150.1.1` ; CNAME `www` → `632f875444654ce9.vercel-dns-017.com`.
-5. Supprimer le CNAME `www`, puis ajouter `www.jonlabs.ch` en Custom Domain du Worker. Ne pas y ajouter l'apex : le Worker le servirait en 200 au lieu de rediriger.
-6. Remplacer le A de l'apex par `AAAA 100::` proxifié (adresse factice : la Redirect Rule répond avant). Ne pas toucher aux MX et TXT (mail Infomaniak).
-7. Contrôler : `node scripts/check-parity.mjs https://www.jonlabs.ch`, puis `curl -sI "https://jonlabs.ch/blog?a=1"` et `curl -sI http://www.jonlabs.ch/` (308 vers `https://www.jonlabs.ch/…`).
+## Domaine
+- `www.jonlabs.ch` est un Custom Domain du Worker. Ne pas y ajouter l'apex : le Worker le servirait en 200 au lieu de rediriger. Ne pas non plus déclarer `routes` dans `wrangler.jsonc` : un déploiement `--name jonlabs-test` prendrait le domaine.
+- `jonlabs.ch` et `http://` sont renvoyés en 308 vers `https://www.jonlabs.ch` par la Redirect Rule « Apex et http vers https://www ». L'apex est un `AAAA 100::` proxifié (adresse factice : la règle répond avant).
+- Contrôle : `node scripts/check-parity.mjs https://www.jonlabs.ch`, puis `curl -sI "https://jonlabs.ch/blog?a=1"` et `curl -sI http://www.jonlabs.ch/`.
 
-**Retour arrière** : retirer le Custom Domain, désactiver la Redirect Rule, remettre les deux enregistrements de l'étape 4 en « DNS only ». Vercel ne sert le site que si son équipe est débloquée.
+**Retour arrière vers Vercel** : retirer le Custom Domain, désactiver la Redirect Rule, remettre en « DNS only » le A `jonlabs.ch` → `216.150.1.1` et le CNAME `www` → `632f875444654ce9.vercel-dns-017.com`. Vercel ne sert le site que si son équipe est débloquée.
