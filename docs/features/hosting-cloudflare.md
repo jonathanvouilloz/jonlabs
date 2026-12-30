@@ -1,6 +1,6 @@
 # Hébergement Cloudflare Workers
 
-> **Statut** : PRÊT, bascule du domaine à faire · **Préparé** : 2026-12-30 · branche `cloudflare-migration`
+> **Statut** : PRÊT, bascule du domaine à faire · **Préparé** : 2026-12-30
 
 ## Ce que ça fait
 Le site est servi par un Worker Cloudflare `jonlabs` (compte qui détient déjà la zone `jonlabs.ch`) à la place de Vercel. Tout est en fichiers statiques ; le code du Worker ne tourne que pour les vidéos et pour les adresses sans fichier ni redirection (404 et 410).
@@ -47,7 +47,7 @@ En local : `npx wrangler dev`, puis le même script sur `http://localhost:8787`.
 - Secret GitHub `DEPLOY_HOOK` : URL du deploy hook Workers Builds. Remplace `VERCEL_DEPLOY_HOOK_URL`.
 
 ## Bascule
-1. Fusionner la branche dans `main`, puis importer le dépôt dans Workers & Pages (Workers Builds) : le Worker `jonlabs` se crée et se déploie sur son adresse `workers.dev`. Y lancer `check-parity.mjs`.
+1. Le Worker `jonlabs` est déployé à la main depuis `main`. Le relier au dépôt : Workers & Pages → jonlabs → Settings → Builds → Connect (branche `main`, build `npm run build`, déploiement `npx wrangler deploy`).
 2. Créer le deploy hook (branche `main`) et le secret GitHub `DEPLOY_HOOK`.
 3. Créer la Redirect Rule de la zone, avant de toucher au DNS. Condition : `(http.host eq "jonlabs.ch") or (http.host eq "www.jonlabs.ch" and not ssl)`. Cible dynamique : `concat("https://www.jonlabs.ch", http.request.uri.path)`, statut 308, query string conservée.
 4. Noter les enregistrements DNS actuels : A `jonlabs.ch` → `216.150.1.1` ; CNAME `www` → `632f875444654ce9.vercel-dns-017.com`.
