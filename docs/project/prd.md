@@ -81,7 +81,7 @@ Toutes les pages principales sont en production ; carte des routes dans `README.
 | Styling | Tailwind CSS 4 (`@theme` dans `src/styles/global.css`), `blueprint.css`, `v2.css` |
 | Îlots | React 19, GSAP / Motion |
 | Icônes | Remix Icon, monochromes, jamais d'emoji |
-| Hébergement | Vercel ; rebuild quotidien à 05:00 UTC (`.github/workflows/scheduled-publish.yml`) |
+| Hébergement | Cloudflare Workers ([hosting-cloudflare.md](../features/hosting-cloudflare.md)) ; rebuild quotidien à 05:00 UTC (`.github/workflows/scheduled-publish.yml`) |
 | Analytics | **à confirmer** (aucun script d'analytics trouvé dans les layouts) |
 | Mesure SEO | Search Console, propriété `sc-domain:jonlabs.ch` ; IndexNow actif |
 

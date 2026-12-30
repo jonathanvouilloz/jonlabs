@@ -24,7 +24,7 @@ Public cible, audience et registre : voir `identity.md` (frontmatter généré) 
 
 - **Framework** : Astro (`astro build`).
 - **Styling** : Tailwind CSS v4 (`@theme` dans `src/styles/global.css`, token `--color-accent: #00D9A3`).
-- **Hébergement** : Vercel.
+- **Hébergement** : Cloudflare Workers, voir [features/hosting-cloudflare.md](features/hosting-cloudflare.md).
 - **Contenu** : collections `src/content/` (`blog/`, `portfolio/`, guides…). Briefs SEO dans `src/content/blog/.briefs/`.
 
 ## Architecture

@@ -10,6 +10,8 @@ Format : `[date] | [décision] | [contexte] | [alternatives considérées]`
 
 ## 2026
 
+**2026-12-30** | **Hébergement : Vercel remplacé par Cloudflare Workers, en fichiers statiques.** | Équipe Vercel bloquée depuis le 25.12 (le site répond 402). La zone DNS et wildcat sont déjà chez Cloudflare. Détail et bascule : `docs/features/hosting-cloudflare.md`. | Adaptateur `@astrojs/cloudflare` comme wildcat — écarté, aucune route dynamique ici. Redirections réécrites à la main dans `public/_redirects` — écarté, `vercel.json` doit rester valable pour un retour arrière.
+
 **2026-12-18** (`458d016`, `3160c12`) | **Dans un article, un lien seul sur sa ligne est rendu en bouton (contour ; plein s'il est en gras), les liens dans le texte sont soulignés en teal avec survol, et h2/h3 sont agrandis (2.6 et 1.7 rem au maximum).** | Jonathan ne voyait pas que « Lire le guide complet sur Claude » était cliquable : le reset `.v2 a` annulait le souligné de `.co-prose a`. Le marquage se fait au build (`src/plugins/rehype-cta-links.mjs`), sans toucher aux 69 lignes concernées du blog. | Classe posée à la main dans chaque article (69 lignes, oubli garanti) ; effet « lettres qui roulent » des boutons du site (empêche le retour à la ligne des boutons longs en mobile).
 
 **2026-12-18** (`458d016`) | **Top VPS Hermes : Hidora (Hikube) entre en n°9, Hostinger passe 10e, Hetzner sort du top en fiche « Hors top ».** | Jonathan voulait Hidora dans l'article ; Hidora ne vend plus de VPS sous son nom, l'offre est Hikube, la plus chère des suisses pour 4 Go. Garder « Top 10 » évite de changer le title et le h1 d'un article indexé. | Top 11 avec Hetzner (title et h1 à réécrire) ; Hidora en simple mention « hors du top ».

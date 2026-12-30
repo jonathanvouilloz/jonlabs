@@ -67,7 +67,7 @@ docs/               # Documentation projet — voir docs/README.md
 - `site: https://www.jonlabs.ch`, `trailingSlash: 'never'`
 - **Sitemap filtré** : exclut les PDF, pages `merci-*`, `devis-client/`, `styleguide*`, tags blog et les services encore en draft (noindex).
 - **`lastmod` réel** calculé depuis les frontmatter (`updatedDate` > `pubDate`) des articles et guides — évite un `lastmod` = date de build qui casserait le signal de fraîcheur à chaque rebuild.
-- **Redirects** : anciens slugs `-2026` → versions sans année (le jus SEO est resté dessus).
+- **Redirects** (`vercel.json`, traduit pour Cloudflare au build) : anciens slugs `-2026` → versions sans année (le jus SEO est resté dessus).
 - Plugin remark maison `remark-tldr` (bloc TL;DR) + `rehype-external-links` (liens externes en `_blank` `noopener`).
 
 ## Documentation

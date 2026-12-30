@@ -39,7 +39,7 @@ cta_map:
 **Comment c'est appliqué (mécanique) :**
 - La mise en ligne est pilotée par le champ `pubDate` du frontmatter. `isPublished = !draft && pubDate <= now` (`src/lib/blog.ts`) gate l'article partout : listing, page, sitemap. Un `pubDate` futur = article programmé, invisible jusqu'à sa date.
 - **Toujours dater un nouvel article sur le prochain créneau libre du calendrier**, jamais sur une date passée.
-- Le site étant statique, l'article ne passe en ligne qu'au **rebuild postérieur à son `pubDate`**. Un cron GitHub Actions (`.github/workflows/scheduled-publish.yml`) redéploie automatiquement le site chaque matin à 05:00 UTC via un Vercel Deploy Hook. Ne pas supprimer ce workflow.
+- Le site étant statique, l'article ne passe en ligne qu'au **rebuild postérieur à son `pubDate`**. Un cron GitHub Actions (`.github/workflows/scheduled-publish.yml`) redéploie automatiquement le site chaque matin à 05:00 UTC via un deploy hook Cloudflare. Ne pas supprimer ce workflow.
 - Pour voir la file d'attente et les trous de cadence : `/calendar`.
 
 **Au moment de planifier (checklist) :**

@@ -7,7 +7,7 @@ Calendrier de 20 articles de blog (un tous les deux jours, 22.11 → 30.12.2026)
 
 ## Comment ça marche
 1. Un article porte un `pubDate` futur et `draft: false` ; `src/lib/blog.ts` ne le liste que si `!draft && pubDate <= maintenant`.
-2. Le site est statique : `.github/workflows/scheduled-publish.yml` déclenche chaque jour à 05:00 UTC un rebuild Vercel qui fait apparaître les articles arrivés à échéance.
+2. Le site est statique : `.github/workflows/scheduled-publish.yml` déclenche chaque jour à 05:00 UTC un rebuild Cloudflare qui fait apparaître les articles arrivés à échéance.
 3. Production d'un article (l'orchestrateur tient lui-même le rôle de `content-creator`) : brief par sous-agent selon `docs/seo/consignes-brief.md` (données dans `.seo-data/`, briefs dans `content/_drafts/blog/`, tous deux gitignorés) → `brief-critic` à l'aveugle → `finalize_spec.py` → `article-producer` → relecture contre le registre de claims → lint, build → cover → un commit par article.
 4. Les faits d'éditeurs (prix, statuts) datent du relevé du brief : ils sont relus le jour de la sortie, puis les liens retour sont posés (section « À faire à date »).
 
@@ -18,7 +18,7 @@ Calendrier de 20 articles de blog (un tous les deux jours, 22.11 → 30.12.2026)
 - **Pièges** : un article en `draft: true` ou daté du futur n'apparaît pas ; sans rebuild (cron ou push) il reste masqué après sa date.
 
 ## Configuration
-Secret GitHub `VERCEL_DEPLOY_HOOK_URL` (rebuild quotidien). Clé OpenAI des covers : dans le `.env` du skill `generate-images`, hors repo. Aucune variable d'env dans le code des articles.
+Secret GitHub `DEPLOY_HOOK` (rebuild quotidien). Clé OpenAI des covers : dans le `.env` du skill `generate-images`, hors repo. Aucune variable d'env dans le code des articles.
 
 ## Tests et vérifications
 | Vérif | Commande | Résultat réel |
