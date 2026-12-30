@@ -39,6 +39,8 @@ npm run build
 npx wrangler deploy --name jonlabs-test
 node scripts/check-parity.mjs https://jonlabs-test.jonathan-vouilloz.workers.dev
 ```
+Le contrôle « contenu identique » n'a de sens que si `dist/` est le build déployé : un build fait par Workers Builds nomme autrement quelques scripts et îlots, d'où des écarts sans effet sur les pages.
+
 En local : `npx wrangler dev`, puis le même script sur `http://localhost:8787`.
 
 ## Configuration
